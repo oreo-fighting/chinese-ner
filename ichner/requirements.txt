@@ -1,0 +1,20 @@
+# 目标环境（和租的服务器一致）：Python 3.8 / PyTorch 2.1 / CUDA 11.8
+# 这套组合已在本地逐项验证：预检全过，五个模型都能训练/评估/存盘/加载/预测。
+#
+# 1) torch 你已经装好了（2.1 + cu118），不需要再动。要重装的话：
+#    pip install torch==2.1.0 --index-url https://download.pytorch.org/whl/cu118
+#
+# 2) 再装其余的：
+#    pip install -r requirements.txt
+#
+# 注意两个坑：
+#   * 包名是 pytorch-crf（kmkurn 的实现），import 的名字才叫 torchcrf。
+#     PyPI 上叫 torchcrf 的是另一个项目（1.x 版本号），装错了 API 不一样。
+#   * numpy 必须 <2。torch 2.1 是针对 numpy 1.x 编译的，装成 numpy 2.x
+#     会直接 "A module that was compiled using NumPy 1.x cannot be run in NumPy 2.0"。
+pytorch-crf==0.7.2
+transformers==4.29.2
+pypinyin==0.55.0
+numpy<2
+tqdm
+tensorboardX==2.6

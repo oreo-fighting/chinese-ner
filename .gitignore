@@ -1,0 +1,28 @@
+# Model weights and checkpoints (not archived)
+model_hub/
+*.pt
+*.bin
+*.pth
+*.ckpt
+*.safetensors
+checkpoints/**/*.pt
+checkpoints/**/*.bin
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Large regenerable intermediates
+Dictionary.json
+Dictionary_radical_simplified.json
+*.pkl

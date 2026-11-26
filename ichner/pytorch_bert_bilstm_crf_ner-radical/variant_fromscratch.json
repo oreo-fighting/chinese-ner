@@ -1,0 +1,13 @@
+{
+  "name": "scratch_radical_crf",
+  "use_bert": false,
+  "use_lstm": false,
+  "use_crf": true,
+  "use_pinyin": false,
+  "use_radical": true,
+  "use_gate": false,
+  "lr": 0.001,
+  "other_lr": 0.001,
+  "crf_lr": 0.01,
+  "bert_dropout": 0.1
+}

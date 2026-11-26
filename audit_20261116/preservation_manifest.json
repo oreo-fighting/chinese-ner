@@ -1,0 +1,3810 @@
+{
+  "archive": ".",
+  "original_manuscript": "paper\\paper_empirical.docx",
+  "original_manuscript_sha256": "DC476BD4AE7090D007DBD80ADEAE7006AFB27ACF9F2F5555E5E88E9A7017490C",
+  "protected_original_file_count": 949,
+  "replaced_documentation": [
+    "README.md",
+    "RESULTS.md",
+    "ichner\\README.md",
+    "cluener\\README.md"
+  ],
+  "verified_original_files": [
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\logs\\seed_456\\bert_bilstm_crf.log",
+      "sha256": "E59785BEC1120ACE03C55E6ECAACA5BE67A42D90414607E7748CA9851332BAA6"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\large_seed_789\\bert_crf\\predictions_test.json",
+      "sha256": "D98B2FCA02897E50A70A0E07CBFA7A22F8D6DD27A916C4000F55DEC7CA4738E6"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_123\\scratch_pinyin_radical_crf\\predictions_test.json",
+      "sha256": "61DF8A2C5838F5D4980BB22BC1828516A8C82BE01ECBC86B976544C87FA0C79F"
+    },
+    {
+      "path": "probes\\bndner\\README.md",
+      "sha256": "C3813EECD3105226AFEC2749A043A842D740ABA1C0D70FB4131266F4D3187D1B"
+    },
+    {
+      "path": "ichner\\RUN_ON_SERVER.md",
+      "sha256": "217B9D67988E074A2C1876517F9C8BABA8EC4C686C3D85F7DCBE698F873F52E6"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_456\\cluener_ln_concat_pinyin_radical.log",
+      "sha256": "0174C4FFE1DBE6079FD37C52D440E80C9DC8CA26E4B9F74248EC0C00C380C1DD"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\scripts\\stop_server.sh",
+      "sha256": "5CBDAF2987F2E7C24707A2A64B7918602A940FCACA57B8F3E9B79957E578A7A3"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\layers\\CRF.py",
+      "sha256": "4723555D63156C11D46FA55AA998E554C58E8072908AE28C3584681223440A93"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_concat_pinyin_radical\\args.json",
+      "sha256": "5C4963B0ED4E72A8A664409BB9856707F0DABE0B15C1B411908F707EA7EAF969"
+    },
+    {
+      "path": "cluener\\sweep_cluener_thr20.md",
+      "sha256": "FB50131204239B5835F57F4D4C8340652A252B1341348F3602AB1BED9DD6D2AF"
+    },
+    {
+      "path": "ichner\\bndner\\pkg\\analyze_errors.py",
+      "sha256": "D6B4D36937B3CD297BA67D2EBB96BB587D3C50C0662A437B3B7EE6C7E073F235"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\mini_train_gp.jsonl",
+      "sha256": "E7DAD34FA6702BA56B9A6F9EEAB8635D58D51199F4FD29788D916FAFBADE6207"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\preprocess_ich.py",
+      "sha256": "B1A6DD3104BD03E270432DF47B741A1CFDC76F8315975822E014CB5ABB01A561"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\data\\ich_ner\\mid_data\\train.json",
+      "sha256": "298B59D40C0FAC686CB6E6D8487740FE266627614DCE678C66F7629127999AB6"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\train_gp.json",
+      "sha256": "BA705E861F5CA2B8CB6CAE8CD575B10FE9B67A51F9A106A45611DA5410B545E3"
+    },
+    {
+      "path": "ichner\\_fixed_mid_data\\labels.json",
+      "sha256": "E96E90E0533B073AB40C0932D49D5E3D870F3309E13F6518FDFC66479F916072"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\README.md",
+      "sha256": "727F67115D0113AEE8DFD7D4244E3AFEBC356C50CF93B200AE5268BF690C6139"
+    },
+    {
+      "path": "ichner\\_tools\\regen_summary.py",
+      "sha256": "8CE4639F1699434D5D4161067E668B2D0BA750FD861B7EB5D37D92F5C071B6C0"
+    },
+    {
+      "path": "ichner\\scratch_probe.log",
+      "sha256": "074015E1FEBB6D584661F3FF0F0F49F000FE5EE414E3D4F28612B3BED27A9E2C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\data\\ich_ner\\mid_data\\test.json",
+      "sha256": "8CC71E235F3BABBEB3D24CD23F75B2A097AC603727D4A7DEB773E97D565CDFF6"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\nor_ent2id.json",
+      "sha256": "6D82F32F72B970FCE04B564079ECEC89580A6610DDCA640D51B029DAC958679C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\seed_123\\scratch_crf\\dev_history.json",
+      "sha256": "BBCA1C97D88F50750D49D1AE1A41335F042C1207B47298B5C124D726B1308265"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_ln_concat_pinyin_radical\\best_dev.json",
+      "sha256": "E2CAE2332C6A2C70717F56C6A9B81414785282E6C64CD71C377E49D2E30ED994"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_456\\bert_pinyin_radical_crf\\metrics_test.json",
+      "sha256": "8BBA6249B75D7E27560B453EE4EE8780EC23DA82F7DC18BF3C8AC8013928D071"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\data\\cluener_public\\test.json",
+      "sha256": "5CA36F6FBE29230A6E3244110FCD9487FC2F5A672F5BFEBA82A30F0ECE72AA69"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\datasets\\cluener\\test.json",
+      "sha256": "BA121A15694059761FB5B2146E4CB145BA56AA7D77AA6AD77BC786A82EE924EB"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\utils\\commonUtils.py",
+      "sha256": "9B8EAC3E2A9317824070391E4D80528CD962BB81CDFDB5406FC8E227F659D302"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\build_radical_map.py",
+      "sha256": "78983BC36BF01C96ED40117421D95946521A6544E96D0DBAC71860FC59D7D845"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\data\\ich_ner\\mid_data\\labels.json",
+      "sha256": "E96E90E0533B073AB40C0932D49D5E3D870F3309E13F6518FDFC66479F916072"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\dataset.py",
+      "sha256": "1EAD6BC97C9C25854C00CCF24EC582290960519C3F10126426A4DEB4040D0116"
+    },
+    {
+      "path": "cluener\\apply_concat_norm_patch.py",
+      "sha256": "B996166C2A216770FE54C7B06A0C5C1163A713FBE463D5164A4752F43BB87866"
+    },
+    {
+      "path": "probes\\bndner\\pkg\\apply_bnd_patch.py",
+      "sha256": "C96247FEB6466161880A8B381B5E920D68F4728326A177C6D809331BE7368523"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\checkpoints\\seed_789\\bert_radical_crf\\metrics_test.json",
+      "sha256": "2461D1EA04A50C6FD2FE504D983EC48BC55AB8AE9B16190B990B1CE75796437E"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\utils\\cutSentences.py",
+      "sha256": "942D7BD39FD9590C2A587B60BBD6E0B18E26048DFA9146AC2373F6CB84737501"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\seed_456\\bert_crf\\predictions_test.json",
+      "sha256": "E9EC6719037873661FE3173C33A04A71424AA23961794092F22BFC5D1F1BF010"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\preprocess.py",
+      "sha256": "7C11D84C23CAB8903AEC548F75ECB1B0AA86B6ABA94A2252601495BD32E78BC0"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\predict.py",
+      "sha256": "460FB323C7DC3DF2ED4511A23A809E124BFA01C58A4A3F5B938645BE06F761EF"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\config.py",
+      "sha256": "13FEC72737A96238CF7A3A8643267704939F96191575C4977B0CC5DF39EA4C6C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\logs\\seed_123\\tensorboard\\scratch_pinyin_radical_crf\\events.out.tfevents.1793669182.[host]",
+      "sha256": "DE00D6D82A70559BD77DE87FE87BF947DBC547717454F7D2637E5E53540FA8C3"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\seed_123\\bert_crf\\args.json",
+      "sha256": "26B780A694A53D5D14DB7369ED0A2B78394C541068749604347A11367FD93AD7"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\checkpoints\\seed_123\\bert_bilstm_crf\\args.json",
+      "sha256": "DC87CD4DBB5E2BBB435E231A0F20E7A824EA09E2DA1E8B773833D5EC1FAC7A4E"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\data\\ich_ner\\raw_data\\process_ich.py",
+      "sha256": "03961CD81D30B6F89F592865DC695CA10FB25D284C790BF9130CBDF2B0CCCC52"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\scripts\\templates\\predict.html",
+      "sha256": "6FF9E0F12C4398067725815555A3082D1F4705CB531D38899D475C592E50EB56"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_concat_pinyin_radical\\args.json",
+      "sha256": "DEE0D20CBB56A79111B01A69152866872F5F20917D0F4EE0F24F872404B50428"
+    },
+    {
+      "path": "ichner\\run_concat_ablation.sh",
+      "sha256": "D893BD2E3BE08DB462298C1190F4666FDE9BB76E47001D1D282C537E8B68DD98"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\data\\ich_ner\\mid_data\\radical2id.json",
+      "sha256": "AF5E10A49E430FFF31CB8D9C7F95A3A340CB5F386E402218D8AD525DF6357DB3"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\results\\.gitignore",
+      "sha256": "3226BEA9F0491CBCB62456DAB2894106A98500300555C1BE9F4228FC2CDF90B5"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\checkpoints\\seed_789\\bert_bilstm_crf\\predictions_test.json",
+      "sha256": "1178F825F5860F42505C95F90303D2EBC0A1F7B8D80F6BF5767631116ACA9188"
+    },
+    {
+      "path": "cluener\\_tools\\dirdiff.py",
+      "sha256": "17E75E789595F43253475E3FEC56DEA9A79937CD6F3E75CD1214FF3310F8D759"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\train.json",
+      "sha256": "298B59D40C0FAC686CB6E6D8487740FE266627614DCE678C66F7629127999AB6"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\data\\cluener_public\\README.md",
+      "sha256": "4CB12D79C22DB60012167CD71C0A573F2C076137DB488EFD2A159352BCB26492"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\checkpoints\\seed_456\\bert_radical_crf\\args.json",
+      "sha256": "BDCC25E3BE38599CE85936502935CB7D69CBC54E81C261A1BCDCF5936A6120B5"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\data\\ich_ner\\mid_data\\train.json",
+      "sha256": "298B59D40C0FAC686CB6E6D8487740FE266627614DCE678C66F7629127999AB6"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\bert_base_model.py",
+      "sha256": "056E01D806F6E80FF114CD376C08B99E7875E0002B513BC92B7C4DB3F0A4B13D"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\train_large.log",
+      "sha256": "B108BCAC3408D300CA617E5A1B5AAF68778A3E4910F20626AAE7E685E85AEF3A"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_ln_concat_pinyin_radical\\metrics_test.json",
+      "sha256": "9E9B60674E488E892EABFFFECC9DC74829DAAA82FCDC0B35848FFB9B0F78E904"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\config.py",
+      "sha256": "2B6589FF3F3260DC38F9F0B190DEEEC31EBBFC7B96DDA507A754CB48ED86057A"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\logs\\seed_123\\tensorboard\\bert_pinyin_radical_crf\\events.out.tfevents.1793430434.[host]",
+      "sha256": "F129F9B176706B15B26C7F2B5948BC8C3DD433FDE1C5C2CFAEBD1CBC09EBCAEE"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\logs\\seed_789\\tensorboard\\bert_pinyin_crf\\events.out.tfevents.1793647337.[host]",
+      "sha256": "AD77477E06CEF2D64952267BE43DDCEB4D794CBEA6A44E9ABD4E3E2413581A3F"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\config.py",
+      "sha256": "13FEC72737A96238CF7A3A8643267704939F96191575C4977B0CC5DF39EA4C6C"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\config.py",
+      "sha256": "47ABDC3E391285E2696305D7FAA01AC8C15463EB44DAFF616F347DFE8E01C284"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\utils\\decodeUtils.py",
+      "sha256": "7D0EABB4AD4F7C69902A595AD1C24D79FBC8FD3E975C229BC37981FF3EA9844D"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\preprocess.py",
+      "sha256": "7C11D84C23CAB8903AEC548F75ECB1B0AA86B6ABA94A2252601495BD32E78BC0"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_456\\cluener_bert_pinyin_crf.log",
+      "sha256": "31EC4EC95882FE5113879ED95920B00E0F5F135431289FCEA257B8854E260F30"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\data\\ich_ner\\mid_data\\dev.json",
+      "sha256": "D1495C2E5E382E9A1D74FD2827AF241C684D6313660A1D46A0AF4646417B6D3D"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_789\\tensorboard\\cluener_bert_pinyin_crf\\events.out.tfevents.1793536165.[host]",
+      "sha256": "EF731F23A7A88FB68CEC3348451A84947E43BE1EB6695CA5A3ED59AEC434DC65"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\data\\ich_ner\\mid_data\\pinyin2id.json",
+      "sha256": "6261EFB30256C9E16DD9DEC4DD32DD9FE8E57F479B31496DB43046D9DED2D7E7"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\logs\\seed_123\\tensorboard\\bert_pinyin_crf\\events.out.tfevents.1793426667.[host]",
+      "sha256": "3FCFE8855525811F2DCE4382F460B9784584073C670A1C9435312E0A079EE099"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\data\\ich_ner\\final_data\\feature_meta.json",
+      "sha256": "8DFD2DCFBCEE435C09C9B3FD11D207EFB76450B5467651958A623438EAFB8F1C"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\logs_old_20251029\\bert_crf_cluener.log",
+      "sha256": "C4AA3FF1D917B59DE9AC969FA580FD060AF143B8C9026CD48823CA7FA45CA4B8"
+    },
+    {
+      "path": "ichner\\run_gp_fused.sh",
+      "sha256": "AD01290A09B0D4719D4B2E48283E2FCFD3E490C8E9C27D1DAFEAE6E292FD6B76"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\bert_ner_model.py",
+      "sha256": "FB910C717B8B048430F6DFC68BA166C62B7AAA7DE180F6FE873ED41FA79B290A"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\datasets\\cluener\\ent2id.json",
+      "sha256": "FAFD59D48C6FFCE52F68BA36BEB3AE1619A9FD102E0767C7FF3F0E276FD3C840"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\outputs\\ich_ner\\seed_789\\metrics_valid.json",
+      "sha256": "B4BCE3A847D6EFE9CBDB0C8AEC6338574E712D2FFB85B9E11D59B2E825326D21"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_concat_pinyin_radical\\predictions_test.json",
+      "sha256": "9554ECA1A7BCB4A8EB5E66073DDF08D8109DF4D39E9EE570B97184FAB350857F"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\predict_gdcq.py",
+      "sha256": "8F216AB28C6A94F43B924B932D8A3E538B3656753E7DF9A104AC94B4CBB71793"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_123\\bert_pinyin_radical_crf\\args.json",
+      "sha256": "5846E602CEC0793643AE40197BFEB0270FC89ABCB0EF60DD42B1B8166D7D4DF6"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\bnd_utils.py",
+      "sha256": "3AD9637CFACE4B053094EBA1E7C558F81DF0D885DD1563F7F2A66734DE470F11"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\predict_gp.py",
+      "sha256": "51FF148744076ED2FAF525C2E0BF60F745FDC6713C2B3A3493669A5E10D91709"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\convert_onnx\\convert_onnx.py",
+      "sha256": "0E664D7CFACDD7EF21E8686A29EDFB60E9F1A6EA993FA24665AFB6F8CF93B825"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\config.py",
+      "sha256": "13FEC72737A96238CF7A3A8643267704939F96191575C4977B0CC5DF39EA4C6C"
+    },
+    {
+      "path": "ichner\\_tools\\make_report.py",
+      "sha256": "319542185DB0C5D115539780015234230FD354A4535F933590B10D52B9808C00"
+    },
+    {
+      "path": "cluener\\_tools\\prepare_cluener_gp.py",
+      "sha256": "2BDC84EC9C13CF4986E6FFBD67DCC1819D540F1D76176652D09CD298063735FE"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\logs\\seed_456\\bert_pinyin_radical_crf.log",
+      "sha256": "4DC18F755115B902B10B0140FB3559A10C5AAC869162B0C53A62D291186EFFB0"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\utils\\commonUtils.py",
+      "sha256": "9B8EAC3E2A9317824070391E4D80528CD962BB81CDFDB5406FC8E227F659D302"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\feature_types.py",
+      "sha256": "735EBCDE1DA1E0E5427E0FC82597A53AB679FF23CD36F6560CC57D37E9D654BB"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\bert_base_model.py",
+      "sha256": "056E01D806F6E80FF114CD376C08B99E7875E0002B513BC92B7C4DB3F0A4B13D"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\main.py",
+      "sha256": "5823287A9D8DD63E0DBD465101137E7943722DC51F5D1FBD3596CF6163D320D6"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_bert_pinyin_crf\\args.json",
+      "sha256": "C3494FE350A41D9A00D7E78E3CDA391078AEFD63E43C0AB0FA90E32A4263CF89"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\main.py",
+      "sha256": "DAD17ADA08D5BBAC7F35578A50A9D97EDCCD52A55B38416BFB39D44520933E26"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\logs\\seed_789\\tensorboard\\bert_bilstm_crf\\events.out.tfevents.1793446375.[host]",
+      "sha256": "5A7AD593FA876707FA10DEDBC0D00E3C2720C3BDC4ECEBE305FCD5D3EEDA424D"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\layers\\CRF.py",
+      "sha256": "4723555D63156C11D46FA55AA998E554C58E8072908AE28C3584681223440A93"
+    },
+    {
+      "path": "cluener\\stratified_cluener_3way_s123.md",
+      "sha256": "D400B7E3CF1971B47AC73716D987621A55F9D1718F35F1555FE52751FE66F142"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\data\\ich_ner\\mid_data\\nor_ent2id.json",
+      "sha256": "6D82F32F72B970FCE04B564079ECEC89580A6610DDCA640D51B029DAC958679C"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_concat_pinyin_radical\\predictions_test.json",
+      "sha256": "2CBFD8D65443AA923ABC7ED42C5940B9C6A7C1BA39B3156C4504C865107EC3DC"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\utils\\commonUtils.py",
+      "sha256": "9B8EAC3E2A9317824070391E4D80528CD962BB81CDFDB5406FC8E227F659D302"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\test_gp.jsonl",
+      "sha256": "220AB3B84EC0C6F1EEAD5C4E56F8119F6694EE9967423B309B6F6AA462589630"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\main.py",
+      "sha256": "DAD17ADA08D5BBAC7F35578A50A9D97EDCCD52A55B38416BFB39D44520933E26"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_ln_concat_pinyin_radical\\predictions_test.json",
+      "sha256": "A593529CDD6BD40D4BBCFA4E46C943D69C8DA353FA8A8A9DCD4E26BBBF431CDA"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\data_augment\\aug.py",
+      "sha256": "BFB6F9B2F8A469B5794CFEF62861DF355D3EA9DA633EDCCBAFB6A80551B754B2"
+    },
+    {
+      "path": "probes\\bndner\\pkg\\probe_bnd.py",
+      "sha256": "5705A94C12C91E5942E9543EFD30284B543E325D01E48D458B4FB741587A0208"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_ln_concat_pinyin_radical\\predictions_test.json",
+      "sha256": "8BA4D188A96EBAEC2EC6A42DC7DD989F89321BC9B06154846A4719161A5B28A5"
+    },
+    {
+      "path": "cluener\\logs_cluener\\run456.log",
+      "sha256": "3E090BA8883D3A44444AACB9B05CAE624873AE347F623022F3D67F6145E6348D"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\datasets\\weibo\\raw_data\\process.py",
+      "sha256": "B06BAE0DD322B866AC5CCB78D683DE9E4EBC90617D5CF1B4A4E174F74A21FCEA"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\data\\ich_ner\\raw_data\\train.txt",
+      "sha256": "B428F3022F9715AFA8563D40B921034A8B7681675E30C83205845B4A20986F18"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\convert_data.py",
+      "sha256": "AB37DAF0C3A54716880778141343E4B86B1F09A03D7D393CE8531C6F9A59C47F"
+    },
+    {
+      "path": "ichner\\retner\\pkg\\analyze_seen_unseen.py",
+      "sha256": "E85A74079E935CC65F9B52C1CD9C3EEE7F0CEA2B8FADED2330B9901F5B976AD4"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\predict_gdcq.py",
+      "sha256": "8F216AB28C6A94F43B924B932D8A3E538B3656753E7DF9A104AC94B4CBB71793"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\utils\\cutSentences.py",
+      "sha256": "942D7BD39FD9590C2A587B60BBD6E0B18E26048DFA9146AC2373F6CB84737501"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\convert_data.py",
+      "sha256": "AB37DAF0C3A54716880778141343E4B86B1F09A03D7D393CE8531C6F9A59C47F"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\scripts\\start_server.sh",
+      "sha256": "BE23B29B2A472E8BCAB6DE4CD59631A05AC0D3B2ECE476DF8B856FFB1624F266"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\logs\\seed_123\\scratch_pinyin_radical_crf.log",
+      "sha256": "DF7FCDE38626E4F3AB5E729921B5772215385B33EEA92B89D74DAEED1FED8289"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\scripts\\test_requests.py",
+      "sha256": "04D69B6C8BD87650EFFD545C4A176776C37A2B930F2111F6BFD2493A682BBCC2"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\data_augment\\aug.py",
+      "sha256": "BFB6F9B2F8A469B5794CFEF62861DF355D3EA9DA633EDCCBAFB6A80551B754B2"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_bert_radical_crf\\best_dev.json",
+      "sha256": "A7359E43459F75BD04320CA35D640CD4C0EBCFDD29144A71CFD00C5FBD13DA46"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\data_augment\\aug.py",
+      "sha256": "BFB6F9B2F8A469B5794CFEF62861DF355D3EA9DA633EDCCBAFB6A80551B754B2"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\variant.json",
+      "sha256": "6B38F48EE499F3B2E19F643D4FC1FBA94BA17E24C7C3AD292E747A35B0F9357E"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\outputs\\ich_ner\\seed_456\\metrics_test.json",
+      "sha256": "6FB5D552005F368EAE857D129C2194E470B755FC3E341CDD48070EE415E322C5"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_bert_crf\\best_dev.json",
+      "sha256": "87FB934E028D51560D067046A67075C294005D66EBBA71A3C5422E9521115F6F"
+    },
+    {
+      "path": "ichner\\_tools\\rare_char_stats.py",
+      "sha256": "CD566EAE303F4ADD184647A32EC97DD29E2B174A28F81E54831191774B545159"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\dataset.py",
+      "sha256": "1EAD6BC97C9C25854C00CCF24EC582290960519C3F10126426A4DEB4040D0116"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\predict_gdcq.py",
+      "sha256": "8F216AB28C6A94F43B924B932D8A3E538B3656753E7DF9A104AC94B4CBB71793"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\README.md",
+      "sha256": "727F67115D0113AEE8DFD7D4244E3AFEBC356C50CF93B200AE5268BF690C6139"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_123\\tensorboard\\cluener_gate_pinyin_radical\\events.out.tfevents.1793550909.[host]",
+      "sha256": "0A2B094E627091DF472DE4546F59FC96EC82E747A470E242421174EF0A0B53DD"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\utils\\trainUtils.py",
+      "sha256": "DE45B90539877EC220E8749C1523CC5A92378D9F7905483E814719E40A8250AD"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\preprocess_ich.py",
+      "sha256": "6C0411B355F6359992D847206C9CCB24D28D528BE24D402B7D809616DEFE026A"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\scripts\\stop_server.sh",
+      "sha256": "5CBDAF2987F2E7C24707A2A64B7918602A940FCACA57B8F3E9B79957E578A7A3"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_123\\scratch_fusion\\predictions_test.json",
+      "sha256": "8E4A8E590B233F651E88F6863E5DF4D1B664993B37DD06B9395FC45F433C8FC5"
+    },
+    {
+      "path": "probes\\retner\\pkg\\analyze_seen_unseen.py",
+      "sha256": "E85A74079E935CC65F9B52C1CD9C3EEE7F0CEA2B8FADED2330B9901F5B976AD4"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\scripts\\test_requests.py",
+      "sha256": "04D69B6C8BD87650EFFD545C4A176776C37A2B930F2111F6BFD2493A682BBCC2"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\checkpoints\\seed_123\\bert_pinyin_crf\\predictions_test.json",
+      "sha256": "6049A4A3C46EFF5E3AAE1E565F317C8CE5B2437C557F554EB9C3879625545ED2"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\main.py",
+      "sha256": "6EEF1B1C536B0D0D20381D1074883D8E93784EFB1CC6FC7AFD6DCBAEE8958896"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\data_augment\\aug.py",
+      "sha256": "BFB6F9B2F8A469B5794CFEF62861DF355D3EA9DA633EDCCBAFB6A80551B754B2"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\bert_base_model.py",
+      "sha256": "056E01D806F6E80FF114CD376C08B99E7875E0002B513BC92B7C4DB3F0A4B13D"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\knowledge_distillation\\kd.py",
+      "sha256": "080601A4A74CB482C99DBDB8C5E08D389372DDEDD232EFD36A694CA6356E8621"
+    },
+    {
+      "path": "cluener\\data\\cluener\\mid_data\\char2radical.json",
+      "sha256": "2CCB8014927737EEDA213444AC9AC58971C55D8D5A629A26EAA477A8A184150B"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\variant.json",
+      "sha256": "9233D78D11705D2F563A552F96F8D7B83817AB9CE7EAB39671D9AD0459F04E93"
+    },
+    {
+      "path": "cluener\\_tools\\preflight.py",
+      "sha256": "04AB76BFAB19CDC25E01F79712F19CF2DFFB571C178B01847882B141B5D4CFDE"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\main.py",
+      "sha256": "4FA8E2D313362695B45892B33BBF85A2376394444026C438C303E0C753B933D5"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\data\\ich_ner\\raw_data\\process_ich.py",
+      "sha256": "03961CD81D30B6F89F592865DC695CA10FB25D284C790BF9130CBDF2B0CCCC52"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\ent2id.json",
+      "sha256": "9C723AA76E95586BD7FE13BE9F2C347D71B8282D8AF5710E5B4D50CCEF33F49F"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_bert_crf\\args.json",
+      "sha256": "2F2AA59642C144DD975FFCA7C3F64BEDDAF0381BCACB875D41234504B9399180"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\checkpoints\\seed_789\\bert_pinyin_crf\\metrics_test.json",
+      "sha256": "7321FC56FE35C71DB247ECE43266F7696389DD32BA805FE7478D143F6A5D6EC4"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\data\\ich_ner\\raw_data\\process_ich.py",
+      "sha256": "03961CD81D30B6F89F592865DC695CA10FB25D284C790BF9130CBDF2B0CCCC52"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\scripts\\test_requests.py",
+      "sha256": "04D69B6C8BD87650EFFD545C4A176776C37A2B930F2111F6BFD2493A682BBCC2"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\data\\ich_ner\\mid_data\\test.json",
+      "sha256": "8CC71E235F3BABBEB3D24CD23F75B2A097AC603727D4A7DEB773E97D565CDFF6"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_concat_pinyin_radical\\metrics_test.json",
+      "sha256": "C84C57AD3295A82FBB74082C672A6FA67D646FB19AA6A41A2ABEC049DBD8B569"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\preprocess_ich.py",
+      "sha256": "B1A6DD3104BD03E270432DF47B741A1CFDC76F8315975822E014CB5ABB01A561"
+    },
+    {
+      "path": "probes\\retner\\pkg\\selftest_knn.py",
+      "sha256": "5C32756A1993024457C4E86A50EDDAEC2279740F8873FCFDA9FDB7F69CAF439B"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\cut.py",
+      "sha256": "0D0E1953FF3CCE97A08E135A9F95E043015BD58F95B85517B4C17B0B0D030035"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_123\\scratch_pinyin_radical_crf\\best_dev.json",
+      "sha256": "4133AADA496ABBFF79F1E2538EB54373A4A0AC292DF21CFF44241AB5251A7EB6"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_789\\cluener_concat_pinyin_radical.log",
+      "sha256": "9F807BE406549A6F3D071759C4D7119A7BD3757C96A386262739DD934C0C805D"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\convert_onnx\\convert_onnx.py",
+      "sha256": "0E664D7CFACDD7EF21E8686A29EDFB60E9F1A6EA993FA24665AFB6F8CF93B825"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\utils\\__init__.py",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\logs\\seed_123\\tensorboard\\scratch_crf\\events.out.tfevents.1793668069.[host]",
+      "sha256": "3DF51818DABA3675278EBE27025BB6CF7D3BACADC5D0BAF429AC2CAF766DF43D"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\checkpoints\\seed_456\\bert_pinyin_crf\\predictions_test.json",
+      "sha256": "30872FABAB0E286309C8DA185D72A9EC1814AAD8BEFD9150FC285D4D2004EE18"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_123\\tensorboard\\cluener_concat_pinyin_radical\\events.out.tfevents.1793543512.[host]",
+      "sha256": "3A4BB4D591B4B504F8E6B66C5F8E1BC0D487BCC16F0DA1550F4ED24AE68AFB60"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_bert_pinyin_crf\\best_dev.json",
+      "sha256": "D7CB6CD932937F2746487C655C1869772DE805BDD2B9B4C01F603578621BA42B"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\datasets\\cluener\\dev_gp.jsonl",
+      "sha256": "0022AA643A4573C19C2D6D7563A17F3B58ADB38B8F28C219DA1DA3F066AA4DCC"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\README.md",
+      "sha256": "727F67115D0113AEE8DFD7D4244E3AFEBC356C50CF93B200AE5268BF690C6139"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\main.py",
+      "sha256": "6EEF1B1C536B0D0D20381D1074883D8E93784EFB1CC6FC7AFD6DCBAEE8958896"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\cut.py",
+      "sha256": "0D0E1953FF3CCE97A08E135A9F95E043015BD58F95B85517B4C17B0B0D030035"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\checkpoints\\seed_789\\bert_bilstm_crf\\best_dev.json",
+      "sha256": "851A17ADDCE327CF17766846517CC013A7414863AA0F932BC33AE0D4620632CE"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\labels.json",
+      "sha256": "E96E90E0533B073AB40C0932D49D5E3D870F3309E13F6518FDFC66479F916072"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\config.py",
+      "sha256": "13FEC72737A96238CF7A3A8643267704939F96191575C4977B0CC5DF39EA4C6C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_123\\scratch_pinyin_radical_crf\\args.json",
+      "sha256": "6C8EE8BBA92F6D950DE17301EA7E117175973A23EBF2858F706C9F74083AC59C"
+    },
+    {
+      "path": "cluener\\_tools\\smoke_test.py",
+      "sha256": "66349D69BE15BA61FED2A49CDFF8738272FCE5C6B45DAAE333D0FD27AD616EBC"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\feature_types.py",
+      "sha256": "735EBCDE1DA1E0E5427E0FC82597A53AB679FF23CD36F6560CC57D37E9D654BB"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\convert_onnx\\convert_onnx.py",
+      "sha256": "0E664D7CFACDD7EF21E8686A29EDFB60E9F1A6EA993FA24665AFB6F8CF93B825"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\__init__.py",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\char2radical.json",
+      "sha256": "2CCB8014927737EEDA213444AC9AC58971C55D8D5A629A26EAA477A8A184150B"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_concat_pinyin_radical\\best_dev.json",
+      "sha256": "2F6BA83D3299C74F76D782FE9DB3DF555C20072BF2E3EA38FE1AB046BA7F88B1"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\layers\\CRF.py",
+      "sha256": "4723555D63156C11D46FA55AA998E554C58E8072908AE28C3584681223440A93"
+    },
+    {
+      "path": "ichner\\_tools\\process_ich_fixed.py",
+      "sha256": "9DB524ECAE12CCB409B5D7B47EAAFA427EB5CF34F1C972EE2DFBDB965E8E4E12"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\README.md",
+      "sha256": "727F67115D0113AEE8DFD7D4244E3AFEBC356C50CF93B200AE5268BF690C6139"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\utils\\metricsUtils.py",
+      "sha256": "E980D2CDCE79ACC85E1FA70872560D40B5D4F5CDF455CF7408AA8E89EF0F6CEB"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_gate_pinyin_radical\\dev_history.json",
+      "sha256": "4451864E1D66E503597272B8DC9D5E68F8ACE7FA06BAB1FE92A3F4395AFAC505"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\data\\ich_ner\\mid_data\\pinyin2id.json",
+      "sha256": "6261EFB30256C9E16DD9DEC4DD32DD9FE8E57F479B31496DB43046D9DED2D7E7"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\README.md",
+      "sha256": "727F67115D0113AEE8DFD7D4244E3AFEBC356C50CF93B200AE5268BF690C6139"
+    },
+    {
+      "path": "ichner\\_fixed_mid_data\\train.json",
+      "sha256": "298B59D40C0FAC686CB6E6D8487740FE266627614DCE678C66F7629127999AB6"
+    },
+    {
+      "path": "probes\\bndner\\pkg\\bnd_utils.py",
+      "sha256": "3AD9637CFACE4B053094EBA1E7C558F81DF0D885DD1563F7F2A66734DE470F11"
+    },
+    {
+      "path": "ichner\\_tools\\stratified_eval.py",
+      "sha256": "DF264F44A0397EC991E40018C4BA71830099162035B3BC539211D3F510ED6D6E"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_789\\tensorboard\\cluener_bert_radical_crf\\events.out.tfevents.1793539854.[host]",
+      "sha256": "8F8703ABA249C2A5663B7982F4D9C3097F8E5EA8EC7F83EE50DD3BB8B74B5714"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_123\\scratch_fusion\\best_dev.json",
+      "sha256": "B91EB1BC9060AB55C61A8C881310817B09C31E92121105EC29C3B4A44FB30574"
+    },
+    {
+      "path": "ichner\\_tools\\sync_code.py",
+      "sha256": "B23EF324AE6527F8189294F808204BF5531BAE9794378DF73EB2B12E9CD43F08"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\feature_types.py",
+      "sha256": "735EBCDE1DA1E0E5427E0FC82597A53AB679FF23CD36F6560CC57D37E9D654BB"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\__init__.py",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\utils\\decodeUtils.py",
+      "sha256": "7D0EABB4AD4F7C69902A595AD1C24D79FBC8FD3E975C229BC37981FF3EA9844D"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\datasets\\cluener\\char2radical.json",
+      "sha256": "2CCB8014927737EEDA213444AC9AC58971C55D8D5A629A26EAA477A8A184150B"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\scripts\\stop_server.sh",
+      "sha256": "5CBDAF2987F2E7C24707A2A64B7918602A940FCACA57B8F3E9B79957E578A7A3"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\data_augment\\aug.py",
+      "sha256": "BFB6F9B2F8A469B5794CFEF62861DF355D3EA9DA633EDCCBAFB6A80551B754B2"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\scripts\\stop_server.sh",
+      "sha256": "5CBDAF2987F2E7C24707A2A64B7918602A940FCACA57B8F3E9B79957E578A7A3"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\cut.py",
+      "sha256": "0D0E1953FF3CCE97A08E135A9F95E043015BD58F95B85517B4C17B0B0D030035"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_123\\cluener_bert_crf.log",
+      "sha256": "D57530F54C676242C144503E0E1938D33B53F237E949F5817C1E82ABA57740F1"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\test_radical.py",
+      "sha256": "6643D1941E590D1CF5A4A0FB527E3DB2755F3BD29E167374BF498C39ABBADF41"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\scripts\\test_requests.py",
+      "sha256": "04D69B6C8BD87650EFFD545C4A176776C37A2B930F2111F6BFD2493A682BBCC2"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_gate_pinyin_radical\\best_dev.json",
+      "sha256": "AD624872B6A4207A012CADEA5D980C31F653089CD28FAC68761193A5F0133730"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\logs\\seed_456\\bert_crf.log",
+      "sha256": "A308993E9D2AB21BC6F3C58FF7F8F86148D4BB039FBDBE95EF2420C9B83D7633"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\dev_gp.json",
+      "sha256": "58C11F478859EB7E7B8A47E4B865B4314F8643B2A6F7FFDA84F7630CEC184008"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\models\\GlobalPointer.py",
+      "sha256": "32D5716854B8C12B1844A71E31795CE7A78CB5754974C9AE4935E002265CFB34"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\utils\\metricsUtils.py",
+      "sha256": "E980D2CDCE79ACC85E1FA70872560D40B5D4F5CDF455CF7408AA8E89EF0F6CEB"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_concat_pinyin_radical\\dev_history.json",
+      "sha256": "1E9BF2FC4D06987A234D5929DB8E763A0ABDFD62892FA189BC603FFC05A98F58"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\README.md",
+      "sha256": "727F67115D0113AEE8DFD7D4244E3AFEBC356C50CF93B200AE5268BF690C6139"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\pretrained_models\\.gitignore",
+      "sha256": "3226BEA9F0491CBCB62456DAB2894106A98500300555C1BE9F4228FC2CDF90B5"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\utils\\trainUtils.py",
+      "sha256": "DE45B90539877EC220E8749C1523CC5A92378D9F7905483E814719E40A8250AD"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\char2radical.json",
+      "sha256": "2CCB8014927737EEDA213444AC9AC58971C55D8D5A629A26EAA477A8A184150B"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_bert_radical_crf\\metrics_test.json",
+      "sha256": "DDB1BAC917487B84BED4F005204EBA5E8E0D95C689BEA57BCE2D8004FABBEF2E"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\feature_types.py",
+      "sha256": "735EBCDE1DA1E0E5427E0FC82597A53AB679FF23CD36F6560CC57D37E9D654BB"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\logs\\seed_456\\tensorboard\\bert_pinyin_radical_crf\\events.out.tfevents.1793642317.[host]",
+      "sha256": "77323EBEF6D5C3DF99EACD1F2FA744F7C9F453C2A1A4E96FB52F7177D1A3F7A6"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\convert_onnx\\convert_onnx.py",
+      "sha256": "0E664D7CFACDD7EF21E8686A29EDFB60E9F1A6EA993FA24665AFB6F8CF93B825"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_bert_radical_crf\\predictions_test.json",
+      "sha256": "F9C446D13146D59421AFE0A279348A04F017030F70CAC24684356EE5298F1BD4"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\variant_fromscratch.json",
+      "sha256": "B649177FDB20308BF3D45ADFDC20A236CDA58AB1F51D7CF499E5C7F1969856F5"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\outputs\\cluener\\seed_789\\args.json",
+      "sha256": "2C07A66E15402C308EFBBC5814D16B3B7FB870ED0CA1E1D9CE7C5EB632F67BD1"
+    },
+    {
+      "path": "probes\\retner\\README.md",
+      "sha256": "9B9BC181DB05542DD9FE925F2F791CCCEAF6A63E05B56E19C0BC8AAD60DEA294"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\data\\ich_ner\\raw_data\\test.txt",
+      "sha256": "ACA505EB7DB517D57AC472A94F67F9647C7A34328F813D2D98B95BB183DF1564"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\checkpoints\\seed_789\\bert_pinyin_crf\\args.json",
+      "sha256": "B77D50DFCAA33F3616CB5504E2BBBAB6E166804C6319D08F71DCAF878ECFCA78"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\apply_bnd_patch.py",
+      "sha256": "C96247FEB6466161880A8B381B5E920D68F4728326A177C6D809331BE7368523"
+    },
+    {
+      "path": "ichner\\_ablation\\logs_text\\bert_concat_crf_seed789.txt",
+      "sha256": "62FEC6BA932C504707B308749E552B15EDC1A1DF90241AF0499602C90D421F43"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\make_mini_gp.py",
+      "sha256": "CF1306EDBD8F5A4DC812AFB06E78E4025BFEB30631909D7AB310A1DD41770158"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_123\\cluener_ln_concat_pinyin_radical.log",
+      "sha256": "3BA4B5A4519514AD1472FE234B489901F19EF20BE71C4504AF3F2239AC6BCDE0"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_bert_crf\\predictions_test.json",
+      "sha256": "4DE5C9909C42B46B3CC79503E26DCB2AB7C9D63A70533188EA5A160CD5AA31A1"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\utils\\trainUtils.py",
+      "sha256": "DE45B90539877EC220E8749C1523CC5A92378D9F7905483E814719E40A8250AD"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\test_gp.json",
+      "sha256": "86947A29B018FD35E9DBB8278E6A8857B6FB910007D39A8E0F08E8BA594F1998"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\data\\ich_ner\\final_data\\feature_meta.json",
+      "sha256": "8DFD2DCFBCEE435C09C9B3FD11D207EFB76450B5467651958A623438EAFB8F1C"
+    },
+    {
+      "path": "ichner\\retner\\pkg\\apply_knn_patch.py",
+      "sha256": "58BA2AD5FCBCFB471E2B53AC242382C060BD8BE7CB5B27AC2BA06FDEAA4EA977"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\char2radical.json",
+      "sha256": "2CCB8014927737EEDA213444AC9AC58971C55D8D5A629A26EAA477A8A184150B"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\variant_fromscratch.json",
+      "sha256": "DBFF0057A0917A59672CE7BCA23F56E5E40848D22B7F4877CDC06B4DA1BFED37"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\preprocess_ich.py",
+      "sha256": "6C0411B355F6359992D847206C9CCB24D28D528BE24D402B7D809616DEFE026A"
+    },
+    {
+      "path": "cluener\\sweep_cluener_thr5.md",
+      "sha256": "9DDE168F0751F8945053450EF10FA7DAF1A773AF92A8E7DFFD346402C94BD5B1"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\data\\ich_ner\\mid_data\\ich_ner_128_cut.txt",
+      "sha256": "32E57915F9E48839E390BF83CD1A8E88A9392AD1D50A04D200BEB84D51BE7AFF"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\scripts\\server.py",
+      "sha256": "27204DA2AA55AD017CCE65715363136E9CDE4F91652FC02FC5B989F0EBC9AE6A"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_ln_concat_pinyin_radical\\args.json",
+      "sha256": "8591140ED8A6BD109E896BE3FC367A9BC68A083809F594305F57D2108F83DF64"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\__init__.py",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\gen_pinyin2id.py",
+      "sha256": "3CF612676CDDAE481EE53C2930A1751559B15749510E92A53F04FA25A90D48C1"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\data\\ich_ner\\raw_data\\test.txt",
+      "sha256": "ACA505EB7DB517D57AC472A94F67F9647C7A34328F813D2D98B95BB183DF1564"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_ln_concat_pinyin_radical\\args.json",
+      "sha256": "F06FB283AC3DA33FA1C56B05DD9858DED7A89C61CD0292F720B7428B84E3867A"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_123\\bert_pinyin_radical_crf\\dev_history.json",
+      "sha256": "68012C567CED9CFEFC8A597D9CB4DC2FA9FE099D2AA99B4A729805CCD3866133"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_concat_pinyin_radical\\metrics_test.json",
+      "sha256": "63F770FFF2937F88E86E6AFBFA664B2250B55E991F44B2ADFD81C1E351200FAC"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\datasets\\weibo\\raw_data\\weibo_ner_test.txt",
+      "sha256": "6CE3F1BAF35604C0048F48D7A7A698B10C5C15BB264597E696883A69FB9D0F38"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\logs\\seed_456\\bert_radical_crf.log",
+      "sha256": "203E4168C9B49117D360926917F980E0908954E8F48189238405254ADCF8AE71"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\large_seed_123\\bert_crf\\best_dev.json",
+      "sha256": "C9B3E4E979D85CCE3657FEAB1ABFA373343C3DB494A02FCE846551C689E2C686"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\common\\utils.py",
+      "sha256": "7FD9AD90BBC3074BCB36B6C167D35712E45363CE87878E3E03401709269F59A6"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\preprocess.py",
+      "sha256": "F88B0D6BF84B4C7B8BDF7867971DE965B5D980401283304F56FA9C687CFEF23A"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\scripts\\templates\\predict.html",
+      "sha256": "6FF9E0F12C4398067725815555A3082D1F4705CB531D38899D475C592E50EB56"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\logs\\large_seed_789\\tensorboard\\bert_crf\\events.out.tfevents.1793684858.[host]",
+      "sha256": "1D8D5967A3EFD918828503C39F2C8063EBF71323C038E8B663979E6D766EC9DF"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_123\\tensorboard\\cluener_bert_crf\\events.out.tfevents.1793531136.[host]",
+      "sha256": "BE6FF903F4BC017B494C88E6D30409B659D465E63F0E9A15F374989507216F0B"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\scripts\\templates\\predict.html",
+      "sha256": "6FF9E0F12C4398067725815555A3082D1F4705CB531D38899D475C592E50EB56"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_789\\bert_pinyin_radical_crf\\metrics_test.json",
+      "sha256": "107957CECFF7A60EA55E854E609FDCC329721D52EE251A41C17283A502A3F34F"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\main.py",
+      "sha256": "6EEF1B1C536B0D0D20381D1074883D8E93784EFB1CC6FC7AFD6DCBAEE8958896"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\logs\\seed_123\\bert_bilstm_crf.log",
+      "sha256": "03C9F7B76537FDF9F174EF5C2AE0A672643FB417747D7A2ECFDDE3C5B5C8AEBC"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\utils\\cutSentences.py",
+      "sha256": "942D7BD39FD9590C2A587B60BBD6E0B18E26048DFA9146AC2373F6CB84737501"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_bert_radical_crf\\metrics_test.json",
+      "sha256": "1EB8C14360FF2A125A25A8A85A0C1CD8422BAF0A285198B437498B1EAF54F0CA"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\dataset.py",
+      "sha256": "1EAD6BC97C9C25854C00CCF24EC582290960519C3F10126426A4DEB4040D0116"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\datasets\\cluener\\README.md",
+      "sha256": "4CB12D79C22DB60012167CD71C0A573F2C076137DB488EFD2A159352BCB26492"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\logs\\knn_t002\\bert_crf.log",
+      "sha256": "FBC01B2D3FC361E285080C6ED7168CE9BDC082EDD85CE64E5A0984784E85C625"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\utils\\decodeUtils.py",
+      "sha256": "7D0EABB4AD4F7C69902A595AD1C24D79FBC8FD3E975C229BC37981FF3EA9844D"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\train_gp.json",
+      "sha256": "897295DA7037590544EBEF13B637BF6EEE19AC172CC4A9645DAEA3839D0474ED"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\config.py",
+      "sha256": "13FEC72737A96238CF7A3A8643267704939F96191575C4977B0CC5DF39EA4C6C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\data\\ich_ner\\mid_data\\test.json",
+      "sha256": "8CC71E235F3BABBEB3D24CD23F75B2A097AC603727D4A7DEB773E97D565CDFF6"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\data\\ich_ner\\mid_data\\pinyin2id.json",
+      "sha256": "6261EFB30256C9E16DD9DEC4DD32DD9FE8E57F479B31496DB43046D9DED2D7E7"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\checkpoints\\seed_789\\bert_pinyin_crf\\dev_history.json",
+      "sha256": "B3F98673B5C9515E6E9FBD1BD76D18F4AA7BD125A4CBA4C4834E3D163275A165"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\logs\\seed_456\\tensorboard\\bert_pinyin_crf\\events.out.tfevents.1793639445.[host]",
+      "sha256": "7EE765419DA82E2C497CD930CCC40FA0DB8C0BCF2C89737F8B4096AECFE419A5"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\utils\\commonUtils.py",
+      "sha256": "9B8EAC3E2A9317824070391E4D80528CD962BB81CDFDB5406FC8E227F659D302"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\predict_gdcq.py",
+      "sha256": "8F216AB28C6A94F43B924B932D8A3E538B3656753E7DF9A104AC94B4CBB71793"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\checkpoints\\seed_456\\bert_radical_crf\\metrics_test.json",
+      "sha256": "7BF4AC41EEA7AD6F0D617E0F1E7F8235A230FBEB6CBEB2EAC9AE86E11189A68E"
+    },
+    {
+      "path": "cluener\\_tools\\stratified_eval.py",
+      "sha256": "DF264F44A0397EC991E40018C4BA71830099162035B3BC539211D3F510ED6D6E"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\data\\ich_ner\\final_data\\feature_meta.json",
+      "sha256": "8DFD2DCFBCEE435C09C9B3FD11D207EFB76450B5467651958A623438EAFB8F1C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_789\\bert_pinyin_radical_crf\\dev_history.json",
+      "sha256": "7F18C6D66D9F8802C05381800E06FAA039C72A0F52B4F54F01D48A2BE657F4E2"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\checkpoints\\seed_123\\bert_bilstm_crf\\dev_history.json",
+      "sha256": "09716797116C5DD892D239BF19A83C46765CBCE9C4DDF298059872AF11534588"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\scripts\\restart_server.sh",
+      "sha256": "C7868A5EE98DD4F03A3445BB03C9440E403A757E05719E04A17A836CCCA53F40"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\utils\\cutSentences.py",
+      "sha256": "942D7BD39FD9590C2A587B60BBD6E0B18E26048DFA9146AC2373F6CB84737501"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\data\\ich_ner\\raw_data\\dev.txt",
+      "sha256": "30F7A1D5B43C14FD117CB36F52DB4ADDB51443739C4F8FA5D9C9A9CBCFC12F1C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\logs\\seed_456\\tensorboard\\bert_pinyin_crf\\events.out.tfevents.1793437518.[host]",
+      "sha256": "86531CC6FC7EEBAD10344983C087412ED1F21A7EA551B3D6C26256C554C051BF"
+    },
+    {
+      "path": "ichner\\_ablation\\stratified_concat.md",
+      "sha256": "438C4EEA8EBF814A1933A1743645581A48F7A92B99A6570D4D2F6416F9C1115F"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\utils\\__init__.py",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "ichner\\_tools\\build_docx.py",
+      "sha256": "99885BDAD9F46D50B0AEB15F9A453ABCB90C3F031EA024EE7034C105EF60F0C8"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\utils\\commonUtils.py",
+      "sha256": "9B8EAC3E2A9317824070391E4D80528CD962BB81CDFDB5406FC8E227F659D302"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\gen_pinyin2id.py",
+      "sha256": "3CF612676CDDAE481EE53C2930A1751559B15749510E92A53F04FA25A90D48C1"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\outputs\\ich_ner\\seed_789\\args.json",
+      "sha256": "D000C0EF6A08831C20EEA32AA5024B140D6A4CBAAECA0CEC39EE1A2F59B3E12B"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\utils\\metricsUtils.py",
+      "sha256": "E980D2CDCE79ACC85E1FA70872560D40B5D4F5CDF455CF7408AA8E89EF0F6CEB"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_gate_pinyin_radical\\metrics_test.json",
+      "sha256": "0F153D6BBF18C31B4A71716E18EEC24F08CDCBE84AA5072C12327CBCC62F7874"
+    },
+    {
+      "path": "cluener\\summary_cluener_seed789.md",
+      "sha256": "F398D87E2FA19024FECBE5C7AA91C55E43DC59EC8679AF3B989EF1333EEFCF13"
+    },
+    {
+      "path": "cluener\\data\\cluener\\mid_data\\train.json",
+      "sha256": "E3E540195C1C46391B0FE8BD59E86ABC3306145A191D29CF5F07C33A5268100A"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\logs\\seed_789\\tensorboard\\bert_bilstm_crf\\events.out.tfevents.1793645862.[host]",
+      "sha256": "3BEF5832C157647B7771D508EB0A4B3BB645D8EEE6FEE75DC14EACF078A725F7"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\logs\\seed_456\\tensorboard\\bert_radical_crf\\events.out.tfevents.1793439357.[host]",
+      "sha256": "B6B25F471458FF620517A8A0FE588F8FEA738D0862AE0099DBF6098BD4E28EE6"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\datasets\\cluener\\README.md",
+      "sha256": "4CB12D79C22DB60012167CD71C0A573F2C076137DB488EFD2A159352BCB26492"
+    },
+    {
+      "path": "probes\\bndner\\pkg\\selftest_bnd.py",
+      "sha256": "478BFD230478FDAC91EA4FC2ACA11C06D4C411D72F8FC81B3199B994D604A4F7"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_gate_pinyin_radical\\metrics_test.json",
+      "sha256": "9BB8ADA13229B09D307FA7C26597A19CFA138D31347C9732EA260715E3B459F1"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\predict_gdcq.py",
+      "sha256": "8F216AB28C6A94F43B924B932D8A3E538B3656753E7DF9A104AC94B4CBB71793"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_concat_pinyin_radical\\dev_history.json",
+      "sha256": "B495E3B19A3D354D26DE9B85D5E35A76F6ACFC5E617FEE61DB2A1D86CF6719EB"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\logs_old_20251029\\bert_crf_cluener.log",
+      "sha256": "D51298441E907D4FB726EC19589ABC6AED57CA3ADA02D2831EB949853187BF67"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\logs\\seed_123\\bert_pinyin_crf.log",
+      "sha256": "DB17D480C4A5B712A75A5F2C993EB5DDE8842DD8140F3626FE7975B99D2FD8E0"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_concat_pinyin_radical\\best_dev.json",
+      "sha256": "BCE5A8641D2D0E8F154DAFB94C384387DF7107EC1A846F46503783A5B1767E47"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\bert_base_model.py",
+      "sha256": "056E01D806F6E80FF114CD376C08B99E7875E0002B513BC92B7C4DB3F0A4B13D"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\scripts\\start_server.sh",
+      "sha256": "BE23B29B2A472E8BCAB6DE4CD59631A05AC0D3B2ECE476DF8B856FFB1624F266"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\main.py",
+      "sha256": "6EEF1B1C536B0D0D20381D1074883D8E93784EFB1CC6FC7AFD6DCBAEE8958896"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\logs\\seed_789\\tensorboard\\bert_radical_crf\\events.out.tfevents.1793450082.[host]",
+      "sha256": "BF4F0715C7C37ABA56C3DB2606B62D879821B1334BCB0A603B661B377880A118"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\analyze_errors.py",
+      "sha256": "D6B4D36937B3CD297BA67D2EBB96BB587D3C50C0662A437B3B7EE6C7E073F235"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\variant.json",
+      "sha256": "340CBFEB24286900F70C417FE197AD59909901E3B2ABEDF1D683DC53F6CA4546"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\convert_onnx\\convert_onnx.py",
+      "sha256": "0E664D7CFACDD7EF21E8686A29EDFB60E9F1A6EA993FA24665AFB6F8CF93B825"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\cut.py",
+      "sha256": "0D0E1953FF3CCE97A08E135A9F95E043015BD58F95B85517B4C17B0B0D030035"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\main.py",
+      "sha256": "DAD17ADA08D5BBAC7F35578A50A9D97EDCCD52A55B38416BFB39D44520933E26"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\data_augment\\aug.py",
+      "sha256": "BFB6F9B2F8A469B5794CFEF62861DF355D3EA9DA633EDCCBAFB6A80551B754B2"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\config.py",
+      "sha256": "13FEC72737A96238CF7A3A8643267704939F96191575C4977B0CC5DF39EA4C6C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\seed_789\\bert_crf\\args.json",
+      "sha256": "5CD14692D81831F50DCCFD316E21EAEF37302DFEFC7DDBE0EC268A0D980E94B2"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_bert_pinyin_crf\\best_dev.json",
+      "sha256": "BE6904E3FD34811A295FF13B18C0C5E95F46959E373FBFDE9FA605DCEA44754E"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\checkpoints\\seed_789\\bert_pinyin_crf\\best_dev.json",
+      "sha256": "E1FE5AD800C3E494FD0BA806C98BC0B54963831D1B43C1ED1C0F49C8E92CD4D4"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\utils\\trainUtils.py",
+      "sha256": "DE45B90539877EC220E8749C1523CC5A92378D9F7905483E814719E40A8250AD"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\utils\\trainUtils.py",
+      "sha256": "DE45B90539877EC220E8749C1523CC5A92378D9F7905483E814719E40A8250AD"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\preprocess_ich.py",
+      "sha256": "B1A6DD3104BD03E270432DF47B741A1CFDC76F8315975822E014CB5ABB01A561"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\scripts\\restart_server.sh",
+      "sha256": "C7868A5EE98DD4F03A3445BB03C9440E403A757E05719E04A17A836CCCA53F40"
+    },
+    {
+      "path": "ichner\\prepare_ich_ner_splits.py",
+      "sha256": "A26BEE38C5DA2A879E13978A38331B3D7A0D9F0972B98E7E41977D38DB134FE4"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_456\\tensorboard\\cluener_bert_crf\\events.out.tfevents.1793531136.[host]",
+      "sha256": "280BDA86E013B8799643BFE8482CA7E2F2361181CBDC200485B970FC64F1705C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\scripts\\stop_server.sh",
+      "sha256": "5CBDAF2987F2E7C24707A2A64B7918602A940FCACA57B8F3E9B79957E578A7A3"
+    },
+    {
+      "path": "probes\\retner\\pkg\\knn_retrieval.py",
+      "sha256": "1184F381683456AA8462B4A691AB256BD6753C0EE52B321D47F26B90AA83EC3B"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_456\\bert_pinyin_radical_crf\\predictions_test.json",
+      "sha256": "95442BE242322A59CB283E4DBD41EF8C72B0134AECA19EE0456D295C3845B621"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\utils\\commonUtils.py",
+      "sha256": "9B8EAC3E2A9317824070391E4D80528CD962BB81CDFDB5406FC8E227F659D302"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\radical2id.json",
+      "sha256": "B8A56516FA61B6DA684BA7BDFA0983E0AE7FB922F4E3400592546E7F09315F15"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\predict.py",
+      "sha256": "460FB323C7DC3DF2ED4511A23A809E124BFA01C58A4A3F5B938645BE06F761EF"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\preprocess.py",
+      "sha256": "7C11D84C23CAB8903AEC548F75ECB1B0AA86B6ABA94A2252601495BD32E78BC0"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_bert_radical_crf\\predictions_test.json",
+      "sha256": "84C74C7F561D4AFECC9ADC676C1B9CAC8F69CA0E29F3E05118C39DADFFD22701"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\logs\\seed_123\\bert_radical_crf.log",
+      "sha256": "F839510DC6CC192ECC58D1FBD2BC2785914E1167FF7B91E9862696698E33E92F"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_bert_pinyin_crf\\metrics_test.json",
+      "sha256": "B28331C2D033EFC3570AF7F8001211151D086919E92EB0932CCF06564B3024C1"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\logs\\large_seed_789\\bert_crf.log",
+      "sha256": "F805653C8DC63C7D50940697DD29AC794C8EC73D88989072840022FDE089DFFA"
+    },
+    {
+      "path": "ichner\\summary.md",
+      "sha256": "7B180B1F601A98E7967D35DFE95ECFB1DC56C1A0DB071874BCD4050E87BA6BEA"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\predict.py",
+      "sha256": "460FB323C7DC3DF2ED4511A23A809E124BFA01C58A4A3F5B938645BE06F761EF"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_ln_concat_pinyin_radical\\predictions_test.json",
+      "sha256": "37AB84961DD65E608EE57E91AAAF73820F8B0384DCF054ACCCDDF6E3C860D8B7"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_bert_radical_crf\\args.json",
+      "sha256": "1E337C1464BE2A4CA9D21FCC8C184E750306071DE3ADFFA2D51B0B875859A137"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_ln_concat_pinyin_radical\\best_dev.json",
+      "sha256": "07E2BAF817A057186D3658C50C9F7442AD52757C7718ED31BF29C3CBBEB3D4C1"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\utils\\__init__.py",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_bert_radical_crf\\dev_history.json",
+      "sha256": "F48C2FEED389AEFB9BBA6B436B42CC463552CBF151107183ABBC894DD1EBAD97"
+    },
+    {
+      "path": "ichner\\bndner\\pkg\\run_bnd.sh",
+      "sha256": "E9BE52A6D4C0BE82528621B444394BC9E0CCFDF221FD898CBC9DD36A6D7238BA"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\logs\\knn_t005\\bert_crf.log",
+      "sha256": "2963580B42DC6893C6D899CEB726AF44AF7B427C1DC31030D9AD4DF25E4F0CB5"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\variant.json",
+      "sha256": "3806B0EB6453DE099D9720E57514CB4E7A59974DB5F1F23E2974FD0D4D8ABD29"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_456\\bert_pinyin_radical_crf\\best_dev.json",
+      "sha256": "4D325801FB52074606720A71DFA486E8E775607F2F073643A56DB22EC930E55E"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\utils\\metricsUtils.py",
+      "sha256": "E980D2CDCE79ACC85E1FA70872560D40B5D4F5CDF455CF7408AA8E89EF0F6CEB"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\feature_types.py",
+      "sha256": "735EBCDE1DA1E0E5427E0FC82597A53AB679FF23CD36F6560CC57D37E9D654BB"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\variant_fromscratch.json",
+      "sha256": "0285A193189D3F7291F031FF34DFECDC99CED42CD058D14C7095EEC42D5094AC"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\logs\\seed_123\\tensorboard\\bert_pinyin_radical_crf\\events.out.tfevents.1793633682.[host]",
+      "sha256": "3B584D44A56CCD14189CBD843734EFC650733F66A510385011B69CBC407ED0F6"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_bert_radical_crf\\dev_history.json",
+      "sha256": "D6C4FFDBC43D8D7740E404E35D5B6FC9D335E4B54AC170BB30CADCD4C46B3064"
+    },
+    {
+      "path": "ichner\\retner\\README.md",
+      "sha256": "9B9BC181DB05542DD9FE925F2F791CCCEAF6A63E05B56E19C0BC8AAD60DEA294"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_bert_radical_crf\\metrics_test.json",
+      "sha256": "C1B6E3C14BD21D2FA84C7F4C189D4BD5C2774F8F425AEAA87EA3F778CD0F3D8A"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\utils\\cutSentences.py",
+      "sha256": "942D7BD39FD9590C2A587B60BBD6E0B18E26048DFA9146AC2373F6CB84737501"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\logs\\large_seed_123\\bert_crf.log",
+      "sha256": "99625DBEC1F93F13971152887153E5F594C29F478AF512A65A7F6C1B9A9A0D0A"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\large_seed_456\\bert_crf\\args.json",
+      "sha256": "7753F0005A58171E151235C84B0A315E9F080140011F201F07E6B87702A310F6"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\bert_base_model.py",
+      "sha256": "056E01D806F6E80FF114CD376C08B99E7875E0002B513BC92B7C4DB3F0A4B13D"
+    },
+    {
+      "path": "ichner\\_ablation\\logs_text\\bert_ln_concat_crf_seed456.txt",
+      "sha256": "E2834A60FEF0318046EAB40123DDBEB12A92DA3B6C8236E8498C2882BD129046"
+    },
+    {
+      "path": "ichner\\_ablation\\logs_text\\bert_concat_crf_seed456.txt",
+      "sha256": "F940C18AC1F0F73CF6E8875159084167FC75437CAFB8239F84E5AC1F6FE30A53"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\convert_to_jsonl.py",
+      "sha256": "E6E56461480EEC7E1A7090FE6FCC3074BC0B0C3F44E3918393ADE70D6FDE48D4"
+    },
+    {
+      "path": "cluener\\_tools\\check_data.py",
+      "sha256": "53121016513389323C5806C5E7A2FBD7364E00E637729F51C377433B1E8EAA6D"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_789\\cluener_bert_crf.log",
+      "sha256": "922F11CFF24B2B91D1090692382E45953BB353E9BB96339E1440CB0FC5934A69"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\cut.py",
+      "sha256": "0D0E1953FF3CCE97A08E135A9F95E043015BD58F95B85517B4C17B0B0D030035"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\seed_789\\bert_crf\\best_dev.json",
+      "sha256": "0996488B603C49DA6805ACD2D4678A742F1A63D3ACD42E412A260A6BEF71613E"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\predict_gdcq.py",
+      "sha256": "8F216AB28C6A94F43B924B932D8A3E538B3656753E7DF9A104AC94B4CBB71793"
+    },
+    {
+      "path": "cluener\\data\\cluener\\mid_data\\radical2id.json",
+      "sha256": "D8C8A77E8CF58A84F981EB9A8C8A92215620E7AD2F51DD8DD6D4EB49B0F7D32D"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\convert_onnx\\bert_ner_model_onnx.py",
+      "sha256": "6DF69D69E1F9A109A7708A55506F4AFB0AEAFD6293EB8CC615D105B1D5E8B577"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\seed_456\\bert_crf\\args.json",
+      "sha256": "0BB43C05E588B50B023C82CAF8AB25566D5491D7601E1A3407835A924C396DA0"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_bert_crf\\metrics_test.json",
+      "sha256": "4936404F2443DAC9F89C340DAEE063FC77E6084DDEBE1BA9E92495463EEBBBE6"
+    },
+    {
+      "path": "ichner\\_tools\\preflight.py",
+      "sha256": "B96BEFD2B8AF8F0604EBC4D2C1CEFF785ECFD5A24242AC2C186E4A3771424CE6"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\check_pkl.py",
+      "sha256": "0549621DD81AEBCD743CD01F0F8E2C930B45AF7285F5B2BEE45CED05CDC82FA5"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\utils\\metricsUtils.py",
+      "sha256": "E980D2CDCE79ACC85E1FA70872560D40B5D4F5CDF455CF7408AA8E89EF0F6CEB"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_123\\cluener_concat_pinyin_radical.log",
+      "sha256": "6B8D74F3871266C8C04AC886085CA7CD04CBAE1A941C2533F9EE89390CB87428"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\bert_ner_model.py",
+      "sha256": "A0657CA96AC72F974D9D2449384192DD53FC42307BE6168CF22EDBC5851B702E"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\README.md",
+      "sha256": "32D277067F90CDA555A6AAC6D2E6AD4597EBD83A3F2D8789DDB558C4E1635EA0"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\data\\ich_ner\\raw_data\\dev.txt",
+      "sha256": "30F7A1D5B43C14FD117CB36F52DB4ADDB51443739C4F8FA5D9C9A9CBCFC12F1C"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\cut.py",
+      "sha256": "0D0E1953FF3CCE97A08E135A9F95E043015BD58F95B85517B4C17B0B0D030035"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\predict.py",
+      "sha256": "460FB323C7DC3DF2ED4511A23A809E124BFA01C58A4A3F5B938645BE06F761EF"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\logs\\seed_789\\bert_pinyin_crf.log",
+      "sha256": "3EC6FF49805D20BF018FA016B5BFCB0302733389F1E607D739FC8805A9B92B79"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\outputs\\cluener\\seed_123\\metrics_valid.json",
+      "sha256": "495036E8725C6D3F036B711A65D53858CFBB0115A7EED74E43A43EDC439A9807"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_bert_pinyin_crf\\best_dev.json",
+      "sha256": "558D0137F6B2D418C99225FC01C86A981900B1991E298D92498608EB2653AFF1"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\char2radical.json",
+      "sha256": "2CCB8014927737EEDA213444AC9AC58971C55D8D5A629A26EAA477A8A184150B"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\README.md",
+      "sha256": "727F67115D0113AEE8DFD7D4244E3AFEBC356C50CF93B200AE5268BF690C6139"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_456\\cluener_bert_crf.log",
+      "sha256": "25D155F23ADCA5E8A69840AC505F26E25D02F9BFA88A4D5F81B63F07EB32F9F5"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\gate-vision.py",
+      "sha256": "1C4783B06382015DE15488FACF930E295EECAB2B8FEB147DF8D4B4C21EAA6988"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\checkpoints\\seed_123\\bert_bilstm_crf\\predictions_test.json",
+      "sha256": "252EBDA05FAC4245F0CECCE651DFBD7F1A341D9CDD9514307BBE19299A0BF7AE"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\checkpoints\\seed_456\\bert_bilstm_crf\\dev_history.json",
+      "sha256": "4B92099F93E7950EF7B770C6962A4D2882131C5C7A86797C8AEDCFC7759959F5"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\dataset.py",
+      "sha256": "1EAD6BC97C9C25854C00CCF24EC582290960519C3F10126426A4DEB4040D0116"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\logs\\knn_seed123\\bert_crf.log",
+      "sha256": "2A710CBE24A0988331C5ED46980B6FF8990F298C1E3A8EB8C0A0F7EB73044D0E"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\checkpoints\\seed_123\\bert_radical_crf\\dev_history.json",
+      "sha256": "8D42BC4CA21172ADD52B0C6ABD8937C8AC187756C8FDA86915D7983050045E00"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\checkpoints\\seed_123\\bert_bilstm_crf\\metrics_test.json",
+      "sha256": "76CD2EDAA7C033BB135AA20FC849025A1AB20EC21C944F66DB412E7F15737C7B"
+    },
+    {
+      "path": "ichner\\summary.csv",
+      "sha256": "A61D3B0AAEBAADE9F6906A56DABFAF5B36085E60D3AB9D627C6118E0D85251AA"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\large_seed_456\\bert_crf\\metrics_test.json",
+      "sha256": "E12B75A6C6974A78C6F18B90B6ACAEB4F7216222E5881E27389058C1C4484454"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\utils\\cutSentences.py",
+      "sha256": "942D7BD39FD9590C2A587B60BBD6E0B18E26048DFA9146AC2373F6CB84737501"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\preprocess_ich.py",
+      "sha256": "B1A6DD3104BD03E270432DF47B741A1CFDC76F8315975822E014CB5ABB01A561"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\convert_onnx\\convert_onnx.py",
+      "sha256": "0E664D7CFACDD7EF21E8686A29EDFB60E9F1A6EA993FA24665AFB6F8CF93B825"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\logs\\seed_123\\tensorboard\\bert_crf\\events.out.tfevents.1793626308.[host]",
+      "sha256": "35F8FEBAF11D96835E1AEEDED676D623C4C55C5ADC93F2DC2C4A64F39BCDE8CC"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_bert_crf\\dev_history.json",
+      "sha256": "34A97F5B11E624A93722C9BB425752D0942237CA52A89BB3052675B246B6535A"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_concat_pinyin_radical\\dev_history.json",
+      "sha256": "EC0D9117D7ACBD7FEA09A4654E3D59B415A75CCBE11BE57697E9554F9C98A480"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_bert_pinyin_crf\\args.json",
+      "sha256": "98DCDF9F46F6B78764E19FBF10BE557B591ED0A9AB230BBA6CE389964AC3B36D"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\datasets\\weibo\\raw_data\\weibo_ner_dev.txt",
+      "sha256": "CABA1E2B120C8171111E760BBCB5EDD4CD7C136572A2BB5AB9FF219399B7F443"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_bert_crf\\predictions_test.json",
+      "sha256": "97EBAB261952EB9C0A47AFCA199EADBCD5765E244221F7C3F1010EAA262BCF10"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_bert_pinyin_crf\\predictions_test.json",
+      "sha256": "3ABA6690345D6889C45692A9CA5A5520228D03E605149FD92697CB77019A74E0"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_bert_radical_crf\\args.json",
+      "sha256": "D11A7D0003F171E0B0FA8EA943F6C9D2713EA970C4607901288B0F601611825E"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_123\\tensorboard\\cluener_ln_concat_pinyin_radical\\events.out.tfevents.1793547198.[host]",
+      "sha256": "68962159AF2D79062B6866FC4A8A06C5291A9AB15B4329D5D91C6495D5FB4DD2"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\data\\ich_ner\\raw_data\\process_ich.py",
+      "sha256": "03961CD81D30B6F89F592865DC695CA10FB25D284C790BF9130CBDF2B0CCCC52"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_456\\cluener_bert_radical_crf.log",
+      "sha256": "17CBC6D79578417FAD497F1B013D2647F6B612B06480136752422516AA863354"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_123\\scratch_fusion\\dev_history.json",
+      "sha256": "BBCA1C97D88F50750D49D1AE1A41335F042C1207B47298B5C124D726B1308265"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\data\\ich_ner\\raw_data\\process_ich.py",
+      "sha256": "03961CD81D30B6F89F592865DC695CA10FB25D284C790BF9130CBDF2B0CCCC52"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\variant.json",
+      "sha256": "3806B0EB6453DE099D9720E57514CB4E7A59974DB5F1F23E2974FD0D4D8ABD29"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\checkpoints\\seed_789\\bert_bilstm_crf\\metrics_test.json",
+      "sha256": "710E56277018DC6DB2708F90FE38C76E8F139E5C5870810841D08524FA69E487"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\feature_types.py",
+      "sha256": "735EBCDE1DA1E0E5427E0FC82597A53AB679FF23CD36F6560CC57D37E9D654BB"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\convert_to_jsonl.py",
+      "sha256": "E6E56461480EEC7E1A7090FE6FCC3074BC0B0C3F44E3918393ADE70D6FDE48D4"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\predict_gdcq.py",
+      "sha256": "8F216AB28C6A94F43B924B932D8A3E538B3656753E7DF9A104AC94B4CBB71793"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\dev_gp.jsonl",
+      "sha256": "5FFE287C3142E1CB24F55F6C97BD0CEF5D2BCFB5BBD79A6FD95C45F256619C21"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\convert_onnx\\bert_ner_model_onnx.py",
+      "sha256": "6DF69D69E1F9A109A7708A55506F4AFB0AEAFD6293EB8CC615D105B1D5E8B577"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\scripts\\start_server.sh",
+      "sha256": "BE23B29B2A472E8BCAB6DE4CD59631A05AC0D3B2ECE476DF8B856FFB1624F266"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_123\\scratch_pinyin_radical_crf\\dev_history.json",
+      "sha256": "14BA1BDD1966DE2CD6299FB9162A69CB5DE96FA94CC72EBE155F0B148F511B42"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\char2radical.json",
+      "sha256": "2CCB8014927737EEDA213444AC9AC58971C55D8D5A629A26EAA477A8A184150B"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\bnd_seed_123\\bert_crf\\args.json",
+      "sha256": "A1E3BA4470264CFAE00D29157EA5523930FF160B1ECE03FC6E6403ED08E7B165"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\checkpoints\\seed_789\\bert_radical_crf\\args.json",
+      "sha256": "DA3CF0771E5AB705D78B2FFA3A7D4C26561A98959ED9EB3962A10DDFAD1608A5"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\predict_gdcq.py",
+      "sha256": "8F216AB28C6A94F43B924B932D8A3E538B3656753E7DF9A104AC94B4CBB71793"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\convert_onnx\\bert_ner_model_onnx.py",
+      "sha256": "6DF69D69E1F9A109A7708A55506F4AFB0AEAFD6293EB8CC615D105B1D5E8B577"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\__init__.py",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_ln_concat_pinyin_radical\\best_dev.json",
+      "sha256": "CB166A0BD1C9D99CFFF3DBCD8051CA37A41F54E90B2B08BDAA329C48741EA7A6"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\train.py",
+      "sha256": "1F28B51412FC7C4EE1D09DC38ED9C0CF2EA779D3B669B4370F5E1972F39663B2"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_789\\bert_pinyin_radical_crf\\best_dev.json",
+      "sha256": "EEDCFB7BE057C75B4C9507D301D2AF22723F6FF31C3E3333D5588D18CD712535"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\logs\\seed_789\\tensorboard\\bert_pinyin_radical_crf\\events.out.tfevents.1793650183.[host]",
+      "sha256": "B2F9896B8D9C493ED8F0D06BFB18F5A18A527FEBCD4B7D8C95DD14D2DF544617"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\train.py",
+      "sha256": "511AD74BC07700565BFC1ED9B4B76B64F0E250DC3F43C4A8971C52FCB8F52381"
+    },
+    {
+      "path": "cluener\\data\\cluener\\mid_data\\dev.json",
+      "sha256": "4CBE12E924E4C83C6EBA33BA7B061F4B9AD9F8AF1FD8A720E78F2F97EB17F41C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\data\\ich_ner\\final_data\\feature_meta.json",
+      "sha256": "8DFD2DCFBCEE435C09C9B3FD11D207EFB76450B5467651958A623438EAFB8F1C"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\feature_types.py",
+      "sha256": "735EBCDE1DA1E0E5427E0FC82597A53AB679FF23CD36F6560CC57D37E9D654BB"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\datasets\\cluener\\radical2id.json",
+      "sha256": "D8C8A77E8CF58A84F981EB9A8C8A92215620E7AD2F51DD8DD6D4EB49B0F7D32D"
+    },
+    {
+      "path": "cluener\\summary_cluener_seed123.md",
+      "sha256": "7DBD518CFDD2ECA04161F744D4C2DBD6D4547E360C387905D71946591E98BE41"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\utils\\__init__.py",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\layers\\CRF.py",
+      "sha256": "4723555D63156C11D46FA55AA998E554C58E8072908AE28C3584681223440A93"
+    },
+    {
+      "path": "ichner\\bndner\\pkg\\selftest_bnd.py",
+      "sha256": "478BFD230478FDAC91EA4FC2ACA11C06D4C411D72F8FC81B3199B994D604A4F7"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\cut.py",
+      "sha256": "0D0E1953FF3CCE97A08E135A9F95E043015BD58F95B85517B4C17B0B0D030035"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\convert_onnx\\bert_ner_model_onnx.py",
+      "sha256": "6DF69D69E1F9A109A7708A55506F4AFB0AEAFD6293EB8CC615D105B1D5E8B577"
+    },
+    {
+      "path": "ichner\\_tools\\dirdiff.py",
+      "sha256": "17E75E789595F43253475E3FEC56DEA9A79937CD6F3E75CD1214FF3310F8D759"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\checkpoints\\seed_456\\bert_radical_crf\\dev_history.json",
+      "sha256": "8C6D4CA45C9D22C4714B13FE564DC349FAB72F1330DD0781750AB4F8787BCE9D"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\knowledge_distillation\\kd.py",
+      "sha256": "080601A4A74CB482C99DBDB8C5E08D389372DDEDD232EFD36A694CA6356E8621"
+    },
+    {
+      "path": "cluener\\logs_cluener\\run123.log",
+      "sha256": "E4B43E713A12EC797E8FC3E0CBB84FAFEB734B4EE5E726D467DF54DAE9A8E657"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\checkpoints\\seed_789\\bert_pinyin_crf\\predictions_test.json",
+      "sha256": "EB430FBAF0C6E2099211A112C37C260E49411C02C0B111820A7F4E104C00F508"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_concat_pinyin_radical\\args.json",
+      "sha256": "D326494684B775D8BCF7F2EDE2C72F15C7AC56D36E96718B8B823E9F8F384C57"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\scripts\\templates\\predict.html",
+      "sha256": "6FF9E0F12C4398067725815555A3082D1F4705CB531D38899D475C592E50EB56"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\predict.py",
+      "sha256": "460FB323C7DC3DF2ED4511A23A809E124BFA01C58A4A3F5B938645BE06F761EF"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\logs\\seed_456\\tensorboard\\bert_bilstm_crf\\events.out.tfevents.1793637577.[host]",
+      "sha256": "5500B058AEF641963A94686C7C927418923D94C57CA4EC2B02EABD8187FAD1C2"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\utils\\__init__.py",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\checkpoints\\seed_123\\bert_radical_crf\\predictions_test.json",
+      "sha256": "CAC0176F350AFA69BD48E1540B6AA819C55323F06C010AA99A74E0EF206C078D"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_bert_pinyin_crf\\dev_history.json",
+      "sha256": "6C6FDB3B0B4C4260F7DFD2BD26D52C2D297E87CE171097FD902F1B2438C2E0B0"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\large_seed_789\\bert_crf\\metrics_test.json",
+      "sha256": "AC30198719D3B9D49001D1C50469F7D2845A4D50B6CBC4FDC53A54E8260452BF"
+    },
+    {
+      "path": "ichner\\scratch_probe2.log",
+      "sha256": "9B8910B455DDF36F05F60BABD0C6AB9F3EE7D934F9A9EA4BAD1D5F557A2B454B"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\gen_pinyin2id.py",
+      "sha256": "3CF612676CDDAE481EE53C2930A1751559B15749510E92A53F04FA25A90D48C1"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\logs\\seed_456\\bert_pinyin_crf.log",
+      "sha256": "6ACFF238910061850F2EB2C2FF40126153419A5B22F24B8638B4DFE31FC1EA4F"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\data\\ich_ner\\mid_data\\radical2id.json",
+      "sha256": "AF5E10A49E430FFF31CB8D9C7F95A3A340CB5F386E402218D8AD525DF6357DB3"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\scripts\\templates\\predict.html",
+      "sha256": "6FF9E0F12C4398067725815555A3082D1F4705CB531D38899D475C592E50EB56"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\dev_gp.json",
+      "sha256": "CFA5C62ABEE77F585518610AAE3ABF7604B54F487E5CEC6DF67A820E699544CE"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\config.py",
+      "sha256": "13FEC72737A96238CF7A3A8643267704939F96191575C4977B0CC5DF39EA4C6C"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\datasets\\cluener\\test.json",
+      "sha256": "5CA36F6FBE29230A6E3244110FCD9487FC2F5A672F5BFEBA82A30F0ECE72AA69"
+    },
+    {
+      "path": "cluener\\logs_cluener\\run789.log",
+      "sha256": "7326B9DB6085D7D952A7EE02DEAEE90979CAAD6052F6F8D916232A9192448038"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\data\\ich_ner\\mid_data\\pinyin2id.json",
+      "sha256": "6261EFB30256C9E16DD9DEC4DD32DD9FE8E57F479B31496DB43046D9DED2D7E7"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\large_seed_123\\bert_crf\\args.json",
+      "sha256": "2B6B7018B8CF24865BE51C72A7F75822F7CEEA198132BEE3CC50C7A64A52755D"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_bert_radical_crf\\best_dev.json",
+      "sha256": "8F985526CBC3D0166C67446362F792424D2C225CEB13ADBBA9D873C48BFF7D1F"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\scripts\\templates\\predict.html",
+      "sha256": "6FF9E0F12C4398067725815555A3082D1F4705CB531D38899D475C592E50EB56"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\dataset.py",
+      "sha256": "1EAD6BC97C9C25854C00CCF24EC582290960519C3F10126426A4DEB4040D0116"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_789\\tensorboard\\cluener_bert_crf\\events.out.tfevents.1793531136.[host]",
+      "sha256": "92C4DD228CF0986D5E43EC43FFBDD1B4F43C7087B6B180B21C4F604394B3BA7D"
+    },
+    {
+      "path": "ichner\\retner\\pkg\\selftest_knn.py",
+      "sha256": "5C32756A1993024457C4E86A50EDDAEC2279740F8873FCFDA9FDB7F69CAF439B"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\data\\ich_ner\\mid_data\\labels.json",
+      "sha256": "E96E90E0533B073AB40C0932D49D5E3D870F3309E13F6518FDFC66479F916072"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\妯″瀷璇存槑.md",
+      "sha256": "D024623E0F6729FC169D9DD6BFBD8AB2670271AD99AA9A3B0F71C415A45E3910"
+    },
+    {
+      "path": "ichner\\run_all.py",
+      "sha256": "47CC8285778C5DD33383E2379C9CC085E5E95670FB7C70FA8801311E779E7F0D"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\feature_types.py",
+      "sha256": "735EBCDE1DA1E0E5427E0FC82597A53AB679FF23CD36F6560CC57D37E9D654BB"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_bert_crf\\metrics_test.json",
+      "sha256": "32AEC48066D1B11510C7C5AEA26EA4C1593FA4EB21B926214898275FA13AD6F5"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_bert_radical_crf\\best_dev.json",
+      "sha256": "8255E3A9FEB78CABFB38F52EE24ED57513400173A08F1AE364D1F9E388851B20"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\utils\\metricsUtils.py",
+      "sha256": "E980D2CDCE79ACC85E1FA70872560D40B5D4F5CDF455CF7408AA8E89EF0F6CEB"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\utils\\commonUtils.py",
+      "sha256": "9B8EAC3E2A9317824070391E4D80528CD962BB81CDFDB5406FC8E227F659D302"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_bert_crf\\predictions_test.json",
+      "sha256": "8D334223A3B178C35B3B0EB53024F8A22353681A94E1AFD280633935B07A665D"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\scripts\\server.py",
+      "sha256": "27204DA2AA55AD017CCE65715363136E9CDE4F91652FC02FC5B989F0EBC9AE6A"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\scripts\\stop_server.sh",
+      "sha256": "5CBDAF2987F2E7C24707A2A64B7918602A940FCACA57B8F3E9B79957E578A7A3"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\README.md",
+      "sha256": "727F67115D0113AEE8DFD7D4244E3AFEBC356C50CF93B200AE5268BF690C6139"
+    },
+    {
+      "path": "cluener\\data\\cluener\\mid_data\\test.json",
+      "sha256": "FF9006D545236056B5FC85E9D62CF35A7E25A65C6490E1FB0B83E77772A17F36"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\checkpoints\\seed_456\\bert_pinyin_crf\\metrics_test.json",
+      "sha256": "4465A1957E91415EDB7467B25AFABA102BD905D6EC218A758CA069D72A3A943C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\utils\\__init__.py",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\variant_fromscratch.json",
+      "sha256": "88A7D9077B544A1D0628AB8717060ED85071F7A6594499E6D9542B3C5F9240C5"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_789\\bert_pinyin_radical_crf\\args.json",
+      "sha256": "6B9DA6F22B12E200CEBED140A5B14C14BD1632C7F60F36CA7F11DBA2D192A676"
+    },
+    {
+      "path": "ichner\\_fixed_mid_data\\dev.json",
+      "sha256": "D1495C2E5E382E9A1D74FD2827AF241C684D6313660A1D46A0AF4646417B6D3D"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\layers\\CRF.py",
+      "sha256": "4723555D63156C11D46FA55AA998E554C58E8072908AE28C3584681223440A93"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\variant.json",
+      "sha256": "9233D78D11705D2F563A552F96F8D7B83817AB9CE7EAB39671D9AD0459F04E93"
+    },
+    {
+      "path": "ichner\\retner\\pkg\\knn_retrieval.py",
+      "sha256": "1184F381683456AA8462B4A691AB256BD6753C0EE52B321D47F26B90AA83EC3B"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\data\\ich_ner\\raw_data\\dev.txt",
+      "sha256": "30F7A1D5B43C14FD117CB36F52DB4ADDB51443739C4F8FA5D9C9A9CBCFC12F1C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\seed_123\\bert_crf\\predictions_test_baseline.json",
+      "sha256": "24AC9A31D8AFC79A93E6A409C381E0920B1DADEAEB380A7D5A55EC12DCAC573A"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\gen_pinyin2id.py",
+      "sha256": "3CF612676CDDAE481EE53C2930A1751559B15749510E92A53F04FA25A90D48C1"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_123\\tensorboard\\cluener_bert_pinyin_crf\\events.out.tfevents.1793536132.[host]",
+      "sha256": "CCA46C07972DC8DDBD57B68CF6B64B983D8F5C7FF00E8B9149833BFAE73D4090"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\logs\\seed_789\\tensorboard\\bert_crf\\events.out.tfevents.1793644392.[host]",
+      "sha256": "A3BE5D3C39C42BCB577BBA7AF5ADC6015CC962E3E75C017CE16B08D47E381F3D"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\dev.json",
+      "sha256": "D1495C2E5E382E9A1D74FD2827AF241C684D6313660A1D46A0AF4646417B6D3D"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_bert_crf\\dev_history.json",
+      "sha256": "323DA5FF5F4934FE6503434D0931A0ACE1084B4559D43C4D23CBC851BCEE657A"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\data\\ich_ner\\raw_data\\train.txt",
+      "sha256": "B428F3022F9715AFA8563D40B921034A8B7681675E30C83205845B4A20986F18"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\gen_pinyin2id.py",
+      "sha256": "3CF612676CDDAE481EE53C2930A1751559B15749510E92A53F04FA25A90D48C1"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\knowledge_distillation\\kd.py",
+      "sha256": "080601A4A74CB482C99DBDB8C5E08D389372DDEDD232EFD36A694CA6356E8621"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\data\\ich_ner\\mid_data\\ich_ner_128_cut.txt",
+      "sha256": "32E57915F9E48839E390BF83CD1A8E88A9392AD1D50A04D200BEB84D51BE7AFF"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\logs_old_20251029\\bert_bilstm_crf_cluener.log",
+      "sha256": "D5D85DA8BF78950C62E7B56116A08CC65D62C607A0F28C54EAAFB9AE5D1E62B4"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\checkpoints\\seed_123\\bert_pinyin_crf\\args.json",
+      "sha256": "061C93258A9034001B3FE210C6CC58B35624A05E5576E969A6889D1D438AFE56"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\scripts\\server.py",
+      "sha256": "27204DA2AA55AD017CCE65715363136E9CDE4F91652FC02FC5B989F0EBC9AE6A"
+    },
+    {
+      "path": "ichner\\ich_ner_split_stats.json",
+      "sha256": "FDA6A2DE5D34A48DA98D1096DCFD356A2AB0B226748CB6B0014D7FE1CCA60C4D"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\models\\GlobalPointerFused.py",
+      "sha256": "A9A75B2150E8ABF3C3026D23947F53C6612016FF61C7087B9BBE3E6ACA6F16F4"
+    },
+    {
+      "path": "cluener\\run_cluener.py",
+      "sha256": "AE6EDC57A92ACBCD5946BC07ABE1BFFA85548AE0968CC7BB932440BC6D1D878E"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\preprocess_ich.py",
+      "sha256": "6C0411B355F6359992D847206C9CCB24D28D528BE24D402B7D809616DEFE026A"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\seed_456\\bert_crf\\dev_history.json",
+      "sha256": "B17EB4219E0C965A52D7AC02BCE302A44079F1E05A2D241FECDAD94F6E16984B"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\bert_ner_model.py",
+      "sha256": "A0657CA96AC72F974D9D2449384192DD53FC42307BE6168CF22EDBC5851B702E"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\utils\\__init__.py",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\utils\\metricsUtils.py",
+      "sha256": "E980D2CDCE79ACC85E1FA70872560D40B5D4F5CDF455CF7408AA8E89EF0F6CEB"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\layers\\CRF.py",
+      "sha256": "4723555D63156C11D46FA55AA998E554C58E8072908AE28C3584681223440A93"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\build_radical_map.py",
+      "sha256": "78983BC36BF01C96ED40117421D95946521A6544E96D0DBAC71860FC59D7D845"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\outputs\\ich_ner\\seed_789\\metrics_test.json",
+      "sha256": "E8284B559CF4DF46F91E02A7494A15BA6339FCCB3A2AB2D66F27A50690217DD4"
+    },
+    {
+      "path": "cluener\\_tools\\smoke_cluener.py",
+      "sha256": "A92272143EBE7445EA03C1108E4A92C56B1B95842A466D6334E87F2EE78ED76A"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\seed_789\\bert_crf\\predictions_test.json",
+      "sha256": "E275CBD7D374E800B61F7D5CDD0560A647D2A1FD38F29FF6141E631ECBB57A85"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\seed_123\\scratch_crf\\args.json",
+      "sha256": "06960F6CF8723BC7D6B433B1EC05412777F637DCCB8114ACE154A3EE131320BD"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\seed_123\\scratch_crf\\metrics_test.json",
+      "sha256": "ECFBFC0B4665BB2903786E50E971B30E62239017A216F90AF3DBDA9DD9B1115E"
+    },
+    {
+      "path": "ichner\\run_all.log",
+      "sha256": "0815D49AC35E344E632A8B9A2EF16F8E81B74955F44AE46E94432F635958824F"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_gate_pinyin_radical\\predictions_test.json",
+      "sha256": "396DCFC1397F283C274A021B1626FFF38E400E590CE532BC62374C4CADA18789"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\seed_123\\bert_crf\\dev_history.json",
+      "sha256": "44EC61C0F2B05FA6E99059F0B72795DDC47E75E4FE86FDD2DD0059C7623455C5"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\dataset.py",
+      "sha256": "1EAD6BC97C9C25854C00CCF24EC582290960519C3F10126426A4DEB4040D0116"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\utils\\commonUtils.py",
+      "sha256": "9B8EAC3E2A9317824070391E4D80528CD962BB81CDFDB5406FC8E227F659D302"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\data\\ich_ner\\mid_data\\test.json",
+      "sha256": "8CC71E235F3BABBEB3D24CD23F75B2A097AC603727D4A7DEB773E97D565CDFF6"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\data\\ich_ner\\raw_data\\train.txt",
+      "sha256": "B428F3022F9715AFA8563D40B921034A8B7681675E30C83205845B4A20986F18"
+    },
+    {
+      "path": "cluener\\data\\cluener\\final_data\\feature_meta.json",
+      "sha256": "D22C94748F8928D38B1CCFF34EB77B4A40751045D7CDEC1164B5689A43DF6C49"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_bert_crf\\args.json",
+      "sha256": "F32F8E3A1D2F1DF9A3C82E1F065B050648A8F94665F65CBBE04586B691AA5646"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\data\\ich_ner\\mid_data\\labels.json",
+      "sha256": "E96E90E0533B073AB40C0932D49D5E3D870F3309E13F6518FDFC66479F916072"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\cut.py",
+      "sha256": "0D0E1953FF3CCE97A08E135A9F95E043015BD58F95B85517B4C17B0B0D030035"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\utils\\cutSentences.py",
+      "sha256": "942D7BD39FD9590C2A587B60BBD6E0B18E26048DFA9146AC2373F6CB84737501"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\knowledge_distillation\\kd.py",
+      "sha256": "080601A4A74CB482C99DBDB8C5E08D389372DDEDD232EFD36A694CA6356E8621"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\scripts\\test_requests.py",
+      "sha256": "04D69B6C8BD87650EFFD545C4A176776C37A2B930F2111F6BFD2493A682BBCC2"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\data\\ich_ner\\mid_data\\dev.json",
+      "sha256": "D1495C2E5E382E9A1D74FD2827AF241C684D6313660A1D46A0AF4646417B6D3D"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\scripts\\restart_server.sh",
+      "sha256": "C7868A5EE98DD4F03A3445BB03C9440E403A757E05719E04A17A836CCCA53F40"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_789\\tensorboard\\cluener_gate_pinyin_radical\\events.out.tfevents.1793550947.[host]",
+      "sha256": "9AE07B2CC36D5A08570D4CF6A203821811371011262C7AEE91FEE3382909E79A"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\data\\ich_ner\\mid_data\\radical2id.json",
+      "sha256": "AF5E10A49E430FFF31CB8D9C7F95A3A340CB5F386E402218D8AD525DF6357DB3"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\logs\\seed_123\\tensorboard\\bert_radical_crf\\events.out.tfevents.1793428529.[host]",
+      "sha256": "FD68D5E28B07879A99493271B078852E0F4F7E12375A02BF83A9A98004B69383"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\logs\\large_seed_123\\tensorboard\\bert_crf\\events.out.tfevents.1793680594.[host]",
+      "sha256": "2A668B60CF4BFBF2704D9EA97AE6C9130548B462E2EA5116219200260FB57A2B"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\checkpoints\\seed_789\\bert_radical_crf\\best_dev.json",
+      "sha256": "F6E5132E3D43E938105CD59C4CCEBE3A84C37F885FE7ACE317CBE16D0C586E04"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_bert_pinyin_crf\\predictions_test.json",
+      "sha256": "16D6D85D55A1618C282DFCAB592F824F57F0E529DD5ADD34AFC2718A5428C381"
+    },
+    {
+      "path": "cluener\\_tools\\prepare_cluener.py",
+      "sha256": "78F398CC7800E9804C46AD0357850AAFC227CB74413A247908F975782233D728"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_bert_radical_crf\\predictions_test.json",
+      "sha256": "0D7A307D8DE00FC297B89E258AF9CAEA8B6B4F347A8C0EA27CC807B12F38AFFB"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\knowledge_distillation\\kd.py",
+      "sha256": "080601A4A74CB482C99DBDB8C5E08D389372DDEDD232EFD36A694CA6356E8621"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\config.py",
+      "sha256": "13FEC72737A96238CF7A3A8643267704939F96191575C4977B0CC5DF39EA4C6C"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\datasets\\cluener\\dev.json",
+      "sha256": "90036B59832E007C45D11EAFE5ED80549F58A18A29AAA7FE8B1229622C69EC38"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\preprocess.py",
+      "sha256": "7C11D84C23CAB8903AEC548F75ECB1B0AA86B6ABA94A2252601495BD32E78BC0"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\feature_types.py",
+      "sha256": "735EBCDE1DA1E0E5427E0FC82597A53AB679FF23CD36F6560CC57D37E9D654BB"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\selftest_knn.py",
+      "sha256": "5C32756A1993024457C4E86A50EDDAEC2279740F8873FCFDA9FDB7F69CAF439B"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_456\\tensorboard\\cluener_concat_pinyin_radical\\events.out.tfevents.1793543527.[host]",
+      "sha256": "3140788ACCA17D22FBA7893424CFBC27B15E0E4C1B209C724C1C4FFE69673681"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\utils\\decodeUtils.py",
+      "sha256": "7D0EABB4AD4F7C69902A595AD1C24D79FBC8FD3E975C229BC37981FF3EA9844D"
+    },
+    {
+      "path": "cluener\\logs_cluener\\gp789.log",
+      "sha256": "33E7EB7608CA0350C4E42E84907C77EC46B487B756F5387F82B96CD08549F1B0"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\predict.py",
+      "sha256": "460FB323C7DC3DF2ED4511A23A809E124BFA01C58A4A3F5B938645BE06F761EF"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_gate_pinyin_radical\\predictions_test.json",
+      "sha256": "CE23BC4EB8A91C0F8FEB48DDBE0511A3A5192C7BE96D5C4C73759217F0F91021"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\convert_onnx\\convert_onnx.py",
+      "sha256": "0E664D7CFACDD7EF21E8686A29EDFB60E9F1A6EA993FA24665AFB6F8CF93B825"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\predict.py",
+      "sha256": "460FB323C7DC3DF2ED4511A23A809E124BFA01C58A4A3F5B938645BE06F761EF"
+    },
+    {
+      "path": "ichner\\bndner\\README.md",
+      "sha256": "C3813EECD3105226AFEC2749A043A842D740ABA1C0D70FB4131266F4D3187D1B"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\models\\GlobalPointer.py",
+      "sha256": "32D5716854B8C12B1844A71E31795CE7A78CB5754974C9AE4935E002265CFB34"
+    },
+    {
+      "path": "cluener\\stratified_cluener_s123.md",
+      "sha256": "116DA41AA73BCA9ABFFAFB7641C3FFECD8E67E87043A475B33DA6A0B791C6CFF"
+    },
+    {
+      "path": "ichner\\_fixed_mid_data\\test.json",
+      "sha256": "8CC71E235F3BABBEB3D24CD23F75B2A097AC603727D4A7DEB773E97D565CDFF6"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\bert_ner_model.py",
+      "sha256": "A0657CA96AC72F974D9D2449384192DD53FC42307BE6168CF22EDBC5851B702E"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_789\\cluener_ln_concat_pinyin_radical.log",
+      "sha256": "9E3B89E62B89ADD957207C68746079A392DBF0F4F01872FD09971D2A64A4A736"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\logs\\seed_123\\bert_crf.log",
+      "sha256": "BDE6542212E6DDC876950D3CE898D3D34F66B64EC29189A9AA3603AA2AA101FA"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\preprocess_ich.py",
+      "sha256": "B1A6DD3104BD03E270432DF47B741A1CFDC76F8315975822E014CB5ABB01A561"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\utils\\decodeUtils.py",
+      "sha256": "7D0EABB4AD4F7C69902A595AD1C24D79FBC8FD3E975C229BC37981FF3EA9844D"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\logs\\seed_456\\tensorboard\\bert_pinyin_radical_crf\\events.out.tfevents.1793441196.[host]",
+      "sha256": "311B4BF89CC4779F02417FE013E675213368F534C8F9678BFE98742F6BBD4A5A"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\README.md",
+      "sha256": "727F67115D0113AEE8DFD7D4244E3AFEBC356C50CF93B200AE5268BF690C6139"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\scripts\\server.py",
+      "sha256": "27204DA2AA55AD017CCE65715363136E9CDE4F91652FC02FC5B989F0EBC9AE6A"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\bert_ner_model.py",
+      "sha256": "1569D365EA8D64C4E675858196948E3203B4D99C4448CF3AE7A86368E944ADA4"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\__init__.py",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\cut.py",
+      "sha256": "0D0E1953FF3CCE97A08E135A9F95E043015BD58F95B85517B4C17B0B0D030035"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\scripts\\restart_server.sh",
+      "sha256": "C7868A5EE98DD4F03A3445BB03C9440E403A757E05719E04A17A836CCCA53F40"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\knowledge_distillation\\kd.py",
+      "sha256": "080601A4A74CB482C99DBDB8C5E08D389372DDEDD232EFD36A694CA6356E8621"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_456\\bert_pinyin_radical_crf\\args.json",
+      "sha256": "C9AA00D7824B66C252430141931C7343C0C3CA8A51CB149FE86180574136B075"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\mini_train_gp.jsonl",
+      "sha256": "E7DAD34FA6702BA56B9A6F9EEAB8635D58D51199F4FD29788D916FAFBADE6207"
+    },
+    {
+      "path": "ichner\\_tools\\rescore_correct_gold.py",
+      "sha256": "FCE7EE59A8832297915B22EB2F997BC5B6A9178A3A31CCEA8BAD59B15A918641"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\make_mini_data.py",
+      "sha256": "BA70C3E8078EE3ED3B22BA74408361CA758AA916E332414FBE332C4E3B23D742"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\logs\\large_seed_456\\bert_crf.log",
+      "sha256": "186CFBD040AB0E03AD157203EE988394A4AB77A03EBE38D39980828F1C69D908"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\test_radical.py",
+      "sha256": "6643D1941E590D1CF5A4A0FB527E3DB2755F3BD29E167374BF498C39ABBADF41"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\seed_123\\bert_crf\\predictions_test.json",
+      "sha256": "24AC9A31D8AFC79A93E6A409C381E0920B1DADEAEB380A7D5A55EC12DCAC573A"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\evaluate.py",
+      "sha256": "3840E20D9CD0B67EC48DAD93FF6298FF01D55CE4756F42687B3DDB6F4DE5B73E"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\__init__.py",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "ichner\\bndner\\pkg\\bnd_utils.py",
+      "sha256": "3AD9637CFACE4B053094EBA1E7C558F81DF0D885DD1563F7F2A66734DE470F11"
+    },
+    {
+      "path": "probes\\bndner\\pkg\\run_bnd.sh",
+      "sha256": "E9BE52A6D4C0BE82528621B444394BC9E0CCFDF221FD898CBC9DD36A6D7238BA"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\scripts\\start_server.sh",
+      "sha256": "BE23B29B2A472E8BCAB6DE4CD59631A05AC0D3B2ECE476DF8B856FFB1624F266"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\apply_knn_patch.py",
+      "sha256": "58BA2AD5FCBCFB471E2B53AC242382C060BD8BE7CB5B27AC2BA06FDEAA4EA977"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\data\\ich_ner\\mid_data\\Dictionary.json",
+      "sha256": "25B25F3FEBD49E0517EACA39C25D507E74C39398372D99826626489B308FA20A"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\variant_fromscratch.json",
+      "sha256": "B649177FDB20308BF3D45ADFDC20A236CDA58AB1F51D7CF499E5C7F1969856F5"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\large_seed_456\\bert_crf\\predictions_test.json",
+      "sha256": "1774D60FE9BB9BC9A617F6BF0EE1C2FA0B8452CC93078DC87921A9EEBFE1DDD8"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\outputs\\cluener\\seed_789\\metrics_valid.json",
+      "sha256": "F8B11F0401D0CB949D6826C2F7CB7BCCC700BA028A266FBF2B73CC287172078E"
+    },
+    {
+      "path": "ichner\\_tools\\struct_by_system.py",
+      "sha256": "166891EAA43A1F9F9F900EC4B99D0FBCD8338B5A819AAC5F77165C71EEDAAC74"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_123\\scratch_pinyin_radical_crf\\metrics_test.json",
+      "sha256": "13D29B69F50277B6AB84C61FA906035CE372BE1906E17551BF028866A4C644F7"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\predict.py",
+      "sha256": "460FB323C7DC3DF2ED4511A23A809E124BFA01C58A4A3F5B938645BE06F761EF"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_456\\bert_pinyin_radical_crf\\dev_history.json",
+      "sha256": "388C7CC9D2B7507A9AB97070666035D7513AC27129648DA4CAC74F1DF5867864"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_123\\scratch_fusion\\metrics_test.json",
+      "sha256": "F95D1CA81CDFD68D12EDB5479ABFECD3C5AEE2D16888D867875E8F16672099FD"
+    },
+    {
+      "path": "ichner\\_tools\\smoke_concat.py",
+      "sha256": "D833C0EFC17696324839526790F7463FBCF37793C044F495E0351CA595E64893"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\data\\ich_ner\\mid_data\\Dictionary_radical_simplified.json",
+      "sha256": "4F4EB506D5D454E6FDC6EF65F19AFCB0CA124AAA77CF0AFD96904846AEC57D5D"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\logs_old_20251029\\bilstm_crf_cluener.log",
+      "sha256": "7B585591B52003623C089BF9888C44018DA38169A00146E55677064C03B7F4CD"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\logs_old_20251029\\bert_bilstm_crf_cluener.log",
+      "sha256": "644A08625A9BD540D67413677CB5AA3074FFA093D13EDECFE0D2B75C4D51CDE6"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\outputs\\cluener\\seed_456\\metrics_valid.json",
+      "sha256": "284F5746C6E2A4E3F3A9B72560EA10EBBC2FA6910521816DC4CA6F8029D4170C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\large_seed_123\\bert_crf\\predictions_test.json",
+      "sha256": "ED2C633AA689857CE4DE996F11E4FDD99D4CC4FF7854CD2CB10A7E3BE2DFF208"
+    },
+    {
+      "path": "ichner\\_fixed_mid_data\\nor_ent2id.json",
+      "sha256": "6D82F32F72B970FCE04B564079ECEC89580A6610DDCA640D51B029DAC958679C"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\train_gp.jsonl",
+      "sha256": "9B40E929D0126D274B208A752964CC91506B4D5267E4A2A259028C188D84C05B"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\convert_onnx\\convert_onnx.py",
+      "sha256": "0E664D7CFACDD7EF21E8686A29EDFB60E9F1A6EA993FA24665AFB6F8CF93B825"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\outputs\\ich_ner\\seed_123\\predictions_test.json",
+      "sha256": "C875FD57EBF8ECADBC06DC9189428521DEC3B8961EC1EF054C03D4629B9BE457"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\feature_types.py",
+      "sha256": "735EBCDE1DA1E0E5427E0FC82597A53AB679FF23CD36F6560CC57D37E9D654BB"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\variant_fromscratch.json",
+      "sha256": "0285A193189D3F7291F031FF34DFECDC99CED42CD058D14C7095EEC42D5094AC"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_bert_radical_crf\\dev_history.json",
+      "sha256": "55AA0A06D93A886ADBD5E501DF48127FBB5A6B8261EBDA238E1684D38B6BEA3C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\data\\ich_ner\\raw_data\\test.txt",
+      "sha256": "ACA505EB7DB517D57AC472A94F67F9647C7A34328F813D2D98B95BB183DF1564"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_concat_pinyin_radical\\best_dev.json",
+      "sha256": "039BF316C95A06D6DFA267C8D6B54162293057F3C9582C80E10F050C9EE326D4"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\logs\\seed_789\\tensorboard\\bert_pinyin_crf\\events.out.tfevents.1793448251.[host]",
+      "sha256": "1CF5B6364DCEBA124885C422A19C4E85D693AF6857615CDAF21049A0EED5F4F7"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\datasets\\cluener\\ent2id.json",
+      "sha256": "4E53FE7C68692A0AC9EC354AFC823FDDCB0FF5866B1CFE0C6675564E6617E6CE"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\.gitignore",
+      "sha256": "E40202BD95DF012F796C4B0492581CD3563B8CCD7BAD204FED32C379445E8820"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\bert_ner_model.py",
+      "sha256": "FB910C717B8B048430F6DFC68BA166C62B7AAA7DE180F6FE873ED41FA79B290A"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\scripts\\restart_server.sh",
+      "sha256": "C7868A5EE98DD4F03A3445BB03C9440E403A757E05719E04A17A836CCCA53F40"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\outputs\\ich_ner\\seed_123\\metrics_test.json",
+      "sha256": "DCBA56F18AE23B27E70AEBB56E5D654E0061C4143AA6E7714AEF6CC20E90FAB7"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\__init__.py",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\knowledge_distillation\\kd.py",
+      "sha256": "080601A4A74CB482C99DBDB8C5E08D389372DDEDD232EFD36A694CA6356E8621"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\preprocess.py",
+      "sha256": "7C11D84C23CAB8903AEC548F75ECB1B0AA86B6ABA94A2252601495BD32E78BC0"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\gate-vision.py",
+      "sha256": "1C4783B06382015DE15488FACF930E295EECAB2B8FEB147DF8D4B4C21EAA6988"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\selftest_bnd.py",
+      "sha256": "478BFD230478FDAC91EA4FC2ACA11C06D4C411D72F8FC81B3199B994D604A4F7"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\data\\ich_ner\\mid_data\\labels.json",
+      "sha256": "E96E90E0533B073AB40C0932D49D5E3D870F3309E13F6518FDFC66479F916072"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\make_mini_data.py",
+      "sha256": "BA70C3E8078EE3ED3B22BA74408361CA758AA916E332414FBE332C4E3B23D742"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\__init__.py",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\data\\ich_ner\\mid_data\\nor_ent2id.json",
+      "sha256": "6D82F32F72B970FCE04B564079ECEC89580A6610DDCA640D51B029DAC958679C"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\variant.json",
+      "sha256": "6B38F48EE499F3B2E19F643D4FC1FBA94BA17E24C7C3AD292E747A35B0F9357E"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\pretrained_models\\.gitignore",
+      "sha256": "3226BEA9F0491CBCB62456DAB2894106A98500300555C1BE9F4228FC2CDF90B5"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_gate_pinyin_radical\\metrics_test.json",
+      "sha256": "5C9C310B2473058B889B5CB8E44399D46A5AD55830F81AFCF171653DBDFD9B6C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\convert_onnx\\convert_onnx.py",
+      "sha256": "0E664D7CFACDD7EF21E8686A29EDFB60E9F1A6EA993FA24665AFB6F8CF93B825"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_bert_crf\\best_dev.json",
+      "sha256": "9240581FABC8F3B6938E713DD257E5C9537413F83A06775242AEFAA46E426DF7"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\outputs\\ich_ner\\seed_123\\args.json",
+      "sha256": "37DD4E73CA925D0779C82C66F5FA103AA1A21CD038BFD9E18D723A09B17866FB"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\logs\\seed_123\\scratch_crf.log",
+      "sha256": "CF4BD8D7E04E9B53751E366FF1A3BEE0A070F292C5942E7168F0C4137EDA6B88"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\logs\\seed_123\\tensorboard\\scratch_crf\\events.out.tfevents.1793635982.[host]",
+      "sha256": "6A15D88BE390C6A679D0EAB9EDEE5A60735E5B6949F544B1C397EC7CE4207573"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\scripts\\templates\\predict.html",
+      "sha256": "6FF9E0F12C4398067725815555A3082D1F4705CB531D38899D475C592E50EB56"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\dev_gp.jsonl",
+      "sha256": "1CEEDF1D07798A5FE4327F744A545DE173F24F92A5E6D7BBFA82A6058EFFF273"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\data\\ich_ner\\raw_data\\test.txt",
+      "sha256": "ACA505EB7DB517D57AC472A94F67F9647C7A34328F813D2D98B95BB183DF1564"
+    },
+    {
+      "path": "ichner\\retner\\pkg\\run_knn.sh",
+      "sha256": "C90819644091C5E4CC65B17AB5DA6073AC1F1A4589C7479DFDDCAE5F369203E5"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\config.py",
+      "sha256": "47ABDC3E391285E2696305D7FAA01AC8C15463EB44DAFF616F347DFE8E01C284"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\utils\\__init__.py",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\__init__.py",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\outputs\\cluener\\seed_456\\metrics_test.json",
+      "sha256": "91E985B2AB191B39B1A08B0C4BABCA0687FA443DD14F5B32AB6352215FDE4C96"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\checkpoints\\seed_456\\bert_bilstm_crf\\best_dev.json",
+      "sha256": "6041D2A0CFDBFF41485846B8183B12C08358045D85E46963A36A0010C49767A9"
+    },
+    {
+      "path": "cluener\\logs_cluener\\gp123.log",
+      "sha256": "FEBE3A3F1014E7153538943975E9A591A48366B4C28DA44D8931BEEB53C0D684"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_456\\tensorboard\\cluener_gate_pinyin_radical\\events.out.tfevents.1793550916.[host]",
+      "sha256": "10274183AB3F3DA5DB57C3D49F9FEEAEFF19795F523973D60194C1241941CF1C"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_ln_concat_pinyin_radical\\dev_history.json",
+      "sha256": "EAB68199884CF85EB882FB6C69DC9FC602296622747D6C759BF7DC8A1DEECF2C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\utils\\decodeUtils.py",
+      "sha256": "7D0EABB4AD4F7C69902A595AD1C24D79FBC8FD3E975C229BC37981FF3EA9844D"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_gate_pinyin_radical\\best_dev.json",
+      "sha256": "923DE91D290F8F19DAE27A7FB9A89DA8CEC0F9092E1AC53A0E893C1AB113B10A"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\bnd_seed_123\\bert_crf\\dev_history.json",
+      "sha256": "1DD71036E1AD1D6E9BA2C6A719F0CCD6BE4D28803CB827B52FB60B0C633703EA"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\scripts\\restart_server.sh",
+      "sha256": "C7868A5EE98DD4F03A3445BB03C9440E403A757E05719E04A17A836CCCA53F40"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\scripts\\test_requests.py",
+      "sha256": "04D69B6C8BD87650EFFD545C4A176776C37A2B930F2111F6BFD2493A682BBCC2"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_ln_concat_pinyin_radical\\args.json",
+      "sha256": "86E6778805752E3FA5210D9FE6DE0C81622325EB69D72949D9A22A0A734618BF"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\seed_123\\scratch_crf\\best_dev.json",
+      "sha256": "B91EB1BC9060AB55C61A8C881310817B09C31E92121105EC29C3B4A44FB30574"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\large_seed_456\\bert_crf\\best_dev.json",
+      "sha256": "22AC95AB682D9878D758B37D51075977E38EEFEF0138E83D065D38C48C924F76"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\variant_fromscratch.json",
+      "sha256": "DBFF0057A0917A59672CE7BCA23F56E5E40848D22B7F4877CDC06B4DA1BFED37"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\utils\\cutSentences.py",
+      "sha256": "942D7BD39FD9590C2A587B60BBD6E0B18E26048DFA9146AC2373F6CB84737501"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\bert_base_model.py",
+      "sha256": "056E01D806F6E80FF114CD376C08B99E7875E0002B513BC92B7C4DB3F0A4B13D"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\utils\\metricsUtils.py",
+      "sha256": "E980D2CDCE79ACC85E1FA70872560D40B5D4F5CDF455CF7408AA8E89EF0F6CEB"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\utils\\decodeUtils.py",
+      "sha256": "7D0EABB4AD4F7C69902A595AD1C24D79FBC8FD3E975C229BC37981FF3EA9844D"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\checkpoints\\seed_456\\bert_bilstm_crf\\metrics_test.json",
+      "sha256": "025B0F1F8DE8F68CAAC6774035D76764ED6E3DB715E8484C32991DB5A216CDB9"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\data\\ich_ner\\mid_data\\ich_ner_128_cut.txt",
+      "sha256": "32E57915F9E48839E390BF83CD1A8E88A9392AD1D50A04D200BEB84D51BE7AFF"
+    },
+    {
+      "path": "cluener\\requirements.txt",
+      "sha256": "5173A518DBADEEFF0DCC90BDA6854E007FAB158E7C6282C24A407335C65BD000"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\checkpoints\\seed_123\\bert_pinyin_crf\\best_dev.json",
+      "sha256": "4F3B39951F62B04ADA27D9CF89EC2F48CD67222A7146263365BD5645235C7F65"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\train_gp.jsonl",
+      "sha256": "C160BE39A3C2F5A6F1ED7C881AB79264F0906576BBB568E90FB61BEB3D88E368"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\variant_fromscratch.json",
+      "sha256": "88A7D9077B544A1D0628AB8717060ED85071F7A6594499E6D9542B3C5F9240C5"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\char2radical.json",
+      "sha256": "2CCB8014927737EEDA213444AC9AC58971C55D8D5A629A26EAA477A8A184150B"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\outputs\\cluener\\seed_123\\args.json",
+      "sha256": "FB3EBD1C5CD3A1CF69B8AB28BAB2CCC41874E6A8B48EED118627CBF9CE699034"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\variant_fromscratch.json",
+      "sha256": "233583837A0F1BACE23202D8F8FE64F2640F40388FCE650752C97E50DA51BF50"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\variant.json",
+      "sha256": "5C894A2F436C889CC7E226B88F3FDCBB8D6B5B3358C9A55CD4677468B4C90F22"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\preprocess.py",
+      "sha256": "7C11D84C23CAB8903AEC548F75ECB1B0AA86B6ABA94A2252601495BD32E78BC0"
+    },
+    {
+      "path": "ichner\\_ablation\\run.txt",
+      "sha256": "EC2AB9FEE9BBDBFF218810C18AD63014E844DDE5A27B21574B7281761F911623"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_gate_pinyin_radical\\dev_history.json",
+      "sha256": "E19E32C0499E60D4C7E104586EDCF9691BB221B7430A5166833E067C319CDA6A"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\seed_456\\bert_crf\\best_dev.json",
+      "sha256": "4AFC31ABBE305013A4F0F92850C1A7351CF201B08150C2636FCDD684CD5C8BEC"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\data\\ich_ner\\raw_data\\dev.txt",
+      "sha256": "30F7A1D5B43C14FD117CB36F52DB4ADDB51443739C4F8FA5D9C9A9CBCFC12F1C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\dataset.py",
+      "sha256": "1EAD6BC97C9C25854C00CCF24EC582290960519C3F10126426A4DEB4040D0116"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\logs\\seed_789\\bert_pinyin_radical_crf.log",
+      "sha256": "A1808DD38996E97B0BE1223A634BFE3EF9AFCB5A8C785E24C4FDFAD48F9DDD95"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\scripts\\stop_server.sh",
+      "sha256": "5CBDAF2987F2E7C24707A2A64B7918602A940FCACA57B8F3E9B79957E578A7A3"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\pinyin2id.json",
+      "sha256": "5325E96B3C2BA30D4111FB85B618CCE3E934B2255EF94D9EB7B6E822E2D9BB93"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\logs\\seed_789\\bert_radical_crf.log",
+      "sha256": "0BDED9C07D2FD57E54E129AC3E6F0E662B1ABFBEED29597DC953C17693FA76DA"
+    },
+    {
+      "path": "ichner\\_ablation\\logs_text\\bert_ln_concat_crf_seed123.txt",
+      "sha256": "A253CC72E91C4E03F173624C1DF6449EDE50BF63B24E632A959A978F2C34F147"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\logs\\seed_123\\tensorboard\\bert_bilstm_crf\\events.out.tfevents.1793629266.[host]",
+      "sha256": "FCA7BC263DAD37B90CE1435282FA37CDB3B4D64C0EAB953DE1039D5F11B5950C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\scripts\\templates\\predict.html",
+      "sha256": "6FF9E0F12C4398067725815555A3082D1F4705CB531D38899D475C592E50EB56"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\checkpoints\\seed_456\\bert_pinyin_crf\\best_dev.json",
+      "sha256": "B29B6EAE73B26E37A45A811EAB5341DB9EE6538AE8813F7F657284E17939E43E"
+    },
+    {
+      "path": "cluener\\sweep_cluener_thr10.md",
+      "sha256": "0CCDF24DCB9E43A3E298846B8E7237A27C94906C8E202A3723CBEE05A6F32F2F"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\ent2id.json",
+      "sha256": "12FC40C0A6E60465A62116E74FCA1498740258980186BA4D97E23B412E187BF3"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\bert_base_model.py",
+      "sha256": "056E01D806F6E80FF114CD376C08B99E7875E0002B513BC92B7C4DB3F0A4B13D"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\scripts\\restart_server.sh",
+      "sha256": "C7868A5EE98DD4F03A3445BB03C9440E403A757E05719E04A17A836CCCA53F40"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\scripts\\server.py",
+      "sha256": "27204DA2AA55AD017CCE65715363136E9CDE4F91652FC02FC5B989F0EBC9AE6A"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\seed_123\\bert_crf\\best_dev.json",
+      "sha256": "7E522CB98BA7E764BD56EA47B35310F179E918835351BAC22801033E81CCB931"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_789\\cluener_bert_pinyin_crf.log",
+      "sha256": "026D2BE22A8FED2FEA34B247B8A70DA6F860CA8928F019996647916A664CD92C"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_789\\cluener_gate_pinyin_radical.log",
+      "sha256": "AD71C4B351B7A81B9D7DA5F6915CB041B36560ABFCC65323B3AE6742764E33E7"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\train_fused.py",
+      "sha256": "E2EDEB8E758DD98EBE2B2FF814A7EE43EA3276C5B81B00701B67119BADA09D54"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\utils\\metricsUtils.py",
+      "sha256": "E980D2CDCE79ACC85E1FA70872560D40B5D4F5CDF455CF7408AA8E89EF0F6CEB"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\logs_old_20251029\\bert_bilstm_crf_cluener.log",
+      "sha256": "F77C4DCFCA224C1E2AFDF1358317492F21AEA893E26C30A5CD0087A352E2E69A"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_456\\cluener_concat_pinyin_radical.log",
+      "sha256": "2056E8473CDFCD0D57749064DB7180569C63D10A3F5EDD629086359E078DBDF7"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\data\\ich_ner\\raw_data\\test.txt",
+      "sha256": "ACA505EB7DB517D57AC472A94F67F9647C7A34328F813D2D98B95BB183DF1564"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\scripts\\restart_server.sh",
+      "sha256": "C7868A5EE98DD4F03A3445BB03C9440E403A757E05719E04A17A836CCCA53F40"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\bert_base_model.py",
+      "sha256": "056E01D806F6E80FF114CD376C08B99E7875E0002B513BC92B7C4DB3F0A4B13D"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\preprocess.py",
+      "sha256": "F88B0D6BF84B4C7B8BDF7867971DE965B5D980401283304F56FA9C687CFEF23A"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_gate_pinyin_radical\\best_dev.json",
+      "sha256": "EA4A192BBD0F288A78F3A62855F2D9F290E1F50638A301B936E333A3763AA90D"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\utils\\trainUtils.py",
+      "sha256": "DE45B90539877EC220E8749C1523CC5A92378D9F7905483E814719E40A8250AD"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\bnd_seed_123\\bert_crf\\predictions_test.json",
+      "sha256": "4F957C8F7457E3611A6526A86895ABB102C8E363347C5D4DF58E02FD5605AA4C"
+    },
+    {
+      "path": "probes\\bndner\\pkg\\analyze_errors.py",
+      "sha256": "D6B4D36937B3CD297BA67D2EBB96BB587D3C50C0662A437B3B7EE6C7E073F235"
+    },
+    {
+      "path": "ichner\\_tools\\check_data.py",
+      "sha256": "53121016513389323C5806C5E7A2FBD7364E00E637729F51C377433B1E8EAA6D"
+    },
+    {
+      "path": "cluener\\_tools\\smoke_gp.py",
+      "sha256": "FAD49EE32E45E2DD9A539EF577CA7309793C97BA6AA6457281F3D19784C9C4D4"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\scripts\\start_server.sh",
+      "sha256": "BE23B29B2A472E8BCAB6DE4CD59631A05AC0D3B2ECE476DF8B856FFB1624F266"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_456\\tensorboard\\cluener_bert_radical_crf\\events.out.tfevents.1793539836.[host]",
+      "sha256": "7EF501DFC8CD859FD2A095537259AC41952E741C220A202AE51B4615DA42B26C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\data\\ich_ner\\mid_data\\dev.json",
+      "sha256": "D1495C2E5E382E9A1D74FD2827AF241C684D6313660A1D46A0AF4646417B6D3D"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\large_seed_789\\bert_crf\\best_dev.json",
+      "sha256": "25F9BBE15DB40ADD3682E324A477D2022C3D984165ABA963044E67E26635FCCE"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\logs\\seed_456\\tensorboard\\bert_radical_crf\\events.out.tfevents.1793640855.[host]",
+      "sha256": "C6F8842396E72BD36B4008783D77809285F0D4EDF54DD1B8C26798EC21E04B15"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\checkpoints\\seed_789\\bert_radical_crf\\dev_history.json",
+      "sha256": "566FEF901102D65576EF667C87C44A1ACB10248B09F139E578A33029E84883CA"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\layers\\CRF.py",
+      "sha256": "4723555D63156C11D46FA55AA998E554C58E8072908AE28C3584681223440A93"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\layers\\CRF.py",
+      "sha256": "4723555D63156C11D46FA55AA998E554C58E8072908AE28C3584681223440A93"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\checkpoints\\seed_789\\bert_bilstm_crf\\args.json",
+      "sha256": "38528E559A62C6C754400481B1D103A18BAB988F01648E9D32A0AEE385846694"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\cut.py",
+      "sha256": "0D0E1953FF3CCE97A08E135A9F95E043015BD58F95B85517B4C17B0B0D030035"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\models\\GlobalPointerFused.py",
+      "sha256": "1A7E508E06AE4DA029C8F3805FA0AB0352574DF565DC99E3CFF86BE96AC56B29"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\datasets\\cluener\\train.json",
+      "sha256": "60299D202779DC84F3C3BD81F4DC08F5323D0DBF762CB50CD62DD51AA9A871F8"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_123\\cluener_gate_pinyin_radical.log",
+      "sha256": "6C137CFD4349151CFCEADFF987D77D0947CA8494A4762796C9F7D3D0F3B7F971"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\scripts\\server.py",
+      "sha256": "27204DA2AA55AD017CCE65715363136E9CDE4F91652FC02FC5B989F0EBC9AE6A"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_123\\scratch_fusion\\args.json",
+      "sha256": "DDBAE85F7EEB2D5B925179F521C9893AC3C25110215A6C5F2CF13AD2515945F7"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\analyze_seen_unseen.py",
+      "sha256": "E85A74079E935CC65F9B52C1CD9C3EEE7F0CEA2B8FADED2330B9901F5B976AD4"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\checkpoints\\seed_123\\bert_radical_crf\\best_dev.json",
+      "sha256": "F95E2BD1ABDD76E6B341518F5F052B5DB181BC67F1ABFCBFF7497B57E4D258C3"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\data\\ich_ner\\mid_data\\test.json",
+      "sha256": "8CC71E235F3BABBEB3D24CD23F75B2A097AC603727D4A7DEB773E97D565CDFF6"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\data\\ich_ner\\mid_data\\nor_ent2id.json",
+      "sha256": "6D82F32F72B970FCE04B564079ECEC89580A6610DDCA640D51B029DAC958679C"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\preprocess_ich.py",
+      "sha256": "6C0411B355F6359992D847206C9CCB24D28D528BE24D402B7D809616DEFE026A"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\logs\\seed_123\\tensorboard\\bert_crf\\events.out.tfevents.1793627763.[host]",
+      "sha256": "6A2CBBC5911124DA492C1C662FFA39A9CD7A95B7BE432297C42CBE4C50159F40"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\logs\\seed_789\\tensorboard\\bert_pinyin_radical_crf\\events.out.tfevents.1793451916.[host]",
+      "sha256": "280C7101DC0E6FC7FE40DD6685BDE60048169515EB261F18C90069126FF9C9D5"
+    },
+    {
+      "path": "cluener\\data\\cluener\\final_data\\dev.pkl",
+      "sha256": "72BB2554F1A6D9C0F1D2D21A2FD4EB48FF283A0D29220F2441837F85B39CD479"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_ln_concat_pinyin_radical\\dev_history.json",
+      "sha256": "11D8FCD491D95053766AE59A4C3413079EE30D4BB1FB82B56297361D71181262"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_ln_concat_pinyin_radical\\dev_history.json",
+      "sha256": "51499B3107442994D72D8C708D8D60B7F4C7D9DF149CF8F3F7CDD7E52EEFFC0B"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\mini_dev_gp.jsonl",
+      "sha256": "DC8AD2635AA51575D6BB3CBC40E255BBF9B5BE417F31CB352A1C67446E92F0CF"
+    },
+    {
+      "path": "probes\\retner\\pkg\\run_knn.sh",
+      "sha256": "C90819644091C5E4CC65B17AB5DA6073AC1F1A4589C7479DFDDCAE5F369203E5"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\outputs\\cluener\\seed_456\\args.json",
+      "sha256": "FAD51B60D0740722E75A3F6F9AEA2ED168CA43EEB3A6CA66EB88CA9DCE9B8D4C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\logs\\seed_456\\tensorboard\\bert_crf\\events.out.tfevents.1793433773.[host]",
+      "sha256": "10DE29F07A4415E8EDD228AC535EB82B59D568FE83A8012395B87DFD52E6E4F8"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\variant_fromscratch.json",
+      "sha256": "233583837A0F1BACE23202D8F8FE64F2640F40388FCE650752C97E50DA51BF50"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_bert_crf\\best_dev.json",
+      "sha256": "1C3F25507B1DFCD1127FE8CCABC25251D55C559A54F2AF576B60396110BD76C5"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\knn_retrieval.py",
+      "sha256": "1184F381683456AA8462B4A691AB256BD6753C0EE52B321D47F26B90AA83EC3B"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\dataset.py",
+      "sha256": "1EAD6BC97C9C25854C00CCF24EC582290960519C3F10126426A4DEB4040D0116"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\convert_onnx\\bert_ner_model_onnx.py",
+      "sha256": "6DF69D69E1F9A109A7708A55506F4AFB0AEAFD6293EB8CC615D105B1D5E8B577"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\datasets\\cluener\\test_gp.jsonl",
+      "sha256": "6BB733A9F2C1A56FEB91BBEC9ECD0638F0F970671DFD9AA4F57E288A8900C98D"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\scripts\\templates\\predict.html",
+      "sha256": "6FF9E0F12C4398067725815555A3082D1F4705CB531D38899D475C592E50EB56"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_789\\tensorboard\\cluener_ln_concat_pinyin_radical\\events.out.tfevents.1793547246.[host]",
+      "sha256": "77C423A5CA04C94335F829AD6DAFF80F86F12FE76FD2B9B6877FD29396770918"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_gate_pinyin_radical\\dev_history.json",
+      "sha256": "D3E3D26DA89E9A7A639C9F822BD9E235A290C7401614E6EADFBB6491AFE70E6B"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\checkpoints\\seed_789\\bert_bilstm_crf\\dev_history.json",
+      "sha256": "4100E9CFD723BFA41C2A931270E5890E2E5569E0C3E6FAB10A3BB0EE8391FFE8"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\logs\\large_seed_456\\tensorboard\\bert_crf\\events.out.tfevents.1793682826.[host]",
+      "sha256": "980D188804703171DFE2577DD565AEABE2AAEE8BCDF320A0D9F27B453BE5172E"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\checkpoints\\seed_456\\bert_bilstm_crf\\predictions_test.json",
+      "sha256": "F713E054A837B04BC5E213600F4D3DC0AFD755329AD16FFE8EB208BEF99C231B"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\test.json",
+      "sha256": "8CC71E235F3BABBEB3D24CD23F75B2A097AC603727D4A7DEB773E97D565CDFF6"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\seed_456\\bert_crf\\metrics_test.json",
+      "sha256": "EB67640858154EA4E8437F68DB564E29C01427DC86E7339205917A17AB33190D"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_123\\tensorboard\\cluener_bert_radical_crf\\events.out.tfevents.1793539819.[host]",
+      "sha256": "DC18B74562F58FFD214AD70B68BA6E80C46AC51EB615E88ADC61695BFC748A61"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_456\\tensorboard\\cluener_bert_pinyin_crf\\events.out.tfevents.1793536135.[host]",
+      "sha256": "93C29D89C5A21223A0C3F2DE9EB25BB0AE2AC24B3941AB59313F7A8B9A27025C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\knowledge_distillation\\kd.py",
+      "sha256": "080601A4A74CB482C99DBDB8C5E08D389372DDEDD232EFD36A694CA6356E8621"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\datasets\\cluener\\dev.json",
+      "sha256": "EB8FEE4C8D788C4602147348D8EA040515454F2A4C97EA315C5996BF0F69356E"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_gate_pinyin_radical\\args.json",
+      "sha256": "5292E09275A3A728AE19692D8525E4A69AE1DB94C2E94583B8DF495D8382D765"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\utils\\cutSentences.py",
+      "sha256": "942D7BD39FD9590C2A587B60BBD6E0B18E26048DFA9146AC2373F6CB84737501"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\variant.json",
+      "sha256": "340CBFEB24286900F70C417FE197AD59909901E3B2ABEDF1D683DC53F6CA4546"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\seed_123\\bert_crf\\metrics_test.json",
+      "sha256": "91C369943A914D72AE7EC2757D7A9E72913FED91229C54769DE5FF91C533C79C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\run_knn.sh",
+      "sha256": "C90819644091C5E4CC65B17AB5DA6073AC1F1A4589C7479DFDDCAE5F369203E5"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "CE368C62562C5402AA32BFB97C9FA55212D1DF0E37576A9F11A9BFBF1AB6598E"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\data\\ich_ner\\mid_data\\train.json",
+      "sha256": "298B59D40C0FAC686CB6E6D8487740FE266627614DCE678C66F7629127999AB6"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\utils\\__init__.py",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\logs_old_20251029\\crf_cluener.log",
+      "sha256": "B2A5CC5A53D39EEC96CBC3B5290C1320F11884AEFEB803E44B13DC464D269733"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\bnd_seed_123\\bert_crf\\best_dev.json",
+      "sha256": "9444F34580B34FC49E7AA23F5F2A81A6135123421EA1D5C5556D8252BFD1D8B2"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\scripts\\restart_server.sh",
+      "sha256": "C7868A5EE98DD4F03A3445BB03C9440E403A757E05719E04A17A836CCCA53F40"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\bert_ner_model.py",
+      "sha256": "FB910C717B8B048430F6DFC68BA166C62B7AAA7DE180F6FE873ED41FA79B290A"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\data\\ich_ner\\raw_data\\train.txt",
+      "sha256": "B428F3022F9715AFA8563D40B921034A8B7681675E30C83205845B4A20986F18"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\README.md",
+      "sha256": "32D277067F90CDA555A6AAC6D2E6AD4597EBD83A3F2D8789DDB558C4E1635EA0"
+    },
+    {
+      "path": "cluener\\data\\cluener\\final_data\\train.pkl",
+      "sha256": "A2A4178B248492AC41A911A2532F080CB50B7664EA4865387C3678B320ABFF9B"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\data\\ich_ner\\mid_data\\train.json",
+      "sha256": "298B59D40C0FAC686CB6E6D8487740FE266627614DCE678C66F7629127999AB6"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_789\\cluener_bert_radical_crf.log",
+      "sha256": "FE55D277610BB46B223243E5C89645D09BBE9619ABC906F72538CCC87AD9FF0C"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\data\\cluener_public\\dev.json",
+      "sha256": "90036B59832E007C45D11EAFE5ED80549F58A18A29AAA7FE8B1229622C69EC38"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\data\\ich_ner\\raw_data\\dev.txt",
+      "sha256": "30F7A1D5B43C14FD117CB36F52DB4ADDB51443739C4F8FA5D9C9A9CBCFC12F1C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_123\\bert_pinyin_radical_crf\\predictions_test.json",
+      "sha256": "79163DB8D07065EE3AF0E54030648A5ACEF2983BD737FCF8C6BE3F03C9872EC6"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\predict_gp.py",
+      "sha256": "EA64FB232BF3B58F7685B2996A84321C901F531F0AB5B29CC6DAD09BF5A75678"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\predict.py",
+      "sha256": "460FB323C7DC3DF2ED4511A23A809E124BFA01C58A4A3F5B938645BE06F761EF"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\large_seed_789\\bert_crf\\dev_history.json",
+      "sha256": "1D8D1AC2623CEE225634BF494F06E277639B0FFC5E6A1ACC951414B90553CE6B"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\checkpoints\\seed_456\\bert_pinyin_crf\\args.json",
+      "sha256": "6EF98D4602ED3C36A6FBBF2D4D13E07BF139D8DD9A72C9D445EBEEE2D204263A"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\seed_789\\bert_crf\\dev_history.json",
+      "sha256": "EAA072F233E376AA117CCF69BE71BCC0D2F54C9812BC8CEF3FE7D5FC837347BD"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_456\\tensorboard\\cluener_ln_concat_pinyin_radical\\events.out.tfevents.1793547212.[host]",
+      "sha256": "19D43B6C1B0D74A6CF65DB288277085F27F7667FAC4011CFA4216BBE6BDDD348"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\scripts\\server.py",
+      "sha256": "27204DA2AA55AD017CCE65715363136E9CDE4F91652FC02FC5B989F0EBC9AE6A"
+    },
+    {
+      "path": "cluener\\data\\cluener\\mid_data\\pinyin2id.json",
+      "sha256": "48DE1E45B3944F31A159DA6FF740DAA3C5AF80CD2AA6B4B73E5888EAA4EA8682"
+    },
+    {
+      "path": "cluener\\logs_cluener\\gp456.log",
+      "sha256": "133873C4C18EE3CA99F1E55471A25BD841107572EBB0AB7A982633441E5D1DE3"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\dev.json",
+      "sha256": "919A1BA93AA7ECD1B4F0B3304AB9B261BB06FFEF6945F40B3EA8628691070DAE"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\utils\\decodeUtils.py",
+      "sha256": "7D0EABB4AD4F7C69902A595AD1C24D79FBC8FD3E975C229BC37981FF3EA9844D"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\knowledge_distillation\\kd.py",
+      "sha256": "080601A4A74CB482C99DBDB8C5E08D389372DDEDD232EFD36A694CA6356E8621"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\checkpoints\\seed_123\\bert_radical_crf\\metrics_test.json",
+      "sha256": "C11BC25D0D0EA42F761E5FC186AF58596B597B17C59F97E85BACC50A9F3925CD"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\train.json",
+      "sha256": "8DE934B132DDCE587420C2B8864F2300F5792373EC15BBD77A3D913295C8B570"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\large_seed_123\\bert_crf\\metrics_test.json",
+      "sha256": "8CB88A029CB01FFC184935994223E4A1550325889F84155BDA4EB7F625DDE506"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\bert_base_model.py",
+      "sha256": "056E01D806F6E80FF114CD376C08B99E7875E0002B513BC92B7C4DB3F0A4B13D"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\data\\ich_ner\\final_data\\feature_meta.json",
+      "sha256": "8DFD2DCFBCEE435C09C9B3FD11D207EFB76450B5467651958A623438EAFB8F1C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_789\\bert_pinyin_radical_crf\\predictions_test.json",
+      "sha256": "7412DEFE6FBEA426EB2350869D75CCDD833DFA270AD9EFB0D53B5B056457F775"
+    },
+    {
+      "path": "cluener\\data\\cluener\\mid_data\\nor_ent2id.json",
+      "sha256": "B663FC23F57D77A9171B83CDE906FB9FB89139036988D0D016A22268034F4326"
+    },
+    {
+      "path": "cluener\\_tools\\sync_code.py",
+      "sha256": "B23EF324AE6527F8189294F808204BF5531BAE9794378DF73EB2B12E9CD43F08"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\char2radical.json",
+      "sha256": "2CCB8014927737EEDA213444AC9AC58971C55D8D5A629A26EAA477A8A184150B"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\utils\\trainUtils.py",
+      "sha256": "DE45B90539877EC220E8749C1523CC5A92378D9F7905483E814719E40A8250AD"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\checkpoints\\seed_123\\bert_bilstm_crf\\best_dev.json",
+      "sha256": "259756243266FFE74E50A983378C77F1D01F4273C1434E07E3A63A6B6DC559A3"
+    },
+    {
+      "path": "ichner\\requirements.txt",
+      "sha256": "5173A518DBADEEFF0DCC90BDA6854E007FAB158E7C6282C24A407335C65BD000"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\logs\\seed_123\\tensorboard\\bert_bilstm_crf\\events.out.tfevents.1793424725.[host]",
+      "sha256": "21A42C781B97C9365788952904DFC2D0AA09C60AAEA0ED732E6ABF6B2F36FDB3"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\utils\\trainUtils.py",
+      "sha256": "DE45B90539877EC220E8749C1523CC5A92378D9F7905483E814719E40A8250AD"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\logs\\seed_123\\tensorboard\\bert_pinyin_crf\\events.out.tfevents.1793630753.[host]",
+      "sha256": "16C40ACF3F5A33653475D19ABF8A8331F1B3EC8BDB3F2E403B458DE2079B767E"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\seed_789\\bert_crf\\metrics_test.json",
+      "sha256": "F3A946E3C3658A22AC4CDD207D515B37E21F45FCFC6FF0ED8AD2F86F493C0D58"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\logs\\seed_456\\tensorboard\\bert_crf\\events.out.tfevents.1793635790.[host]",
+      "sha256": "663BD717AD56C34FD4BA4762012762C1C28784ADA3F5AFE3E56B02F21496621F"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\preprocess.py",
+      "sha256": "7C11D84C23CAB8903AEC548F75ECB1B0AA86B6ABA94A2252601495BD32E78BC0"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\mini_dev_gp.jsonl",
+      "sha256": "DC8AD2635AA51575D6BB3CBC40E255BBF9B5BE417F31CB352A1C67446E92F0CF"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\utils\\__init__.py",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\logs\\seed_789\\tensorboard\\bert_radical_crf\\events.out.tfevents.1793648774.[host]",
+      "sha256": "DAC187573B5CE78D3433BB3C776C609115A9D8DD8572CCF93263814E34D8BC47"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\data_augment\\aug.py",
+      "sha256": "BFB6F9B2F8A469B5794CFEF62861DF355D3EA9DA633EDCCBAFB6A80551B754B2"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\preprocess.py",
+      "sha256": "7C11D84C23CAB8903AEC548F75ECB1B0AA86B6ABA94A2252601495BD32E78BC0"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\predict_gdcq.py",
+      "sha256": "8F216AB28C6A94F43B924B932D8A3E538B3656753E7DF9A104AC94B4CBB71793"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_concat_pinyin_radical\\predictions_test.json",
+      "sha256": "8C7D1D22840FF0331EC3EF0831BF9AA0C0535BC71D657B3FAA458F17772F5D17"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\scripts\\test_requests.py",
+      "sha256": "04D69B6C8BD87650EFFD545C4A176776C37A2B930F2111F6BFD2493A682BBCC2"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\logs\\bnd_seed_123\\tensorboard\\bert_crf\\events.out.tfevents.1793687876.[host]",
+      "sha256": "95EDA8CCA673186574FF17D784F2C789F9E12464FAA385BFCA34FE1708C82D6E"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\scripts\\server.py",
+      "sha256": "27204DA2AA55AD017CCE65715363136E9CDE4F91652FC02FC5B989F0EBC9AE6A"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\checkpoints\\seed_456\\bert_radical_crf\\best_dev.json",
+      "sha256": "2A4BEC861F1FAE5A8D271C568A4F8C2707EEDAE6C5D9BACF301545382D93BB27"
+    },
+    {
+      "path": "ichner\\_tools\\smoke_gp.py",
+      "sha256": "FAD49EE32E45E2DD9A539EF577CA7309793C97BA6AA6457281F3D19784C9C4D4"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\checkpoints\\seed_456\\bert_radical_crf\\predictions_test.json",
+      "sha256": "0594DF97B1CA7AB1245A71285338D97545BF011DF9E2A7A3616B39019D1DB31D"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\data\\cluener_public\\cluener_predict.json",
+      "sha256": "E5941746FB67FF96DC3AD88AF32BEBD1DF23B6B65315377F3508ECA0EB8DBF35"
+    },
+    {
+      "path": "ichner\\bndner\\pkg\\apply_bnd_patch.py",
+      "sha256": "C96247FEB6466161880A8B381B5E920D68F4728326A177C6D809331BE7368523"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\scripts\\start_server.sh",
+      "sha256": "BE23B29B2A472E8BCAB6DE4CD59631A05AC0D3B2ECE476DF8B856FFB1624F266"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_gate_pinyin_radical\\predictions_test.json",
+      "sha256": "E38F35E1C2E24B4D7C34A91836464D4D8DC1B23A31D60995A779D15A9BA8E8AC"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\scripts\\start_server.sh",
+      "sha256": "BE23B29B2A472E8BCAB6DE4CD59631A05AC0D3B2ECE476DF8B856FFB1624F266"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\checkpoints\\seed_123\\bert_pinyin_crf\\metrics_test.json",
+      "sha256": "C00C782B5715310A0259CEAA2A95234FA13C1BC7DD7FD6736D1D9F08C9E6507A"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\convert_onnx\\bert_ner_model_onnx.py",
+      "sha256": "6DF69D69E1F9A109A7708A55506F4AFB0AEAFD6293EB8CC615D105B1D5E8B577"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\.gitignore",
+      "sha256": "E40202BD95DF012F796C4B0492581CD3563B8CCD7BAD204FED32C379445E8820"
+    },
+    {
+      "path": "ichner\\_tools\\rarity_correct_gold.py",
+      "sha256": "E53BE326E7B00159DB903353BC3D8496CDE40CFE61A6C98D20DD98809CF29428"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\main.py",
+      "sha256": "6EEF1B1C536B0D0D20381D1074883D8E93784EFB1CC6FC7AFD6DCBAEE8958896"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\utils\\cutSentences.py",
+      "sha256": "942D7BD39FD9590C2A587B60BBD6E0B18E26048DFA9146AC2373F6CB84737501"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\outputs\\cluener\\seed_123\\metrics_test.json",
+      "sha256": "57BF7C834DBDC318B6847C5054CB3ED2A1DA203D291AE75DBCE3762B065CC4AE"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\datasets\\weibo\\raw_data\\weibo_ner_train.txt",
+      "sha256": "BFA532D85DB1C8C79DE4F4DD234C5D535AF2F4372A90603A9A31612C5CA5EF51"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\char2radical.json",
+      "sha256": "2CCB8014927737EEDA213444AC9AC58971C55D8D5A629A26EAA477A8A184150B"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\convert_onnx\\bert_ner_model_onnx.py",
+      "sha256": "6DF69D69E1F9A109A7708A55506F4AFB0AEAFD6293EB8CC615D105B1D5E8B577"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\data_augment\\aug.py",
+      "sha256": "BFB6F9B2F8A469B5794CFEF62861DF355D3EA9DA633EDCCBAFB6A80551B754B2"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_bert_pinyin_crf\\metrics_test.json",
+      "sha256": "6C705B3A2DF21A078BAC78B6E69BAD9E76E9E87CFC776CD49CB4DEC9FA4BDF82"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\utils\\trainUtils.py",
+      "sha256": "DE45B90539877EC220E8749C1523CC5A92378D9F7905483E814719E40A8250AD"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\data\\ich_ner\\mid_data\\dev.json",
+      "sha256": "D1495C2E5E382E9A1D74FD2827AF241C684D6313660A1D46A0AF4646417B6D3D"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\logs_old_20251029\\bert_crf_cluener.log",
+      "sha256": "F178FA0008CD7A5092633D3050DD23FF5DE053BB0958AFD6EE4E63F81CD35CE1"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\outputs\\cluener\\seed_789\\metrics_test.json",
+      "sha256": "D6562041E5243ED224216F100F784A1CCBDA91586BD4E97C53274BD640EB4EEE"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\common\\utils.py",
+      "sha256": "7FD9AD90BBC3074BCB36B6C167D35712E45363CE87878E3E03401709269F59A6"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\checkpoints\\seed_123\\bert_radical_crf\\args.json",
+      "sha256": "8CC4160A4282FA5DC72736E68705BAA5FD452A8376A04133541B294FD2C34FCF"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_123\\cluener_bert_pinyin_crf.log",
+      "sha256": "13DB23B8514C697042E2B34D102D46DAE2B1396085F87D9F269494472C341931"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\scripts\\start_server.sh",
+      "sha256": "BE23B29B2A472E8BCAB6DE4CD59631A05AC0D3B2ECE476DF8B856FFB1624F266"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\datasets\\cluener\\train.json",
+      "sha256": "DE0AC8B5C4C648A89959FAB0DEDCF97AEB3813CC836E55730767C2F69ABC4DEE"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_bert_pinyin_crf\\args.json",
+      "sha256": "7B88E30541FF78AF52D5B371619B8379E0C81E53C10F55441C5F0A72C6775D03"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\outputs\\ich_ner\\seed_456\\metrics_valid.json",
+      "sha256": "183B3461F929B1C5B361240C4975EAA3DA04CE4F34553F093E765D78AA56FB67"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\utils\\decodeUtils.py",
+      "sha256": "7D0EABB4AD4F7C69902A595AD1C24D79FBC8FD3E975C229BC37981FF3EA9844D"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\scripts\\server.py",
+      "sha256": "27204DA2AA55AD017CCE65715363136E9CDE4F91652FC02FC5B989F0EBC9AE6A"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\run_bnd.sh",
+      "sha256": "E9BE52A6D4C0BE82528621B444394BC9E0CCFDF221FD898CBC9DD36A6D7238BA"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_789\\tensorboard\\cluener_concat_pinyin_radical\\events.out.tfevents.1793543559.[host]",
+      "sha256": "BC881F7962D318C0C078834EE6C2B16DBEA045AA8B25291FE9662B69A78A4C2A"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\logs_old_20251029\\preprocess_weibo.log",
+      "sha256": "D1651D089DDC2AAF2ED1D1264B6F56E91FBF2B448EC3EB1EF0380F5845B31C7F"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\scripts\\stop_server.sh",
+      "sha256": "5CBDAF2987F2E7C24707A2A64B7918602A940FCACA57B8F3E9B79957E578A7A3"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\logs\\bnd_seed_123\\bert_crf.log",
+      "sha256": "E799C9CB68B05E83F9D24C806EBDC564ECE95A920AC81BF8FA48A4D0358F17C6"
+    },
+    {
+      "path": "ichner\\_ablation\\logs_text\\bert_ln_concat_crf_seed789.txt",
+      "sha256": "AEA6C8FE1A892C9AE338CC4050067B77780EBEF62E5962439E9B78C5600308F3"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\dataset.py",
+      "sha256": "1EAD6BC97C9C25854C00CCF24EC582290960519C3F10126426A4DEB4040D0116"
+    },
+    {
+      "path": "cluener\\data\\cluener\\mid_data\\labels.json",
+      "sha256": "11FAC03E324804161DA8AF7C8D392F1028552B07EBE5292C7C3311C2EA33965E"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\logs\\seed_789\\bert_crf.log",
+      "sha256": "32F28AE04EA8691CAF69CE648444EF47A86D35B5AEF3978A28881D9F61012C00"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\SimHei.ttf",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\convert_onnx\\bert_ner_model_onnx.py",
+      "sha256": "6DF69D69E1F9A109A7708A55506F4AFB0AEAFD6293EB8CC615D105B1D5E8B577"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\data\\ich_ner\\mid_data\\nor_ent2id.json",
+      "sha256": "6D82F32F72B970FCE04B564079ECEC89580A6610DDCA640D51B029DAC958679C"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\scripts\\templates\\predict.html",
+      "sha256": "6FF9E0F12C4398067725815555A3082D1F4705CB531D38899D475C592E50EB56"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_bert_pinyin_crf\\metrics_test.json",
+      "sha256": "012597C95A84346E1E6041E71F6EAD9BC0869EC09A55BC112D03F115F3100988"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\outputs\\ich_ner\\seed_123\\metrics_valid.json",
+      "sha256": "060AEF474B3C61E98B216CD9BA370163B14133CCAB0E324687AA9915825FC878"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\data\\cluener_public\\train.json",
+      "sha256": "60299D202779DC84F3C3BD81F4DC08F5323D0DBF762CB50CD62DD51AA9A871F8"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\gen_pinyin2id.py",
+      "sha256": "3CF612676CDDAE481EE53C2930A1751559B15749510E92A53F04FA25A90D48C1"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\outputs\\ich_ner\\seed_456\\args.json",
+      "sha256": "CBB7DBE013336647FF624079F48AFB0D2A939CEC9DB7DACB752DA490A61603F3"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\convert_onnx\\convert_onnx.py",
+      "sha256": "0E664D7CFACDD7EF21E8686A29EDFB60E9F1A6EA993FA24665AFB6F8CF93B825"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\probe_bnd.py",
+      "sha256": "5705A94C12C91E5942E9543EFD30284B543E325D01E48D458B4FB741587A0208"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\checkpoints\\seed_123\\bert_pinyin_crf\\dev_history.json",
+      "sha256": "5ABD20753FF5854F57CD34AA839519BE94725FDAC0396311DB95537F5EA0E4E6"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_bert_crf\\metrics_test.json",
+      "sha256": "71A5AFC2FFC30DDB9ACF70C2F8807C51121267239ACAABE596609B345B43F7B6"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\knowledge_distillation\\kd.py",
+      "sha256": "080601A4A74CB482C99DBDB8C5E08D389372DDEDD232EFD36A694CA6356E8621"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_123\\bert_pinyin_radical_crf\\metrics_test.json",
+      "sha256": "D2D8B0DDB75B2ECF7835DC7026AC43E02C86FEBC9DB23B2E32FB7C07E9F9DBE7"
+    },
+    {
+      "path": "ichner\\_tools\\audit_gold.py",
+      "sha256": "99D5720E984CDA1823F9410E33A5A0BA4181467293C673399310E38187D454B6"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_bert_crf\\args.json",
+      "sha256": "DE1CFE5411A391D65B6489F67319ED3276B5F89F0347C09DF683871B5FA0FCD1"
+    },
+    {
+      "path": "ichner\\_tools\\smoke_test.py",
+      "sha256": "66349D69BE15BA61FED2A49CDFF8738272FCE5C6B45DAAE333D0FD27AD616EBC"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\layers\\CRF.py",
+      "sha256": "4723555D63156C11D46FA55AA998E554C58E8072908AE28C3584681223440A93"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\config.py",
+      "sha256": "13FEC72737A96238CF7A3A8643267704939F96191575C4977B0CC5DF39EA4C6C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\data\\ich_ner\\mid_data\\ich_ner_128_cut.txt",
+      "sha256": "32E57915F9E48839E390BF83CD1A8E88A9392AD1D50A04D200BEB84D51BE7AFF"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\data\\ich_ner\\mid_data\\nor_ent2id.json",
+      "sha256": "6D82F32F72B970FCE04B564079ECEC89580A6610DDCA640D51B029DAC958679C"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\__init__.py",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\data\\ich_ner\\mid_data\\char2radical.json",
+      "sha256": "2CCB8014927737EEDA213444AC9AC58971C55D8D5A629A26EAA477A8A184150B"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\bert_base_model.py",
+      "sha256": "056E01D806F6E80FF114CD376C08B99E7875E0002B513BC92B7C4DB3F0A4B13D"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\checkpoints\\seed_456\\bert_pinyin_crf\\dev_history.json",
+      "sha256": "B6B78F95CCFC11D0EA4F1FF51D76FCD9A64667FFAEFABF5FBF88D7A41C401AE1"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\logs\\seed_456\\tensorboard\\bert_bilstm_crf\\events.out.tfevents.1793435609.[host]",
+      "sha256": "F8B96AAB380FB16E8F6BFB72485948C4126BE7C60CB207A9BEEBE87178F32CF9"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\utils\\trainUtils.py",
+      "sha256": "DE45B90539877EC220E8749C1523CC5A92378D9F7905483E814719E40A8250AD"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\scripts\\server.py",
+      "sha256": "27204DA2AA55AD017CCE65715363136E9CDE4F91652FC02FC5B989F0EBC9AE6A"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\scripts\\stop_server.sh",
+      "sha256": "5CBDAF2987F2E7C24707A2A64B7918602A940FCACA57B8F3E9B79957E578A7A3"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\scripts\\stop_server.sh",
+      "sha256": "5CBDAF2987F2E7C24707A2A64B7918602A940FCACA57B8F3E9B79957E578A7A3"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_bert_pinyin_crf\\dev_history.json",
+      "sha256": "44DAFAEBAFC4724F2202C7EB284BB77192BC532FE58BD7D6DBF97018F9EDA903"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\bnd_seed_123\\bert_crf\\metrics_test.json",
+      "sha256": "70CE370225BBE86DC7547C3BB8EA9A430C491A86381D8C3BC92CCC2671DB5D45"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\convert_onnx\\bert_ner_model_onnx.py",
+      "sha256": "6DF69D69E1F9A109A7708A55506F4AFB0AEAFD6293EB8CC615D105B1D5E8B577"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\dataset.py",
+      "sha256": "1EAD6BC97C9C25854C00CCF24EC582290960519C3F10126426A4DEB4040D0116"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\utils\\metricsUtils.py",
+      "sha256": "E980D2CDCE79ACC85E1FA70872560D40B5D4F5CDF455CF7408AA8E89EF0F6CEB"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\data_augment\\aug.py",
+      "sha256": "BFB6F9B2F8A469B5794CFEF62861DF355D3EA9DA633EDCCBAFB6A80551B754B2"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\logs\\seed_123\\bert_pinyin_radical_crf.log",
+      "sha256": "E8CB781DA674C9136344C56701ABE9FC28591E45478485D886590635D1DDE47C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\logs\\seed_789\\tensorboard\\bert_crf\\events.out.tfevents.1793444542.[host]",
+      "sha256": "953E353163ECBC684677E747AFAD1B500634B4F7E694D025D45CBAB402E891C8"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\README.md",
+      "sha256": "727F67115D0113AEE8DFD7D4244E3AFEBC356C50CF93B200AE5268BF690C6139"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_bert_radical_crf\\args.json",
+      "sha256": "32B2C7995F840C6BBC8875A517B763C3CFF70D8BCE291C1FB1E085BBEAC96206"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_bert_pinyin_crf\\dev_history.json",
+      "sha256": "B01EA1BA524CFDE1696FAFBBB5D69D79F1568B31A7D0FCD20D0B9AD7D5FA8C40"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\bert_ner_model.py",
+      "sha256": "A0657CA96AC72F974D9D2449384192DD53FC42307BE6168CF22EDBC5851B702E"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_ln_concat_pinyin_radical\\metrics_test.json",
+      "sha256": "8053C559C6EC7EDFB96671F52D0A1763B7CFDB5CE42F689628505B07C76E8746"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\logs\\seed_123\\tensorboard\\scratch_fusion\\events.out.tfevents.1793637638.[host]",
+      "sha256": "896A062254839B7B3CFBFC77EC755D6B2EC88FD3FB4C897F148844971144A5FA"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\evaluate.py",
+      "sha256": "8B3D2FF667F66227EAE4007733D930B278D00FDE50BE4AA5ADAD279904BBDA58"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\train_large_2seed.log",
+      "sha256": "EE4655892828779A5117FEEECE28F02F357C82F9B6019568CA4EAD6526EDD046"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_123\\cluener_bert_radical_crf.log",
+      "sha256": "7B234B464083DB7650B761BB83E1E08EEB8FB1F7320148D90CEFF0D3C53DF6E5"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\variant.json",
+      "sha256": "5C894A2F436C889CC7E226B88F3FDCBB8D6B5B3358C9A55CD4677468B4C90F22"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\train_fused.py",
+      "sha256": "5D55EECB5C77A2606ABA0700CF1AE3765F64AD4707964B95C438D50094E4E919"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\data\\ich_ner\\mid_data\\dev.json",
+      "sha256": "D1495C2E5E382E9A1D74FD2827AF241C684D6313660A1D46A0AF4646417B6D3D"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\scripts\\restart_server.sh",
+      "sha256": "C7868A5EE98DD4F03A3445BB03C9440E403A757E05719E04A17A836CCCA53F40"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\data\\ich_ner\\raw_data\\train.txt",
+      "sha256": "B428F3022F9715AFA8563D40B921034A8B7681675E30C83205845B4A20986F18"
+    },
+    {
+      "path": "cluener\\summary_cluener_seed456.md",
+      "sha256": "F168BCAD961D035D0F0FFA32A75EA6392740C96300D548E2B09E89D3DB0E4A13"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\scripts\\test_requests.py",
+      "sha256": "04D69B6C8BD87650EFFD545C4A176776C37A2B930F2111F6BFD2493A682BBCC2"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\data\\ich_ner\\mid_data\\pinyin2id.json",
+      "sha256": "6261EFB30256C9E16DD9DEC4DD32DD9FE8E57F479B31496DB43046D9DED2D7E7"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-main\\bert_ner_model.py",
+      "sha256": "A0657CA96AC72F974D9D2449384192DD53FC42307BE6168CF22EDBC5851B702E"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\char2radical.json",
+      "sha256": "2CCB8014927737EEDA213444AC9AC58971C55D8D5A629A26EAA477A8A184150B"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\seed_123\\scratch_crf\\predictions_test.json",
+      "sha256": "8E4A8E590B233F651E88F6863E5DF4D1B664993B37DD06B9395FC45F433C8FC5"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\large_seed_123\\bert_crf\\dev_history.json",
+      "sha256": "9AC425B30012D737510CB540A9DAEFC7FECC07FD67E3AFD29CE9CC2A0AE3FDF0"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_gate_pinyin_radical\\args.json",
+      "sha256": "DAC71AB7706FEFCFC7249D9B4B0187877603A89B67EB6175BD92C2B59984F12B"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\scripts\\start_server.sh",
+      "sha256": "BE23B29B2A472E8BCAB6DE4CD59631A05AC0D3B2ECE476DF8B856FFB1624F266"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\large_seed_789\\bert_crf\\args.json",
+      "sha256": "192B824706F5AF27560F2CE3D30766C67DAEA4B4C132D9D524F6B31DFEE5F488"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\scripts\\test_requests.py",
+      "sha256": "04D69B6C8BD87650EFFD545C4A176776C37A2B930F2111F6BFD2493A682BBCC2"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\data\\ich_ner\\mid_data\\labels.json",
+      "sha256": "E96E90E0533B073AB40C0932D49D5E3D870F3309E13F6518FDFC66479F916072"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\utils\\commonUtils.py",
+      "sha256": "9B8EAC3E2A9317824070391E4D80528CD962BB81CDFDB5406FC8E227F659D302"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\datasets\\cluener\\pinyin2id.json",
+      "sha256": "48DE1E45B3944F31A159DA6FF740DAA3C5AF80CD2AA6B4B73E5888EAA4EA8682"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\data_augment\\aug.py",
+      "sha256": "BFB6F9B2F8A469B5794CFEF62861DF355D3EA9DA633EDCCBAFB6A80551B754B2"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\char2radical.json",
+      "sha256": "2CCB8014927737EEDA213444AC9AC58971C55D8D5A629A26EAA477A8A184150B"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\logs\\seed_123\\scratch_fusion.log",
+      "sha256": "065A43794B354FE58E33B66983D385E34F235B7E60D595D0249E40EC4D0D8A9C"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\checkpoints\\large_seed_456\\bert_crf\\dev_history.json",
+      "sha256": "CCB1DE601B59BB2DF2D76585AB5A446CDE0204C97232B4966F22B8B02B5F8F62"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\scripts\\start_server.sh",
+      "sha256": "BE23B29B2A472E8BCAB6DE4CD59631A05AC0D3B2ECE476DF8B856FFB1624F266"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\checkpoints\\seed_789\\bert_radical_crf\\predictions_test.json",
+      "sha256": "D9C93383B5149190FAD4C7EBADBDDE43B6A8DE31B7DDA0654F62EAD624E7DD84"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-bert\\preprocess_ich.py",
+      "sha256": "6C0411B355F6359992D847206C9CCB24D28D528BE24D402B7D809616DEFE026A"
+    },
+    {
+      "path": "ichner\\_ablation\\logs_text\\bert_concat_crf_seed123.txt",
+      "sha256": "D340EB6758ABAD4E54155F20E8663EDA651759A3355FB7D97D388B29B3CEE6E6"
+    },
+    {
+      "path": "cluener\\sweep_cluener_thr3.md",
+      "sha256": "0175AFF0E54CC97EB3A4832BC11E496CD735B232F556CE0FFCAC097A819B89D2"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_gate_pinyin_radical\\args.json",
+      "sha256": "3FDA4F981B4D6922300E26753ECA7EAF144375CD8640C705B2DE2DF844533ADE"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\convert_onnx\\bert_ner_model_onnx.py",
+      "sha256": "6DF69D69E1F9A109A7708A55506F4AFB0AEAFD6293EB8CC615D105B1D5E8B577"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\predict.py",
+      "sha256": "460FB323C7DC3DF2ED4511A23A809E124BFA01C58A4A3F5B938645BE06F761EF"
+    },
+    {
+      "path": "ichner\\_tools\\make_figures.py",
+      "sha256": "5F357F6C7497E16A9B0E341E992B25F1ED61B6119685D5CC8180B3589B4929B4"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\checkpoints\\seed_123\\bert_pinyin_radical_crf\\best_dev.json",
+      "sha256": "82018D464B86035C662E8ABDE989B40BB886CF4348D678D01397618D786EE576"
+    },
+    {
+      "path": "cluener\\data\\cluener\\final_data\\test.pkl",
+      "sha256": "29708C593325D57F1F5888A6F38E6E145935FEE678DB8A4A5EC9E73622FD084A"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\make_mini_gp.py",
+      "sha256": "CF1306EDBD8F5A4DC812AFB06E78E4025BFEB30631909D7AB310A1DD41770158"
+    },
+    {
+      "path": "ichner\\GlobalPointer_pytorch-main\\datasets\\ich_ner\\char2radical.json",
+      "sha256": "2CCB8014927737EEDA213444AC9AC58971C55D8D5A629A26EAA477A8A184150B"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\data\\ich_ner\\mid_data\\ich_ner_128_cut.txt",
+      "sha256": "32E57915F9E48839E390BF83CD1A8E88A9392AD1D50A04D200BEB84D51BE7AFF"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin\\utils\\commonUtils.py",
+      "sha256": "9B8EAC3E2A9317824070391E4D80528CD962BB81CDFDB5406FC8E227F659D302"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\logs\\seed_123\\tensorboard\\bert_radical_crf\\events.out.tfevents.1793632227.[host]",
+      "sha256": "7B44903915931FF7DACA5BBBA9E89AC2E5A5E310F3C4325049B3C0B641A3F6D1"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\data\\ich_ner\\mid_data\\radical2id.json",
+      "sha256": "AF5E10A49E430FFF31CB8D9C7F95A3A340CB5F386E402218D8AD525DF6357DB3"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\utils\\decodeUtils.py",
+      "sha256": "7D0EABB4AD4F7C69902A595AD1C24D79FBC8FD3E975C229BC37981FF3EA9844D"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_456\\cluener_ln_concat_pinyin_radical\\metrics_test.json",
+      "sha256": "79C7CAC53AAB56555E7DF704C60DDF2CBD66775ADD779A95830D9CEB72F1EB17"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_789\\cluener_bert_crf\\dev_history.json",
+      "sha256": "6BCDC73F0F5F584814823FF3C8F5C9B8849F821CB8EA8E00BDE6ECBEB095FA1A"
+    },
+    {
+      "path": "cluener\\logs_cluener\\seed_456\\cluener_gate_pinyin_radical.log",
+      "sha256": "6B47E297EAA044A816B6F48F8FFFA40201CF15CB42E33498349C7C5A3FD5DCF2"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_bert_pinyin_crf\\predictions_test.json",
+      "sha256": "9C225B33354A40B3BB5F02561C1F7F467844ABA04714814119EA489F5D9FFC51"
+    },
+    {
+      "path": "ichner\\_tools\\tier3_by_system.py",
+      "sha256": "4F63D12459BBBAF7AF05B1FC46F2DB59577F4E50EBFD692F496A3D14CE085D67"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\logs\\seed_789\\bert_bilstm_crf.log",
+      "sha256": "EE879B2988B519DF80FF491066F4443A314AF8D73C6565DC7633A47A618835D2"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\checkpoints\\seed_456\\bert_bilstm_crf\\args.json",
+      "sha256": "B500B505521FFE9A5556106913C0A466468DAC75303266C786B2E024ABD812D3"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\scripts\\test_requests.py",
+      "sha256": "04D69B6C8BD87650EFFD545C4A176776C37A2B930F2111F6BFD2493A682BBCC2"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-radical\\predict_gdcq.py",
+      "sha256": "8F216AB28C6A94F43B924B932D8A3E538B3656753E7DF9A104AC94B4CBB71793"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\bert_ner_model.py",
+      "sha256": "FB910C717B8B048430F6DFC68BA166C62B7AAA7DE180F6FE873ED41FA79B290A"
+    },
+    {
+      "path": "probes\\retner\\pkg\\apply_knn_patch.py",
+      "sha256": "58BA2AD5FCBCFB471E2B53AC242382C060BD8BE7CB5B27AC2BA06FDEAA4EA977"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-pinyin-radical\\logs_old_20251029\\bert_crf_weibo.log",
+      "sha256": "B76E77ACA9EB81EF821F5BED4ED435657A24FD1CA4270C415A3F901B11C6F603"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-main\\data\\ich_ner\\mid_data\\train.json",
+      "sha256": "298B59D40C0FAC686CB6E6D8487740FE266627614DCE678C66F7629127999AB6"
+    },
+    {
+      "path": "cluener\\GlobalPointer_pytorch-main\\datasets\\cluener\\train_gp.jsonl",
+      "sha256": "442C4A415B76D626018D477FCF69484C2AB2D47808DEEA1F14AFD0F7A76860A6"
+    },
+    {
+      "path": "ichner\\apply_concat_norm_patch.py",
+      "sha256": "B996166C2A216770FE54C7B06A0C5C1163A713FBE463D5164A4752F43BB87866"
+    },
+    {
+      "path": "cluener\\pytorch_bert_bilstm_crf_ner-radical\\layers\\CRF.py",
+      "sha256": "4723555D63156C11D46FA55AA998E554C58E8072908AE28C3584681223440A93"
+    },
+    {
+      "path": "cluener\\checkpoints_cluener\\seed_123\\cluener_concat_pinyin_radical\\metrics_test.json",
+      "sha256": "2D6053ECE6A9F0BA5BD4275D1346E6AB33FD26B12659DD0D0362D03B888C3DB3"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-pinyin\\data\\ich_ner\\mid_data\\radical2id.json",
+      "sha256": "AF5E10A49E430FFF31CB8D9C7F95A3A340CB5F386E402218D8AD525DF6357DB3"
+    },
+    {
+      "path": "ichner\\pytorch_bert_bilstm_crf_ner-bert\\logs\\seed_123\\tensorboard\\bert_crf\\events.out.tfevents.1793422880.[host]",
+      "sha256": "9F7F34107AEDF2810B9D008C715B0C779769E6CA2D547D635314F131BAA6CBAA"
+    }
+  ]
+}

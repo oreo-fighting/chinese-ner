@@ -1,0 +1,2 @@
+﻿model,desc,seed,precision,recall,f1,sent_em,dev_best
+bert_pinyin_radical_crf,BERT + 拼音 + 部首 + 门控 + CRF（我的）,123,0.8352,0.8309,0.8331,0.6525,0.8394

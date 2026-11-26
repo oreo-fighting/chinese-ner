@@ -1,0 +1,173 @@
+{
+  "split": "test",
+  "precision": 0.84,
+  "recall": 0.8432,
+  "f1": 0.8416,
+  "sent_em": 0.6698,
+  "sent_total": 754,
+  "sent_exact": 505,
+  "per_type": {
+    "Craftsmanship": {
+      "p": 0.8556,
+      "r": 0.7831,
+      "f1": 0.8177,
+      "support": 295,
+      "tp": 231,
+      "fp": 39,
+      "fn": 64
+    },
+    "HeriName": {
+      "p": 0.8358,
+      "r": 0.8671,
+      "f1": 0.8512,
+      "support": 587,
+      "tp": 509,
+      "fp": 100,
+      "fn": 78
+    },
+    "Location": {
+      "p": 0.8406,
+      "r": 0.86,
+      "f1": 0.8502,
+      "support": 607,
+      "tp": 522,
+      "fp": 99,
+      "fn": 85
+    },
+    "Material": {
+      "p": 0.7619,
+      "r": 0.7477,
+      "f1": 0.7547,
+      "support": 107,
+      "tp": 80,
+      "fp": 25,
+      "fn": 27
+    },
+    "Nation": {
+      "p": 0.8406,
+      "r": 0.8923,
+      "f1": 0.8657,
+      "support": 65,
+      "tp": 58,
+      "fp": 11,
+      "fn": 7
+    },
+    "Organization": {
+      "p": 0.75,
+      "r": 0.8182,
+      "f1": 0.7826,
+      "support": 88,
+      "tp": 72,
+      "fp": 24,
+      "fn": 16
+    },
+    "Person": {
+      "p": 0.8785,
+      "r": 0.7899,
+      "f1": 0.8319,
+      "support": 119,
+      "tp": 94,
+      "fp": 13,
+      "fn": 25
+    },
+    "Time": {
+      "p": 0.8831,
+      "r": 0.8795,
+      "f1": 0.8813,
+      "support": 249,
+      "tp": 219,
+      "fp": 29,
+      "fn": 30
+    }
+  },
+  "report": "               precision    recall  f1-score   support\n\nCraftsmanship     0.8556    0.7831    0.8177       295\n     HeriName     0.8358    0.8671    0.8512       587\n     Location     0.8406    0.8600    0.8502       607\n     Material     0.7619    0.7477    0.7547       107\n       Nation     0.8406    0.8923    0.8657        65\n Organization     0.7500    0.8182    0.7826        88\n       Person     0.8785    0.7899    0.8319       119\n         Time     0.8831    0.8795    0.8813       249\n\n     micro-f1     0.8400    0.8432    0.8416      2117\n",
+  "checkpoint": "./checkpoints/large_seed_123/bert_crf/model.pt",
+  "best_dev": {
+    "f1": 0.8432,
+    "step": 7470,
+    "dev": {
+      "split": "dev",
+      "precision": 0.8317,
+      "recall": 0.855,
+      "f1": 0.8432,
+      "sent_em": 0.6533,
+      "sent_total": 747,
+      "sent_exact": 488,
+      "per_type": {
+        "Craftsmanship": {
+          "p": 0.8384,
+          "r": 0.75,
+          "f1": 0.7918,
+          "support": 256,
+          "tp": 192,
+          "fp": 37,
+          "fn": 64
+        },
+        "HeriName": {
+          "p": 0.806,
+          "r": 0.8363,
+          "f1": 0.8209,
+          "support": 611,
+          "tp": 511,
+          "fp": 123,
+          "fn": 100
+        },
+        "Location": {
+          "p": 0.8767,
+          "r": 0.8887,
+          "f1": 0.8827,
+          "support": 584,
+          "tp": 519,
+          "fp": 73,
+          "fn": 65
+        },
+        "Material": {
+          "p": 0.6639,
+          "r": 0.7941,
+          "f1": 0.7232,
+          "support": 102,
+          "tp": 81,
+          "fp": 41,
+          "fn": 21
+        },
+        "Nation": {
+          "p": 0.7917,
+          "r": 0.9194,
+          "f1": 0.8507,
+          "support": 62,
+          "tp": 57,
+          "fp": 15,
+          "fn": 5
+        },
+        "Organization": {
+          "p": 0.7333,
+          "r": 0.8684,
+          "f1": 0.7952,
+          "support": 76,
+          "tp": 66,
+          "fp": 24,
+          "fn": 10
+        },
+        "Person": {
+          "p": 0.8381,
+          "r": 0.9565,
+          "f1": 0.8934,
+          "support": 92,
+          "tp": 88,
+          "fp": 17,
+          "fn": 4
+        },
+        "Time": {
+          "p": 0.9094,
+          "r": 0.8953,
+          "f1": 0.9023,
+          "support": 258,
+          "tp": 231,
+          "fp": 23,
+          "fn": 27
+        }
+      },
+      "global_step": 7470
+    }
+  }
+}

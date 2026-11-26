@@ -1,0 +1,209 @@
+2026-11-03 12:23:31,864 - INFO - main.py - main - 475 - args: {
+  "variant_file": "variant.json",
+  "data_name": "ich_ner",
+  "data_dir": "./data/ich_ner",
+  "bert_dir": "../model_hub/chinese-bert-wwm-ext/",
+  "output_dir": "./checkpoints/seed_123",
+  "log_dir": "./logs/knn_seed123",
+  "model_name": "bert_crf",
+  "use_bert": "True",
+  "use_lstm": "False",
+  "use_idcnn": "False",
+  "use_crf": "True",
+  "use_kd": "False",
+  "use_pinyin": "False",
+  "use_radical": "False",
+  "use_gate": "False",
+  "concat_norm": "False",
+  "gate_hidden": 128,
+  "use_knn": "True",
+  "knn_k": 32,
+  "knn_tau": 1.0,
+  "knn_lambdas": "0.1,0.2,0.3,0.4,0.5",
+  "knn_store": "",
+  "knn_save": "./knn_store_seed123.pt",
+  "knn_max_entries": 0,
+  "embed_dim": 768,
+  "lstm_hidden": 256,
+  "num_layers": 1,
+  "mid_linear_dims": 256,
+  "pinyin_vocab_size": 0,
+  "pinyin_embed_dim": 64,
+  "radical_vocab_size": 0,
+  "radical_embed_dim": 32,
+  "pinyin_style": "normal",
+  "dropout": 0.3,
+  "bert_dropout": 0.1,
+  "lr": 5e-05,
+  "other_lr": 0.0003,
+  "crf_lr": 0.01,
+  "weight_decay": 0.01,
+  "adam_epsilon": 1e-08,
+  "warmup_proportion": 0.1,
+  "max_grad_norm": 5.0,
+  "seed": 123,
+  "train_batch_size": 16,
+  "eval_batch_size": 32,
+  "max_seq_len": 128,
+  "epoch": 20,
+  "eval_steps": 90,
+  "patience": 0,
+  "num_workers": 0,
+  "gpu_ids": "0",
+  "num_tags": 33,
+  "rebuild_features": "False",
+  "only_eval": "True",
+  "save_predictions": "True",
+  "predict_text": null
+}
+2026-11-03 12:23:31,864 - INFO - preprocess_ich.py - ensure_features - 423 - 复用已有特征（./data/ich_ner/final_data/feature_meta.json）
+2026-11-03 12:23:35,056 - INFO - trainUtils.py - load_model_and_parallel - 117 - Use single gpu in: ['0']
+2026-11-03 12:23:35,057 - INFO - main.py - main - 509 - model=bert_crf use_bert=True use_lstm=False pinyin=False radical=False gate=False
+2026-11-03 12:23:35,058 - INFO - main.py - main - 512 - 参数量：102.47 M（可训练 102.47 M）
+2026-11-03 12:23:35,087 - INFO - main.py - main - 540 - --only_eval True：跳过训练，直接评估已有 checkpoint
+2026-11-03 12:23:37,003 - INFO - main.py - evaluate - 212 - [test] precision=0.8243 recall=0.8441 micro_f1=0.8341 sent_em=0.6631 (500/754)
+2026-11-03 12:23:37,003 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8417    0.7932    0.8168       295
+     HeriName     0.8155    0.8586    0.8365       587
+     Location     0.8286    0.8682    0.8479       607
+     Material     0.7736    0.7664    0.7700       107
+       Nation     0.8333    0.9231    0.8759        65
+ Organization     0.7363    0.7614    0.7486        88
+       Person     0.8598    0.7731    0.8142       119
+         Time     0.8500    0.8876    0.8684       249
+
+     micro-f1     0.8243    0.8441    0.8341      2117
+
+2026-11-03 12:23:37,025 - INFO - main.py - _run_knn_eval - 93 - 构建 datastore（训练集 375 个 batch）...
+2026-11-03 12:23:37,051 - INFO - main.py - <lambda> - 97 - datastore 构建 0/375
+2026-11-03 12:23:37,694 - INFO - main.py - <lambda> - 97 - datastore 构建 50/375
+2026-11-03 12:23:38,334 - INFO - main.py - <lambda> - 97 - datastore 构建 100/375
+2026-11-03 12:23:38,993 - INFO - main.py - <lambda> - 97 - datastore 构建 150/375
+2026-11-03 12:23:39,673 - INFO - main.py - <lambda> - 97 - datastore 构建 200/375
+2026-11-03 12:23:40,389 - INFO - main.py - <lambda> - 97 - datastore 构建 250/375
+2026-11-03 12:23:41,120 - INFO - main.py - <lambda> - 97 - datastore 构建 300/375
+2026-11-03 12:23:41,855 - INFO - main.py - <lambda> - 97 - datastore 构建 350/375
+2026-11-03 12:23:44,067 - INFO - main.py - _run_knn_eval - 102 - datastore 已保存 ./knn_store_seed123.pt（288343 条）
+2026-11-03 12:23:44,162 - INFO - main.py - _run_knn_eval - 104 - datastore: 288343 条 / k=32 / tau=1.00
+2026-11-03 12:23:45,404 - INFO - main.py - evaluate - 212 - [test] precision=0.8243 recall=0.8441 micro_f1=0.8341 sent_em=0.6631 (500/754)
+2026-11-03 12:23:45,404 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8417    0.7932    0.8168       295
+     HeriName     0.8155    0.8586    0.8365       587
+     Location     0.8286    0.8682    0.8479       607
+     Material     0.7736    0.7664    0.7700       107
+       Nation     0.8333    0.9231    0.8759        65
+ Organization     0.7363    0.7614    0.7486        88
+       Person     0.8598    0.7731    0.8142       119
+         Time     0.8500    0.8876    0.8684       249
+
+     micro-f1     0.8243    0.8441    0.8341      2117
+
+2026-11-03 12:23:45,405 - INFO - main.py - _run_knn_eval - 109 - [kNN OFF ] P=0.8243 R=0.8441 F1=0.8341
+2026-11-03 12:23:47,204 - INFO - main.py - evaluate - 212 - [test] precision=0.8243 recall=0.8441 micro_f1=0.8341 sent_em=0.6631 (500/754)
+2026-11-03 12:23:47,204 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8417    0.7932    0.8168       295
+     HeriName     0.8142    0.8586    0.8358       587
+     Location     0.8299    0.8682    0.8486       607
+     Material     0.7664    0.7664    0.7664       107
+       Nation     0.8451    0.9231    0.8824        65
+ Organization     0.7363    0.7614    0.7486        88
+       Person     0.8598    0.7731    0.8142       119
+         Time     0.8500    0.8876    0.8684       249
+
+     micro-f1     0.8243    0.8441    0.8341      2117
+
+2026-11-03 12:23:47,205 - INFO - main.py - _run_knn_eval - 119 - [kNN k=32 lam=0.10 tau=1.00] P=0.8243 R=0.8441 F1=0.8341  (+0.00)
+2026-11-03 12:23:48,928 - INFO - main.py - evaluate - 212 - [test] precision=0.8243 recall=0.8446 micro_f1=0.8343 sent_em=0.6631 (500/754)
+2026-11-03 12:23:48,928 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8417    0.7932    0.8168       295
+     HeriName     0.8158    0.8603    0.8375       587
+     Location     0.8299    0.8682    0.8486       607
+     Material     0.7664    0.7664    0.7664       107
+       Nation     0.8451    0.9231    0.8824        65
+ Organization     0.7363    0.7614    0.7486        88
+       Person     0.8519    0.7731    0.8106       119
+         Time     0.8500    0.8876    0.8684       249
+
+     micro-f1     0.8243    0.8446    0.8343      2117
+
+2026-11-03 12:23:48,929 - INFO - main.py - _run_knn_eval - 119 - [kNN k=32 lam=0.20 tau=1.00] P=0.8243 R=0.8446 F1=0.8343  (+0.02)
+2026-11-03 12:23:50,656 - INFO - main.py - evaluate - 212 - [test] precision=0.8256 recall=0.8451 micro_f1=0.8352 sent_em=0.6645 (501/754)
+2026-11-03 12:23:50,656 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8417    0.7932    0.8168       295
+     HeriName     0.8174    0.8620    0.8391       587
+     Location     0.8312    0.8682    0.8493       607
+     Material     0.7736    0.7664    0.7700       107
+       Nation     0.8451    0.9231    0.8824        65
+ Organization     0.7363    0.7614    0.7486        88
+       Person     0.8519    0.7731    0.8106       119
+         Time     0.8500    0.8876    0.8684       249
+
+     micro-f1     0.8256    0.8451    0.8352      2117
+
+2026-11-03 12:23:50,657 - INFO - main.py - _run_knn_eval - 119 - [kNN k=32 lam=0.30 tau=1.00] P=0.8256 R=0.8451 F1=0.8352  (+0.11)
+2026-11-03 12:23:52,381 - INFO - main.py - evaluate - 212 - [test] precision=0.8256 recall=0.8451 micro_f1=0.8352 sent_em=0.6645 (501/754)
+2026-11-03 12:23:52,381 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8417    0.7932    0.8168       295
+     HeriName     0.8161    0.8620    0.8384       587
+     Location     0.8312    0.8682    0.8493       607
+     Material     0.7736    0.7664    0.7700       107
+       Nation     0.8451    0.9231    0.8824        65
+ Organization     0.7363    0.7614    0.7486        88
+       Person     0.8519    0.7731    0.8106       119
+         Time     0.8533    0.8876    0.8701       249
+
+     micro-f1     0.8256    0.8451    0.8352      2117
+
+2026-11-03 12:23:52,382 - INFO - main.py - _run_knn_eval - 119 - [kNN k=32 lam=0.40 tau=1.00] P=0.8256 R=0.8451 F1=0.8352  (+0.11)
+2026-11-03 12:23:54,107 - INFO - main.py - evaluate - 212 - [test] precision=0.8255 recall=0.8446 micro_f1=0.8349 sent_em=0.6631 (500/754)
+2026-11-03 12:23:54,107 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8417    0.7932    0.8168       295
+     HeriName     0.8148    0.8620    0.8377       587
+     Location     0.8325    0.8682    0.8500       607
+     Material     0.7714    0.7570    0.7642       107
+       Nation     0.8451    0.9231    0.8824        65
+ Organization     0.7363    0.7614    0.7486        88
+       Person     0.8519    0.7731    0.8106       119
+         Time     0.8533    0.8876    0.8701       249
+
+     micro-f1     0.8255    0.8446    0.8349      2117
+
+2026-11-03 12:23:54,108 - INFO - main.py - _run_knn_eval - 119 - [kNN k=32 lam=0.50 tau=1.00] P=0.8255 R=0.8446 F1=0.8349  (+0.08)
+2026-11-03 12:23:54,108 - INFO - main.py - _run_knn_eval - 127 - ===== 最佳 lam=0.30  F1=0.8352  比关闭检索 +0.11 =====
+2026-11-03 12:23:55,834 - INFO - main.py - evaluate - 212 - [test] precision=0.8256 recall=0.8451 micro_f1=0.8352 sent_em=0.6645 (501/754)
+2026-11-03 12:23:55,834 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8417    0.7932    0.8168       295
+     HeriName     0.8174    0.8620    0.8391       587
+     Location     0.8312    0.8682    0.8493       607
+     Material     0.7736    0.7664    0.7700       107
+       Nation     0.8451    0.9231    0.8824        65
+ Organization     0.7363    0.7614    0.7486        88
+       Person     0.8519    0.7731    0.8106       119
+         Time     0.8500    0.8876    0.8684       249
+
+     micro-f1     0.8256    0.8451    0.8352      2117
+
+2026-11-03 12:23:55,835 - INFO - main.py - _run_knn_eval - 139 - 预测已保存：predictions_test.json（检索）/ predictions_test_baseline.json（基线）
+2026-11-03 12:23:55,869 - INFO - main.py - main - 547 - ===== TEST RESULT (bert_crf) =====
+2026-11-03 12:23:55,869 - INFO - main.py - main - 548 - P=0.8243 R=0.8441 F1=0.8341 sent_em=0.6631
+2026-11-03 12:23:55,886 - INFO - preprocess_ich.py - convert_bert_example - 240 - *** predict-example-0 ***
+2026-11-03 12:23:55,886 - INFO - preprocess_ich.py - convert_bert_example - 241 - text: 景德镇手工制瓷技艺是国家级非物质文化遗产
+2026-11-03 12:23:55,886 - INFO - preprocess_ich.py - convert_bert_example - 242 - token_ids: [101, 3250, 2548, 7252, 2797, 2339, 1169, 4487, 2825, 5686, 3221, 1744, 2157, 5277, 7478, 4289, 6574, 3152, 1265, 6890, 772, 102, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+2026-11-03 12:23:55,886 - INFO - preprocess_ich.py - convert_bert_example - 247 - labels: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+2026-11-03 12:23:55,917 - INFO - main.py - predict - 429 - predict: 景德镇手工制瓷技艺是国家级非物质文化遗产 -> {"HeriName": [["景德镇手工制瓷技艺", 0]]}

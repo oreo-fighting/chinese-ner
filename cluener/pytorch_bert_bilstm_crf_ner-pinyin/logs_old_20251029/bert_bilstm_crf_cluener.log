@@ -1,0 +1,338 @@
+2026-10-29 18:39:14,172 - INFO - main.py - <module> - 270 - {0: 'O', 1: 'B-address', 2: 'I-address', 3: 'E-address', 4: 'S-address', 5: 'B-book', 6: 'I-book', 7: 'E-book', 8: 'S-book', 9: 'B-company', 10: 'I-company', 11: 'E-company', 12: 'S-company', 13: 'B-game', 14: 'I-game', 15: 'E-game', 16: 'S-game', 17: 'B-government', 18: 'I-government', 19: 'E-government', 20: 'S-government', 21: 'B-movie', 22: 'I-movie', 23: 'E-movie', 24: 'S-movie', 25: 'B-name', 26: 'I-name', 27: 'E-name', 28: 'S-name', 29: 'B-organization', 30: 'I-organization', 31: 'E-organization', 32: 'S-organization', 33: 'B-position', 34: 'I-position', 35: 'E-position', 36: 'S-position', 37: 'B-scene', 38: 'I-scene', 39: 'E-scene', 40: 'S-scene'}
+2026-10-29 18:39:14,173 - INFO - main.py - <module> - 271 - Namespace(adam_epsilon=1e-08, bert_dir='../model_hub/chinese-bert-wwm-ext/', crf_lr=0.03, data_dir='./data/cluener', data_name='cluener', dropout=0.3, dropout_prob=0.1, eval_batch_size=12, gpu_ids='0', log_dir='./logs/', lr=3e-05, lstm_hidden=128, max_grad_norm=1, max_seq_len=128, model_name='bert_bilstm_crf', num_layers=1, num_tags=41, other_lr=0.0003, output_dir='./checkpoints/', pinyin_embed_dim=64, pinyin_vocab_size=433, seed=42, swa_start=3, train_batch_size=32, train_epochs=15, use_crf='True', use_idcnn='False', use_kd='False', use_lstm='True', use_tensorboard='True', warmup_proportion=0.1, weight_decay=0.01)
+2026-10-29 18:39:17,627 - INFO - trainUtils.py - load_model_and_parallel - 113 - Use single gpu in: ['0']
+2026-10-29 18:39:19,543 - INFO - main.py - train - 78 - 【train】 epoch:0 0/4545 loss:154.9782
+2026-10-29 18:39:57,302 - INFO - main.py - train - 78 - 【train】 epoch:0 50/4545 loss:107.7176
+2026-10-29 18:40:45,104 - INFO - main.py - train - 84 - [eval] loss:4310.6927 precision=0.0000 recall=0.0000 f1_score=0.0000
+2026-10-29 18:40:53,465 - INFO - main.py - train - 78 - 【train】 epoch:0 100/4545 loss:44.8327
+2026-10-29 18:41:29,015 - INFO - main.py - train - 78 - 【train】 epoch:0 150/4545 loss:20.4667
+2026-10-29 18:42:10,672 - INFO - main.py - train - 84 - [eval] loss:1043.4979 precision=0.6322 recall=0.4039 f1_score=0.4929
+2026-10-29 18:42:10,673 - INFO - trainUtils.py - save_model - 70 - Saving model checkpoint to ./checkpoints/bert_bilstm_crf_cluener
+2026-10-29 18:42:26,637 - INFO - main.py - train - 78 - 【train】 epoch:0 200/4545 loss:9.2970
+2026-10-29 18:43:01,684 - INFO - main.py - train - 78 - 【train】 epoch:0 250/4545 loss:6.5561
+2026-10-29 18:43:36,044 - INFO - main.py - train - 84 - [eval] loss:465.7149 precision=0.7358 recall=0.7450 f1_score=0.7404
+2026-10-29 18:43:36,044 - INFO - trainUtils.py - save_model - 70 - Saving model checkpoint to ./checkpoints/bert_bilstm_crf_cluener
+2026-10-29 18:44:00,437 - INFO - main.py - train - 78 - 【train】 epoch:0 300/4545 loss:3.5422
+2026-10-29 18:44:35,270 - INFO - main.py - train - 78 - 【train】 epoch:1 350/4545 loss:2.7579
+2026-10-29 18:45:02,088 - INFO - main.py - train - 84 - [eval] loss:319.7158 precision=0.7747 recall=0.7666 f1_score=0.7706
+2026-10-29 18:45:02,089 - INFO - trainUtils.py - save_model - 70 - Saving model checkpoint to ./checkpoints/bert_bilstm_crf_cluener
+2026-10-29 18:45:34,670 - INFO - main.py - train - 78 - 【train】 epoch:1 400/4545 loss:2.9490
+2026-10-29 18:46:30,176 - INFO - main.py - train - 84 - [eval] loss:249.0935 precision=0.7851 recall=0.7995 f1_score=0.7923
+2026-10-29 18:46:30,177 - INFO - trainUtils.py - save_model - 70 - Saving model checkpoint to ./checkpoints/bert_bilstm_crf_cluener
+2026-10-29 18:46:32,275 - INFO - main.py - train - 78 - 【train】 epoch:1 450/4545 loss:2.3126
+2026-10-29 18:47:09,108 - INFO - main.py - train - 78 - 【train】 epoch:1 500/4545 loss:3.5008
+2026-10-29 18:47:56,676 - INFO - main.py - train - 84 - [eval] loss:230.5603 precision=0.7846 recall=0.8107 f1_score=0.7975
+2026-10-29 18:47:56,676 - INFO - trainUtils.py - save_model - 70 - Saving model checkpoint to ./checkpoints/bert_bilstm_crf_cluener
+2026-10-29 18:48:06,170 - INFO - main.py - train - 78 - 【train】 epoch:1 550/4545 loss:2.0332
+2026-10-29 18:48:42,522 - INFO - main.py - train - 78 - 【train】 epoch:1 600/4545 loss:2.6695
+2026-10-29 18:49:23,255 - INFO - main.py - train - 84 - [eval] loss:212.2171 precision=0.8150 recall=0.8045 f1_score=0.8097
+2026-10-29 18:49:23,255 - INFO - trainUtils.py - save_model - 70 - Saving model checkpoint to ./checkpoints/bert_bilstm_crf_cluener
+2026-10-29 18:49:40,331 - INFO - main.py - train - 78 - 【train】 epoch:2 650/4545 loss:1.6543
+2026-10-29 18:50:16,750 - INFO - main.py - train - 78 - 【train】 epoch:2 700/4545 loss:1.1667
+2026-10-29 18:50:50,538 - INFO - main.py - train - 84 - [eval] loss:211.3145 precision=0.8064 recall=0.7987 f1_score=0.8025
+2026-10-29 18:51:13,930 - INFO - main.py - train - 78 - 【train】 epoch:2 750/4545 loss:1.2030
+2026-10-29 18:51:48,255 - INFO - main.py - train - 78 - 【train】 epoch:2 800/4545 loss:0.8461
+2026-10-29 18:52:15,924 - INFO - main.py - train - 84 - [eval] loss:194.0766 precision=0.7991 recall=0.8240 f1_score=0.8114
+2026-10-29 18:52:15,924 - INFO - trainUtils.py - save_model - 70 - Saving model checkpoint to ./checkpoints/bert_bilstm_crf_cluener
+2026-10-29 18:52:48,023 - INFO - main.py - train - 78 - 【train】 epoch:2 850/4545 loss:1.7344
+2026-10-29 18:53:44,034 - INFO - main.py - train - 84 - [eval] loss:189.1662 precision=0.8109 recall=0.8099 f1_score=0.8104
+2026-10-29 18:53:44,767 - INFO - main.py - train - 78 - 【train】 epoch:2 900/4545 loss:2.1663
+2026-10-29 18:54:21,139 - INFO - main.py - train - 78 - 【train】 epoch:3 950/4545 loss:0.8452
+2026-10-29 18:55:09,525 - INFO - main.py - train - 84 - [eval] loss:207.3803 precision=0.7808 recall=0.8166 f1_score=0.7983
+2026-10-29 18:55:17,284 - INFO - main.py - train - 78 - 【train】 epoch:3 1000/4545 loss:1.2080
+2026-10-29 18:55:55,185 - INFO - main.py - train - 78 - 【train】 epoch:3 1050/4545 loss:1.2250
+2026-10-29 18:56:35,459 - INFO - main.py - train - 84 - [eval] loss:208.9470 precision=0.7998 recall=0.8245 f1_score=0.8120
+2026-10-29 18:56:35,459 - INFO - trainUtils.py - save_model - 70 - Saving model checkpoint to ./checkpoints/bert_bilstm_crf_cluener
+2026-10-29 18:56:52,664 - INFO - main.py - train - 78 - 【train】 epoch:3 1100/4545 loss:1.6617
+2026-10-29 18:57:28,838 - INFO - main.py - train - 78 - 【train】 epoch:3 1150/4545 loss:1.0880
+2026-10-29 18:58:03,193 - INFO - main.py - train - 84 - [eval] loss:196.7712 precision=0.8103 recall=0.8049 f1_score=0.8076
+2026-10-29 18:58:26,709 - INFO - main.py - train - 78 - 【train】 epoch:3 1200/4545 loss:0.9767
+2026-10-29 18:59:00,912 - INFO - main.py - train - 78 - 【train】 epoch:4 1250/4545 loss:0.7921
+2026-10-29 18:59:29,533 - INFO - main.py - train - 84 - [eval] loss:233.9672 precision=0.7784 recall=0.8170 f1_score=0.7972
+2026-10-29 18:59:59,194 - INFO - main.py - train - 78 - 【train】 epoch:4 1300/4545 loss:0.6021
+2026-10-29 19:00:55,501 - INFO - main.py - train - 84 - [eval] loss:224.2064 precision=0.8017 recall=0.8070 f1_score=0.8043
+2026-10-29 19:00:56,155 - INFO - main.py - train - 78 - 【train】 epoch:4 1350/4545 loss:0.3891
+2026-10-29 19:01:33,376 - INFO - main.py - train - 78 - 【train】 epoch:4 1400/4545 loss:0.8334
+2026-10-29 19:02:20,752 - INFO - main.py - train - 84 - [eval] loss:213.1008 precision=0.7986 recall=0.8265 f1_score=0.8123
+2026-10-29 19:02:20,752 - INFO - trainUtils.py - save_model - 70 - Saving model checkpoint to ./checkpoints/bert_bilstm_crf_cluener
+2026-10-29 19:02:30,579 - INFO - main.py - train - 78 - 【train】 epoch:4 1450/4545 loss:0.8866
+2026-10-29 19:03:08,329 - INFO - main.py - train - 78 - 【train】 epoch:4 1500/4545 loss:0.5777
+2026-10-29 19:03:48,372 - INFO - main.py - train - 84 - [eval] loss:233.4747 precision=0.7978 recall=0.7995 f1_score=0.7987
+2026-10-29 19:04:04,255 - INFO - main.py - train - 78 - 【train】 epoch:5 1550/4545 loss:1.0837
+2026-10-29 19:04:40,015 - INFO - main.py - train - 78 - 【train】 epoch:5 1600/4545 loss:0.6668
+2026-10-29 19:05:14,858 - INFO - main.py - train - 84 - [eval] loss:256.0722 precision=0.8031 recall=0.8024 f1_score=0.8027
+2026-10-29 19:05:37,659 - INFO - main.py - train - 78 - 【train】 epoch:5 1650/4545 loss:0.7758
+2026-10-29 19:06:13,098 - INFO - main.py - train - 78 - 【train】 epoch:5 1700/4545 loss:1.0676
+2026-10-29 19:06:40,833 - INFO - main.py - train - 84 - [eval] loss:251.9844 precision=0.7896 recall=0.8178 f1_score=0.8034
+2026-10-29 19:07:11,121 - INFO - main.py - train - 78 - 【train】 epoch:5 1750/4545 loss:0.6481
+2026-10-29 19:08:06,650 - INFO - main.py - train - 84 - [eval] loss:246.9242 precision=0.7972 recall=0.8128 f1_score=0.8049
+2026-10-29 19:08:07,382 - INFO - main.py - train - 78 - 【train】 epoch:5 1800/4545 loss:0.7319
+2026-10-29 19:08:45,124 - INFO - main.py - train - 78 - 【train】 epoch:6 1850/4545 loss:0.6038
+2026-10-29 19:09:33,404 - INFO - main.py - train - 84 - [eval] loss:268.1982 precision=0.7994 recall=0.7991 f1_score=0.7993
+2026-10-29 19:09:41,780 - INFO - main.py - train - 78 - 【train】 epoch:6 1900/4545 loss:0.3712
+2026-10-29 19:10:18,759 - INFO - main.py - train - 78 - 【train】 epoch:6 1950/4545 loss:0.6066
+2026-10-29 19:11:00,109 - INFO - main.py - train - 84 - [eval] loss:272.5900 precision=0.7848 recall=0.8236 f1_score=0.8037
+2026-10-29 19:11:15,798 - INFO - main.py - train - 78 - 【train】 epoch:6 2000/4545 loss:0.3492
+2026-10-29 19:11:51,946 - INFO - main.py - train - 78 - 【train】 epoch:6 2050/4545 loss:0.3012
+2026-10-29 19:12:26,383 - INFO - main.py - train - 84 - [eval] loss:277.5169 precision=0.7912 recall=0.8070 f1_score=0.7990
+2026-10-29 19:12:48,753 - INFO - main.py - train - 78 - 【train】 epoch:6 2100/4545 loss:0.1458
+2026-10-29 19:13:24,810 - INFO - main.py - train - 78 - 【train】 epoch:7 2150/4545 loss:0.1946
+2026-10-29 19:13:51,734 - INFO - main.py - train - 84 - [eval] loss:284.6621 precision=0.7862 recall=0.8032 f1_score=0.7947
+2026-10-29 19:14:22,810 - INFO - main.py - train - 78 - 【train】 epoch:7 2200/4545 loss:0.1376
+2026-10-29 19:15:18,545 - INFO - main.py - train - 84 - [eval] loss:289.0065 precision=0.7944 recall=0.8087 f1_score=0.8015
+2026-10-29 19:15:19,348 - INFO - main.py - train - 78 - 【train】 epoch:7 2250/4545 loss:0.1712
+2026-10-29 19:15:56,928 - INFO - main.py - train - 78 - 【train】 epoch:7 2300/4545 loss:0.4423
+2026-10-29 19:16:45,319 - INFO - main.py - train - 84 - [eval] loss:301.1140 precision=0.7907 recall=0.8174 f1_score=0.8038
+2026-10-29 19:16:53,634 - INFO - main.py - train - 78 - 【train】 epoch:7 2350/4545 loss:0.2798
+2026-10-29 19:17:30,171 - INFO - main.py - train - 78 - 【train】 epoch:7 2400/4545 loss:0.2919
+2026-10-29 19:18:11,606 - INFO - main.py - train - 84 - [eval] loss:302.9230 precision=0.8056 recall=0.8066 f1_score=0.8061
+2026-10-29 19:18:26,450 - INFO - main.py - train - 78 - 【train】 epoch:8 2450/4545 loss:0.0763
+2026-10-29 19:19:03,688 - INFO - main.py - train - 78 - 【train】 epoch:8 2500/4545 loss:0.2163
+2026-10-29 19:19:37,071 - INFO - main.py - train - 84 - [eval] loss:313.9178 precision=0.8013 recall=0.8136 f1_score=0.8074
+2026-10-29 19:20:00,615 - INFO - main.py - train - 78 - 【train】 epoch:8 2550/4545 loss:0.2062
+2026-10-29 19:20:36,596 - INFO - main.py - train - 78 - 【train】 epoch:8 2600/4545 loss:0.5452
+2026-10-29 19:21:03,888 - INFO - main.py - train - 84 - [eval] loss:330.5545 precision=0.7954 recall=0.8182 f1_score=0.8066
+2026-10-29 19:21:34,824 - INFO - main.py - train - 78 - 【train】 epoch:8 2650/4545 loss:0.3387
+2026-10-29 19:22:30,643 - INFO - main.py - train - 84 - [eval] loss:333.5593 precision=0.7924 recall=0.8116 f1_score=0.8019
+2026-10-29 19:22:31,384 - INFO - main.py - train - 78 - 【train】 epoch:8 2700/4545 loss:0.1689
+2026-10-29 19:23:07,790 - INFO - main.py - train - 78 - 【train】 epoch:9 2750/4545 loss:0.0793
+2026-10-29 19:23:57,184 - INFO - main.py - train - 84 - [eval] loss:330.9083 precision=0.7998 recall=0.8091 f1_score=0.8044
+2026-10-29 19:24:05,455 - INFO - main.py - train - 78 - 【train】 epoch:9 2800/4545 loss:0.0783
+2026-10-29 19:24:42,617 - INFO - main.py - train - 78 - 【train】 epoch:9 2850/4545 loss:0.0815
+2026-10-29 19:25:23,230 - INFO - main.py - train - 84 - [eval] loss:342.6354 precision=0.7978 recall=0.8141 f1_score=0.8058
+2026-10-29 19:25:38,985 - INFO - main.py - train - 78 - 【train】 epoch:9 2900/4545 loss:0.1966
+2026-10-29 19:26:16,337 - INFO - main.py - train - 78 - 【train】 epoch:9 2950/4545 loss:0.1605
+2026-10-29 19:26:49,853 - INFO - main.py - train - 84 - [eval] loss:350.4454 precision=0.7984 recall=0.8141 f1_score=0.8062
+2026-10-29 19:27:13,361 - INFO - main.py - train - 78 - 【train】 epoch:9 3000/4545 loss:0.2490
+2026-10-29 19:27:48,194 - INFO - main.py - train - 78 - 【train】 epoch:10 3050/4545 loss:0.0593
+2026-10-29 19:28:16,512 - INFO - main.py - train - 84 - [eval] loss:357.6002 precision=0.7989 recall=0.8149 f1_score=0.8068
+2026-10-29 19:28:46,802 - INFO - main.py - train - 78 - 【train】 epoch:10 3100/4545 loss:0.0816
+2026-10-29 19:29:43,126 - INFO - main.py - train - 84 - [eval] loss:367.7985 precision=0.8016 recall=0.8120 f1_score=0.8068
+2026-10-29 19:29:43,918 - INFO - main.py - train - 78 - 【train】 epoch:10 3150/4545 loss:0.1043
+2026-10-29 19:30:20,418 - INFO - main.py - train - 78 - 【train】 epoch:10 3200/4545 loss:0.6821
+2026-10-29 19:31:08,775 - INFO - main.py - train - 84 - [eval] loss:381.3674 precision=0.7989 recall=0.8132 f1_score=0.8060
+2026-10-29 19:31:16,890 - INFO - main.py - train - 78 - 【train】 epoch:10 3250/4545 loss:0.0377
+2026-10-29 19:31:54,735 - INFO - main.py - train - 78 - 【train】 epoch:10 3300/4545 loss:0.1586
+2026-10-29 19:32:34,885 - INFO - main.py - train - 84 - [eval] loss:378.4662 precision=0.7992 recall=0.8111 f1_score=0.8051
+2026-10-29 19:32:50,565 - INFO - main.py - train - 78 - 【train】 epoch:11 3350/4545 loss:0.0335
+2026-10-29 19:33:27,174 - INFO - main.py - train - 78 - 【train】 epoch:11 3400/4545 loss:0.0171
+2026-10-29 19:34:01,574 - INFO - main.py - train - 84 - [eval] loss:394.6956 precision=0.7902 recall=0.8132 f1_score=0.8016
+2026-10-29 19:34:24,944 - INFO - main.py - train - 78 - 【train】 epoch:11 3450/4545 loss:0.0787
+2026-10-29 19:34:59,776 - INFO - main.py - train - 78 - 【train】 epoch:11 3500/4545 loss:0.1335
+2026-10-29 19:35:28,198 - INFO - main.py - train - 84 - [eval] loss:394.9561 precision=0.7965 recall=0.8220 f1_score=0.8090
+2026-10-29 19:35:57,957 - INFO - main.py - train - 78 - 【train】 epoch:11 3550/4545 loss:0.0374
+2026-10-29 19:36:54,163 - INFO - main.py - train - 84 - [eval] loss:395.0029 precision=0.8037 recall=0.8091 f1_score=0.8064
+2026-10-29 19:36:54,875 - INFO - main.py - train - 78 - 【train】 epoch:11 3600/4545 loss:0.0727
+2026-10-29 19:37:32,209 - INFO - main.py - train - 78 - 【train】 epoch:12 3650/4545 loss:0.0075
+2026-10-29 19:38:20,181 - INFO - main.py - train - 84 - [eval] loss:403.2144 precision=0.7923 recall=0.8186 f1_score=0.8052
+2026-10-29 19:38:28,549 - INFO - main.py - train - 78 - 【train】 epoch:12 3700/4545 loss:0.0451
+2026-10-29 19:39:06,215 - INFO - main.py - train - 78 - 【train】 epoch:12 3750/4545 loss:0.0282
+2026-10-29 19:39:47,074 - INFO - main.py - train - 84 - [eval] loss:406.0561 precision=0.7979 recall=0.8095 f1_score=0.8036
+2026-10-29 19:40:03,054 - INFO - main.py - train - 78 - 【train】 epoch:12 3800/4545 loss:0.0225
+2026-10-29 19:40:38,619 - INFO - main.py - train - 78 - 【train】 epoch:12 3850/4545 loss:0.0428
+2026-10-29 19:41:13,559 - INFO - main.py - train - 84 - [eval] loss:416.7986 precision=0.7956 recall=0.8128 f1_score=0.8041
+2026-10-29 19:41:35,944 - INFO - main.py - train - 78 - 【train】 epoch:12 3900/4545 loss:0.2162
+2026-10-29 19:42:11,497 - INFO - main.py - train - 78 - 【train】 epoch:13 3950/4545 loss:0.0386
+2026-10-29 19:42:39,380 - INFO - main.py - train - 84 - [eval] loss:417.2631 precision=0.8000 recall=0.8136 f1_score=0.8068
+2026-10-29 19:43:09,841 - INFO - main.py - train - 78 - 【train】 epoch:13 4000/4545 loss:0.0259
+2026-10-29 19:44:05,426 - INFO - main.py - train - 84 - [eval] loss:420.1250 precision=0.7924 recall=0.8145 f1_score=0.8033
+2026-10-29 19:44:06,206 - INFO - main.py - train - 78 - 【train】 epoch:13 4050/4545 loss:0.0218
+2026-10-29 19:44:44,196 - INFO - main.py - train - 78 - 【train】 epoch:13 4100/4545 loss:0.1067
+2026-10-29 19:45:32,437 - INFO - main.py - train - 84 - [eval] loss:419.4978 precision=0.8005 recall=0.8145 f1_score=0.8074
+2026-10-29 19:45:40,858 - INFO - main.py - train - 78 - 【train】 epoch:13 4150/4545 loss:0.0347
+2026-10-29 19:46:17,433 - INFO - main.py - train - 78 - 【train】 epoch:13 4200/4545 loss:0.0315
+2026-10-29 19:46:59,122 - INFO - main.py - train - 84 - [eval] loss:423.2078 precision=0.8000 recall=0.8170 f1_score=0.8084
+2026-10-29 19:47:14,401 - INFO - main.py - train - 78 - 【train】 epoch:14 4250/4545 loss:0.0458
+2026-10-29 19:47:50,360 - INFO - main.py - train - 78 - 【train】 epoch:14 4300/4545 loss:0.0151
+2026-10-29 19:48:24,808 - INFO - main.py - train - 84 - [eval] loss:429.0118 precision=0.8029 recall=0.8166 f1_score=0.8097
+2026-10-29 19:48:47,595 - INFO - main.py - train - 78 - 【train】 epoch:14 4350/4545 loss:0.0072
+2026-10-29 19:49:23,391 - INFO - main.py - train - 78 - 【train】 epoch:14 4400/4545 loss:0.0311
+2026-10-29 19:49:50,778 - INFO - main.py - train - 84 - [eval] loss:429.1522 precision=0.8012 recall=0.8182 f1_score=0.8096
+2026-10-29 19:50:19,772 - INFO - main.py - train - 78 - 【train】 epoch:14 4450/4545 loss:0.0068
+2026-10-29 19:50:58,733 - INFO - main.py - train - 84 - [eval] loss:430.4790 precision=0.8020 recall=0.8153 f1_score=0.8086
+2026-10-29 19:50:59,288 - INFO - main.py - train - 78 - 【train】 epoch:14 4500/4545 loss:0.0209
+2026-10-29 19:51:22,711 - INFO - trainUtils.py - load_model_and_parallel - 96 - Load ckpt from ./checkpoints/bert_bilstm_crf_cluener/model.pt
+2026-10-29 19:51:22,978 - INFO - trainUtils.py - load_model_and_parallel - 113 - Use single gpu in: ['0']
+2026-10-29 19:51:29,984 - INFO - main.py - test - 209 -               precision    recall  f1-score   support
+
+     address       0.61      0.67      0.64       373
+        book       0.84      0.79      0.81       154
+     company       0.82      0.83      0.82       378
+        game       0.81      0.86      0.83       295
+  government       0.80      0.86      0.83       247
+       movie       0.88      0.80      0.84       151
+        name       0.86      0.88      0.87       465
+organization       0.79      0.84      0.82       367
+    position       0.79      0.84      0.81       433
+       scene       0.69      0.70      0.69       209
+
+    micro-f1       0.78      0.81      0.80      3072
+
+2026-10-29 19:54:13,853 - INFO - main.py - <module> - 270 - {0: 'O', 1: 'B-address', 2: 'I-address', 3: 'E-address', 4: 'S-address', 5: 'B-book', 6: 'I-book', 7: 'E-book', 8: 'S-book', 9: 'B-company', 10: 'I-company', 11: 'E-company', 12: 'S-company', 13: 'B-game', 14: 'I-game', 15: 'E-game', 16: 'S-game', 17: 'B-government', 18: 'I-government', 19: 'E-government', 20: 'S-government', 21: 'B-movie', 22: 'I-movie', 23: 'E-movie', 24: 'S-movie', 25: 'B-name', 26: 'I-name', 27: 'E-name', 28: 'S-name', 29: 'B-organization', 30: 'I-organization', 31: 'E-organization', 32: 'S-organization', 33: 'B-position', 34: 'I-position', 35: 'E-position', 36: 'S-position', 37: 'B-scene', 38: 'I-scene', 39: 'E-scene', 40: 'S-scene'}
+2026-10-29 19:54:13,853 - INFO - main.py - <module> - 271 - Namespace(adam_epsilon=1e-08, bert_dir='../model_hub/chinese-bert-wwm-ext/', crf_lr=0.03, data_dir='./data/cluener', data_name='cluener', dropout=0.3, dropout_prob=0.1, eval_batch_size=12, gpu_ids='0', log_dir='./logs/', lr=3e-05, lstm_hidden=128, max_grad_norm=1, max_seq_len=128, model_name='bert_bilstm_crf', num_layers=1, num_tags=41, other_lr=0.0003, output_dir='./checkpoints/', pinyin_embed_dim=64, pinyin_vocab_size=433, seed=123, swa_start=3, train_batch_size=32, train_epochs=15, use_crf='True', use_idcnn='False', use_kd='False', use_lstm='True', use_tensorboard='True', warmup_proportion=0.1, weight_decay=0.01)
+2026-10-29 19:54:17,257 - INFO - trainUtils.py - load_model_and_parallel - 113 - Use single gpu in: ['0']
+2026-10-29 19:54:18,779 - INFO - main.py - train - 78 - 【train】 epoch:0 0/4545 loss:152.9897
+2026-10-29 19:54:46,656 - INFO - main.py - train - 78 - 【train】 epoch:0 50/4545 loss:108.8142
+2026-10-29 19:55:18,784 - INFO - main.py - train - 84 - [eval] loss:4105.3166 precision=0.0000 recall=0.0000 f1_score=0.0000
+2026-10-29 19:55:24,947 - INFO - main.py - train - 78 - 【train】 epoch:0 100/4545 loss:37.1380
+2026-10-29 19:56:04,362 - INFO - main.py - train - 78 - 【train】 epoch:0 150/4545 loss:17.2358
+2026-10-29 19:56:45,693 - INFO - main.py - train - 84 - [eval] loss:1015.1180 precision=0.6329 recall=0.4447 f1_score=0.5224
+2026-10-29 19:56:45,694 - INFO - trainUtils.py - save_model - 70 - Saving model checkpoint to ./checkpoints/bert_bilstm_crf_cluener
+2026-10-29 19:57:02,863 - INFO - main.py - train - 78 - 【train】 epoch:0 200/4545 loss:9.6550
+2026-10-29 19:57:42,650 - INFO - main.py - train - 78 - 【train】 epoch:0 250/4545 loss:6.7857
+2026-10-29 19:58:16,119 - INFO - main.py - train - 84 - [eval] loss:455.5648 precision=0.7285 recall=0.7354 f1_score=0.7319
+2026-10-29 19:58:16,119 - INFO - trainUtils.py - save_model - 70 - Saving model checkpoint to ./checkpoints/bert_bilstm_crf_cluener
+2026-10-29 19:58:41,101 - INFO - main.py - train - 78 - 【train】 epoch:0 300/4545 loss:3.5589
+2026-10-29 19:59:19,324 - INFO - main.py - train - 78 - 【train】 epoch:1 350/4545 loss:2.8551
+2026-10-29 19:59:45,269 - INFO - main.py - train - 84 - [eval] loss:315.7003 precision=0.7669 recall=0.7745 f1_score=0.7707
+2026-10-29 19:59:45,270 - INFO - trainUtils.py - save_model - 70 - Saving model checkpoint to ./checkpoints/bert_bilstm_crf_cluener
+2026-10-29 20:00:18,848 - INFO - main.py - train - 78 - 【train】 epoch:1 400/4545 loss:1.4394
+2026-10-29 20:01:15,023 - INFO - main.py - train - 84 - [eval] loss:248.2531 precision=0.8070 recall=0.7775 f1_score=0.7919
+2026-10-29 20:01:15,023 - INFO - trainUtils.py - save_model - 70 - Saving model checkpoint to ./checkpoints/bert_bilstm_crf_cluener
+2026-10-29 20:01:17,103 - INFO - main.py - train - 78 - 【train】 epoch:1 450/4545 loss:2.7580
+2026-10-29 20:01:56,898 - INFO - main.py - train - 78 - 【train】 epoch:1 500/4545 loss:3.0539
+2026-10-29 20:02:45,977 - INFO - main.py - train - 84 - [eval] loss:226.3044 precision=0.7879 recall=0.7775 f1_score=0.7827
+2026-10-29 20:02:53,760 - INFO - main.py - train - 78 - 【train】 epoch:1 550/4545 loss:2.9614
+2026-10-29 20:03:34,291 - INFO - main.py - train - 78 - 【train】 epoch:1 600/4545 loss:2.2867
+2026-10-29 20:04:14,767 - INFO - main.py - train - 84 - [eval] loss:218.9430 precision=0.7832 recall=0.7995 f1_score=0.7913
+2026-10-29 20:04:31,175 - INFO - main.py - train - 78 - 【train】 epoch:2 650/4545 loss:1.8406
+2026-10-29 20:05:11,754 - INFO - main.py - train - 78 - 【train】 epoch:2 700/4545 loss:1.7421
+2026-10-29 20:05:45,014 - INFO - main.py - train - 84 - [eval] loss:204.7457 precision=0.7932 recall=0.8041 f1_score=0.7986
+2026-10-29 20:05:45,015 - INFO - trainUtils.py - save_model - 70 - Saving model checkpoint to ./checkpoints/bert_bilstm_crf_cluener
+2026-10-29 20:06:10,823 - INFO - main.py - train - 78 - 【train】 epoch:2 750/4545 loss:2.4296
+2026-10-29 20:06:50,077 - INFO - main.py - train - 78 - 【train】 epoch:2 800/4545 loss:2.3756
+2026-10-29 20:07:15,729 - INFO - main.py - train - 84 - [eval] loss:189.8838 precision=0.7978 recall=0.8270 f1_score=0.8121
+2026-10-29 20:07:15,730 - INFO - trainUtils.py - save_model - 70 - Saving model checkpoint to ./checkpoints/bert_bilstm_crf_cluener
+2026-10-29 20:07:50,394 - INFO - main.py - train - 78 - 【train】 epoch:2 850/4545 loss:1.5724
+2026-10-29 20:08:46,494 - INFO - main.py - train - 84 - [eval] loss:204.8180 precision=0.7777 recall=0.8149 f1_score=0.7959
+2026-10-29 20:08:47,172 - INFO - main.py - train - 78 - 【train】 epoch:2 900/4545 loss:1.0885
+2026-10-29 20:09:26,784 - INFO - main.py - train - 78 - 【train】 epoch:3 950/4545 loss:1.2967
+2026-10-29 20:10:15,714 - INFO - main.py - train - 84 - [eval] loss:208.9967 precision=0.7984 recall=0.8107 f1_score=0.8045
+2026-10-29 20:10:23,661 - INFO - main.py - train - 78 - 【train】 epoch:3 1000/4545 loss:0.8452
+2026-10-29 20:11:03,291 - INFO - main.py - train - 78 - 【train】 epoch:3 1050/4545 loss:0.7548
+2026-10-29 20:11:44,399 - INFO - main.py - train - 84 - [eval] loss:204.6148 precision=0.7965 recall=0.8041 f1_score=0.8002
+2026-10-29 20:12:01,086 - INFO - main.py - train - 78 - 【train】 epoch:3 1100/4545 loss:1.0283
+2026-10-29 20:12:41,723 - INFO - main.py - train - 78 - 【train】 epoch:3 1150/4545 loss:1.3962
+2026-10-29 20:13:15,055 - INFO - main.py - train - 84 - [eval] loss:215.6404 precision=0.7838 recall=0.8145 f1_score=0.7989
+2026-10-29 20:13:39,263 - INFO - main.py - train - 78 - 【train】 epoch:3 1200/4545 loss:1.3611
+2026-10-29 20:14:19,291 - INFO - main.py - train - 78 - 【train】 epoch:4 1250/4545 loss:0.8824
+2026-10-29 20:14:45,044 - INFO - main.py - train - 84 - [eval] loss:224.1010 precision=0.8122 recall=0.8062 f1_score=0.8092
+2026-10-29 20:15:17,897 - INFO - main.py - train - 78 - 【train】 epoch:4 1300/4545 loss:0.6097
+2026-10-29 20:16:15,449 - INFO - main.py - train - 84 - [eval] loss:220.4840 precision=0.7807 recall=0.8145 f1_score=0.7972
+2026-10-29 20:16:16,150 - INFO - main.py - train - 78 - 【train】 epoch:4 1350/4545 loss:0.8756
+2026-10-29 20:16:56,243 - INFO - main.py - train - 78 - 【train】 epoch:4 1400/4545 loss:1.6383
+2026-10-29 20:17:45,717 - INFO - main.py - train - 84 - [eval] loss:226.2350 precision=0.7964 recall=0.8020 f1_score=0.7992
+2026-10-29 20:17:53,420 - INFO - main.py - train - 78 - 【train】 epoch:4 1450/4545 loss:0.7605
+2026-10-29 20:18:33,158 - INFO - main.py - train - 78 - 【train】 epoch:4 1500/4545 loss:1.3666
+2026-10-29 20:19:14,392 - INFO - main.py - train - 84 - [eval] loss:224.7725 precision=0.7986 recall=0.8132 f1_score=0.8059
+2026-10-29 20:19:30,787 - INFO - main.py - train - 78 - 【train】 epoch:5 1550/4545 loss:0.6442
+2026-10-29 20:20:11,627 - INFO - main.py - train - 78 - 【train】 epoch:5 1600/4545 loss:0.5411
+2026-10-29 20:20:45,047 - INFO - main.py - train - 84 - [eval] loss:239.6371 precision=0.8048 recall=0.8111 f1_score=0.8080
+2026-10-29 20:21:08,980 - INFO - main.py - train - 78 - 【train】 epoch:5 1650/4545 loss:0.7319
+2026-10-29 20:21:48,584 - INFO - main.py - train - 78 - 【train】 epoch:5 1700/4545 loss:0.3639
+2026-10-29 20:22:14,423 - INFO - main.py - train - 84 - [eval] loss:238.4326 precision=0.7923 recall=0.8157 f1_score=0.8039
+2026-10-29 20:22:47,023 - INFO - main.py - train - 78 - 【train】 epoch:5 1750/4545 loss:0.5270
+2026-10-29 20:23:44,923 - INFO - main.py - train - 84 - [eval] loss:240.4575 precision=0.7859 recall=0.8153 f1_score=0.8003
+2026-10-29 20:23:45,553 - INFO - main.py - train - 78 - 【train】 epoch:5 1800/4545 loss:0.4762
+2026-10-29 20:24:24,750 - INFO - main.py - train - 78 - 【train】 epoch:6 1850/4545 loss:0.5755
+2026-10-29 20:25:14,138 - INFO - main.py - train - 84 - [eval] loss:269.5692 precision=0.7854 recall=0.8191 f1_score=0.8019
+2026-10-29 20:25:22,252 - INFO - main.py - train - 78 - 【train】 epoch:6 1900/4545 loss:0.2371
+2026-10-29 20:26:01,887 - INFO - main.py - train - 78 - 【train】 epoch:6 1950/4545 loss:0.7466
+2026-10-29 20:26:43,249 - INFO - main.py - train - 84 - [eval] loss:259.5814 precision=0.7979 recall=0.8161 f1_score=0.8069
+2026-10-29 20:26:59,876 - INFO - main.py - train - 78 - 【train】 epoch:6 2000/4545 loss:0.6183
+2026-10-29 20:27:40,305 - INFO - main.py - train - 78 - 【train】 epoch:6 2050/4545 loss:0.4637
+2026-10-29 20:28:13,512 - INFO - main.py - train - 84 - [eval] loss:266.8990 precision=0.7929 recall=0.8153 f1_score=0.8039
+2026-10-29 20:28:38,093 - INFO - main.py - train - 78 - 【train】 epoch:6 2100/4545 loss:0.2066
+2026-10-29 20:29:17,819 - INFO - main.py - train - 78 - 【train】 epoch:7 2150/4545 loss:0.6016
+2026-10-29 20:29:43,078 - INFO - main.py - train - 84 - [eval] loss:274.1325 precision=0.8037 recall=0.8224 f1_score=0.8129
+2026-10-29 20:29:43,078 - INFO - trainUtils.py - save_model - 70 - Saving model checkpoint to ./checkpoints/bert_bilstm_crf_cluener
+2026-10-29 20:30:16,962 - INFO - main.py - train - 78 - 【train】 epoch:7 2200/4545 loss:0.0793
+2026-10-29 20:31:13,569 - INFO - main.py - train - 84 - [eval] loss:284.3253 precision=0.7926 recall=0.8232 f1_score=0.8076
+2026-10-29 20:31:14,312 - INFO - main.py - train - 78 - 【train】 epoch:7 2250/4545 loss:0.1279
+2026-10-29 20:31:54,100 - INFO - main.py - train - 78 - 【train】 epoch:7 2300/4545 loss:0.2309
+2026-10-29 20:32:42,790 - INFO - main.py - train - 84 - [eval] loss:292.1760 precision=0.7993 recall=0.7999 f1_score=0.7996
+2026-10-29 20:32:51,609 - INFO - main.py - train - 78 - 【train】 epoch:7 2350/4545 loss:0.2427
+2026-10-29 20:33:32,347 - INFO - main.py - train - 78 - 【train】 epoch:7 2400/4545 loss:0.1335
+2026-10-29 20:34:13,032 - INFO - main.py - train - 84 - [eval] loss:300.4107 precision=0.7979 recall=0.8028 f1_score=0.8003
+2026-10-29 20:34:29,999 - INFO - main.py - train - 78 - 【train】 epoch:8 2450/4545 loss:0.1832
+2026-10-29 20:35:10,309 - INFO - main.py - train - 78 - 【train】 epoch:8 2500/4545 loss:0.3989
+2026-10-29 20:35:42,985 - INFO - main.py - train - 84 - [eval] loss:315.6510 precision=0.7908 recall=0.8178 f1_score=0.8041
+2026-10-29 20:36:08,051 - INFO - main.py - train - 78 - 【train】 epoch:8 2550/4545 loss:0.1501
+2026-10-29 20:36:48,632 - INFO - main.py - train - 78 - 【train】 epoch:8 2600/4545 loss:0.2726
+2026-10-29 20:37:13,550 - INFO - main.py - train - 84 - [eval] loss:315.1037 precision=0.7974 recall=0.8170 f1_score=0.8071
+2026-10-29 20:37:45,869 - INFO - main.py - train - 78 - 【train】 epoch:8 2650/4545 loss:0.3558
+2026-10-29 20:38:42,778 - INFO - main.py - train - 84 - [eval] loss:309.1192 precision=0.7919 recall=0.8103 f1_score=0.8010
+2026-10-29 20:38:43,434 - INFO - main.py - train - 78 - 【train】 epoch:8 2700/4545 loss:0.0689
+2026-10-29 20:39:22,989 - INFO - main.py - train - 78 - 【train】 epoch:9 2750/4545 loss:0.0498
+2026-10-29 20:40:11,841 - INFO - main.py - train - 84 - [eval] loss:331.6673 precision=0.7982 recall=0.7995 f1_score=0.7988
+2026-10-29 20:40:20,438 - INFO - main.py - train - 78 - 【train】 epoch:9 2800/4545 loss:0.1699
+2026-10-29 20:41:00,533 - INFO - main.py - train - 78 - 【train】 epoch:9 2850/4545 loss:0.1542
+2026-10-29 20:41:41,209 - INFO - main.py - train - 84 - [eval] loss:343.1613 precision=0.7962 recall=0.8124 f1_score=0.8042
+2026-10-29 20:41:57,987 - INFO - main.py - train - 78 - 【train】 epoch:9 2900/4545 loss:0.0525
+2026-10-29 20:42:38,324 - INFO - main.py - train - 78 - 【train】 epoch:9 2950/4545 loss:0.3903
+2026-10-29 20:43:11,295 - INFO - main.py - train - 84 - [eval] loss:344.3560 precision=0.7971 recall=0.8136 f1_score=0.8053
+2026-10-29 20:43:36,223 - INFO - main.py - train - 78 - 【train】 epoch:9 3000/4545 loss:0.1914
+2026-10-29 20:44:16,125 - INFO - main.py - train - 78 - 【train】 epoch:10 3050/4545 loss:0.1394
+2026-10-29 20:44:41,068 - INFO - main.py - train - 84 - [eval] loss:347.1893 precision=0.7961 recall=0.8153 f1_score=0.8056
+2026-10-29 20:45:14,249 - INFO - main.py - train - 78 - 【train】 epoch:10 3100/4545 loss:0.0553
+2026-10-29 20:46:11,455 - INFO - main.py - train - 84 - [eval] loss:365.0705 precision=0.7920 recall=0.8186 f1_score=0.8051
+2026-10-29 20:46:12,106 - INFO - main.py - train - 78 - 【train】 epoch:10 3150/4545 loss:0.0404
+2026-10-29 20:46:52,804 - INFO - main.py - train - 78 - 【train】 epoch:10 3200/4545 loss:0.1234
+2026-10-29 20:47:42,337 - INFO - main.py - train - 84 - [eval] loss:372.0824 precision=0.7944 recall=0.8215 f1_score=0.8078
+2026-10-29 20:47:50,917 - INFO - main.py - train - 78 - 【train】 epoch:10 3250/4545 loss:0.0171
+2026-10-29 20:48:30,647 - INFO - main.py - train - 78 - 【train】 epoch:10 3300/4545 loss:0.0238
+2026-10-29 20:49:11,405 - INFO - main.py - train - 84 - [eval] loss:369.1723 precision=0.8026 recall=0.8153 f1_score=0.8089
+2026-10-29 20:49:27,831 - INFO - main.py - train - 78 - 【train】 epoch:11 3350/4545 loss:0.0258
+2026-10-29 20:50:07,585 - INFO - main.py - train - 78 - 【train】 epoch:11 3400/4545 loss:0.0233
+2026-10-29 20:50:40,449 - INFO - main.py - train - 84 - [eval] loss:389.3653 precision=0.8073 recall=0.8136 f1_score=0.8104
+2026-10-29 20:51:05,313 - INFO - main.py - train - 78 - 【train】 epoch:11 3450/4545 loss:0.0817
+2026-10-29 20:51:45,917 - INFO - main.py - train - 78 - 【train】 epoch:11 3500/4545 loss:0.1251
+2026-10-29 20:52:10,966 - INFO - main.py - train - 84 - [eval] loss:389.8635 precision=0.8065 recall=0.8116 f1_score=0.8090
+2026-10-29 20:52:44,127 - INFO - main.py - train - 78 - 【train】 epoch:11 3550/4545 loss:0.0280
+2026-10-29 20:53:41,602 - INFO - main.py - train - 84 - [eval] loss:395.7118 precision=0.7938 recall=0.8149 f1_score=0.8042
+2026-10-29 20:53:42,264 - INFO - main.py - train - 78 - 【train】 epoch:11 3600/4545 loss:0.0377
+2026-10-29 20:54:21,751 - INFO - main.py - train - 78 - 【train】 epoch:12 3650/4545 loss:0.0282
+2026-10-29 20:55:10,500 - INFO - main.py - train - 84 - [eval] loss:396.8883 precision=0.7938 recall=0.8120 f1_score=0.8028
+2026-10-29 20:55:19,217 - INFO - main.py - train - 78 - 【train】 epoch:12 3700/4545 loss:0.0674
+2026-10-29 20:55:59,747 - INFO - main.py - train - 78 - 【train】 epoch:12 3750/4545 loss:0.1181
+2026-10-29 20:56:41,032 - INFO - main.py - train - 84 - [eval] loss:410.3091 precision=0.7909 recall=0.8132 f1_score=0.8019
+2026-10-29 20:56:57,557 - INFO - main.py - train - 78 - 【train】 epoch:12 3800/4545 loss:0.0825
+2026-10-29 20:57:37,297 - INFO - main.py - train - 78 - 【train】 epoch:12 3850/4545 loss:0.0285
+2026-10-29 20:58:10,238 - INFO - main.py - train - 84 - [eval] loss:413.0598 precision=0.7913 recall=0.8124 f1_score=0.8017
+2026-10-29 20:58:34,726 - INFO - main.py - train - 78 - 【train】 epoch:12 3900/4545 loss:0.0469
+2026-10-29 20:59:14,265 - INFO - main.py - train - 78 - 【train】 epoch:13 3950/4545 loss:0.0066
+2026-10-29 20:59:39,146 - INFO - main.py - train - 84 - [eval] loss:424.5630 precision=0.7887 recall=0.8120 f1_score=0.8002
+2026-10-29 21:00:11,715 - INFO - main.py - train - 78 - 【train】 epoch:13 4000/4545 loss:0.0163
+2026-10-29 21:01:08,342 - INFO - main.py - train - 84 - [eval] loss:423.8323 precision=0.7963 recall=0.8145 f1_score=0.8053
+2026-10-29 21:01:09,094 - INFO - main.py - train - 78 - 【train】 epoch:13 4050/4545 loss:0.0210
+2026-10-29 21:01:48,846 - INFO - main.py - train - 78 - 【train】 epoch:13 4100/4545 loss:0.0901
+2026-10-29 21:02:37,696 - INFO - main.py - train - 84 - [eval] loss:422.6846 precision=0.7970 recall=0.8099 f1_score=0.8034
+2026-10-29 21:02:46,402 - INFO - main.py - train - 78 - 【train】 epoch:13 4150/4545 loss:0.3080
+2026-10-29 21:03:26,208 - INFO - main.py - train - 78 - 【train】 epoch:13 4200/4545 loss:0.0157
+2026-10-29 21:04:07,048 - INFO - main.py - train - 84 - [eval] loss:423.5137 precision=0.7968 recall=0.8157 f1_score=0.8062
+2026-10-29 21:04:23,479 - INFO - main.py - train - 78 - 【train】 epoch:14 4250/4545 loss:0.3559
+2026-10-29 21:05:03,288 - INFO - main.py - train - 78 - 【train】 epoch:14 4300/4545 loss:0.0206
+2026-10-29 21:05:36,182 - INFO - main.py - train - 84 - [eval] loss:423.2782 precision=0.7989 recall=0.8145 f1_score=0.8066
+2026-10-29 21:06:00,670 - INFO - main.py - train - 78 - 【train】 epoch:14 4350/4545 loss:0.1425
+2026-10-29 21:06:40,455 - INFO - main.py - train - 78 - 【train】 epoch:14 4400/4545 loss:0.0200
+2026-10-29 21:07:05,377 - INFO - main.py - train - 84 - [eval] loss:424.9163 precision=0.7955 recall=0.8157 f1_score=0.8055
+2026-10-29 21:07:37,890 - INFO - main.py - train - 78 - 【train】 epoch:14 4450/4545 loss:0.0396
+2026-10-29 21:08:34,793 - INFO - main.py - train - 84 - [eval] loss:425.7596 precision=0.7985 recall=0.8178 f1_score=0.8081
+2026-10-29 21:08:35,461 - INFO - main.py - train - 78 - 【train】 epoch:14 4500/4545 loss:0.0340
+2026-10-29 21:09:10,856 - INFO - trainUtils.py - load_model_and_parallel - 96 - Load ckpt from ./checkpoints/bert_bilstm_crf_cluener/model.pt
+2026-10-29 21:09:11,040 - INFO - trainUtils.py - load_model_and_parallel - 113 - Use single gpu in: ['0']
+2026-10-29 21:09:21,232 - INFO - main.py - test - 209 -               precision    recall  f1-score   support
+
+     address       0.62      0.59      0.60       373
+        book       0.86      0.77      0.81       154
+     company       0.78      0.82      0.80       378
+        game       0.80      0.86      0.83       295
+  government       0.81      0.85      0.83       247
+       movie       0.84      0.81      0.82       151
+        name       0.86      0.88      0.87       465
+organization       0.80      0.82      0.81       367
+    position       0.79      0.81      0.80       433
+       scene       0.71      0.74      0.72       209
+
+    micro-f1       0.78      0.80      0.79      3072
+

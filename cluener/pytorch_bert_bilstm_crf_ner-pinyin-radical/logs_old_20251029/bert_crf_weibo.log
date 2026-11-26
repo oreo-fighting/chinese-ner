@@ -1,0 +1,31 @@
+2026-10-28 17:17:41,030 - INFO - main.py - <module> - 268 - {0: 'PER', 1: 'LOC', 2: 'ORG'}
+2026-10-28 17:17:41,031 - INFO - main.py - <module> - 269 - Namespace(adam_epsilon=1e-08, bert_dir='../model_hub/chinese-bert-wwm-ext/', crf_lr=0.01, data_dir='./data/weibo', data_name='weibo', dropout=0.3, dropout_prob=0.3, eval_batch_size=2, gpu_ids='0', log_dir='./logs/', lr=1e-05, lstm_hidden=128, max_grad_norm=1, max_seq_len=128, model_name='bert_crf', num_layers=1, num_tags=7, other_lr=0.0003, output_dir='./checkpoints/', pinyin_embed_dim=64, pinyin_vocab_size=650, radical_embed_dim=32, radical_vocab_size=250, seed=123, swa_start=3, train_batch_size=4, train_epochs=2, use_crf='True', use_idcnn='False', use_kd='False', use_lstm='False', use_tensorboard='True', warmup_proportion=0.1, weight_decay=0.01)
+2026-10-28 17:18:29,974 - INFO - main.py - <module> - 268 - {0: 'PER', 1: 'LOC', 2: 'ORG'}
+2026-10-28 17:18:29,974 - INFO - main.py - <module> - 269 - Namespace(adam_epsilon=1e-08, bert_dir='../model_hub/chinese-bert-wwm-ext/', crf_lr=0.01, data_dir='./data/weibo', data_name='weibo', dropout=0.3, dropout_prob=0.3, eval_batch_size=2, gpu_ids='0', log_dir='./logs/', lr=1e-05, lstm_hidden=128, max_grad_norm=1, max_seq_len=128, model_name='bert_crf', num_layers=1, num_tags=7, other_lr=0.0003, output_dir='./checkpoints/', pinyin_embed_dim=64, pinyin_vocab_size=650, radical_embed_dim=32, radical_vocab_size=250, seed=123, swa_start=3, train_batch_size=4, train_epochs=2, use_crf='True', use_idcnn='False', use_kd='False', use_lstm='False', use_tensorboard='True', warmup_proportion=0.1, weight_decay=0.01)
+2026-10-28 17:18:30,877 - INFO - trainUtils.py - load_model_and_parallel - 113 - Use single gpu in: ['0']
+2026-10-28 17:19:04,221 - INFO - main.py - <module> - 268 - {0: 'PER', 1: 'LOC', 2: 'ORG'}
+2026-10-28 17:19:04,221 - INFO - main.py - <module> - 269 - Namespace(adam_epsilon=1e-08, bert_dir='../model_hub/chinese-bert-wwm-ext/', crf_lr=0.01, data_dir='./data/weibo', data_name='weibo', dropout=0.3, dropout_prob=0.3, eval_batch_size=2, gpu_ids='-1', log_dir='./logs/', lr=1e-05, lstm_hidden=128, max_grad_norm=1, max_seq_len=128, model_name='bert_crf', num_layers=1, num_tags=7, other_lr=0.0003, output_dir='./checkpoints/', pinyin_embed_dim=64, pinyin_vocab_size=650, radical_embed_dim=32, radical_vocab_size=250, seed=123, swa_start=3, train_batch_size=4, train_epochs=2, use_crf='True', use_idcnn='False', use_kd='False', use_lstm='False', use_tensorboard='True', warmup_proportion=0.1, weight_decay=0.01)
+2026-10-28 17:19:05,106 - INFO - trainUtils.py - load_model_and_parallel - 113 - Use single gpu in: ['-1']
+2026-10-28 17:19:08,251 - INFO - main.py - train - 81 - ¡¾train¡¿ epoch:0 0/676 loss:105.6041
+2026-10-28 17:19:11,515 - INFO - main.py - train - 81 - ¡¾train¡¿ epoch:0 1/676 loss:124.2263
+2026-10-28 17:19:14,741 - INFO - main.py - train - 81 - ¡¾train¡¿ epoch:0 2/676 loss:102.9830
+2026-10-28 19:44:18,565 - INFO - main.py - <module> - 201 - {0: 'O', 1: 'B-PER', 2: 'I-PER', 3: 'E-PER', 4: 'S-PER', 5: 'B-LOC', 6: 'I-LOC', 7: 'E-LOC', 8: 'S-LOC', 9: 'B-ORG', 10: 'I-ORG', 11: 'E-ORG', 12: 'S-ORG'}
+2026-10-28 19:44:18,565 - INFO - main.py - <module> - 202 - Namespace(adam_epsilon=1e-08, bert_dir='../model_hub/chinese-bert-wwm-ext/', crf_lr=0.01, data_dir='./data/weibo', data_name='weibo', dropout=0.3, dropout_prob=0.3, eval_batch_size=4, gpu_ids='-1', log_dir='./logs/', lr=5e-05, lstm_hidden=128, max_grad_norm=1, max_seq_len=128, model_name='bert_crf', num_layers=1, num_tags=13, other_lr=0.0003, output_dir='./checkpoints/', pinyin_embed_dim=64, pinyin_vocab_size=650, radical_embed_dim=32, radical_vocab_size=250, seed=123, swa_start=3, train_batch_size=4, train_epochs=1, use_crf='True', use_idcnn='False', use_kd='False', use_lstm='False', use_tensorboard='True', warmup_proportion=0.1, weight_decay=0.01)
+2026-10-28 19:44:19,907 - INFO - trainUtils.py - load_model_and_parallel - 113 - Use single gpu in: ['-1']
+2026-10-28 19:44:24,616 - INFO - main.py - train - 78 - ¡¾train¡¿ epoch:0 0/338 loss:160.0221
+2026-10-28 19:44:29,157 - INFO - main.py - train - 78 - ¡¾train¡¿ epoch:0 1/338 loss:180.3047
+2026-10-28 19:44:33,051 - INFO - main.py - train - 78 - ¡¾train¡¿ epoch:0 2/338 loss:200.3496
+2026-10-28 19:44:37,164 - INFO - main.py - train - 78 - ¡¾train¡¿ epoch:0 3/338 loss:138.7213
+2026-10-28 19:44:42,052 - INFO - main.py - train - 78 - ¡¾train¡¿ epoch:0 4/338 loss:143.2511
+2026-10-28 19:44:46,114 - INFO - main.py - train - 78 - ¡¾train¡¿ epoch:0 5/338 loss:73.6016
+2026-10-28 19:44:49,891 - INFO - main.py - train - 78 - ¡¾train¡¿ epoch:0 6/338 loss:107.0677
+2026-10-28 19:44:53,509 - INFO - main.py - train - 78 - ¡¾train¡¿ epoch:0 7/338 loss:148.1701
+2026-10-28 19:44:57,293 - INFO - main.py - train - 78 - ¡¾train¡¿ epoch:0 8/338 loss:120.3426
+2026-10-28 19:45:01,471 - INFO - main.py - train - 78 - ¡¾train¡¿ epoch:0 9/338 loss:152.4488
+2026-10-28 19:45:05,952 - INFO - main.py - train - 78 - ¡¾train¡¿ epoch:0 10/338 loss:98.1006
+2026-10-28 19:45:10,792 - INFO - main.py - train - 78 - ¡¾train¡¿ epoch:0 11/338 loss:73.5149
+2026-10-28 20:21:26,187 - INFO - main.py - <module> - 201 - {0: 'O', 1: 'B-PER', 2: 'I-PER', 3: 'E-PER', 4: 'S-PER', 5: 'B-LOC', 6: 'I-LOC', 7: 'E-LOC', 8: 'S-LOC', 9: 'B-ORG', 10: 'I-ORG', 11: 'E-ORG', 12: 'S-ORG'}
+2026-10-28 20:21:26,188 - INFO - main.py - <module> - 202 - Namespace(adam_epsilon=1e-08, bert_dir='../model_hub/chinese-bert-wwm-ext/', crf_lr=0.01, data_dir='./data/weibo', data_name='weibo', dropout=0.3, dropout_prob=0.3, eval_batch_size=4, gpu_ids='-1', log_dir='./logs/', lr=5e-05, lstm_hidden=128, max_grad_norm=1, max_seq_len=128, model_name='bert_crf', num_layers=1, num_tags=13, other_lr=0.0003, output_dir='./checkpoints/', pinyin_embed_dim=64, pinyin_vocab_size=650, radical_embed_dim=32, radical_vocab_size=250, seed=123, swa_start=3, train_batch_size=4, train_epochs=1, use_crf='True', use_idcnn='False', use_kd='False', use_lstm='False', use_tensorboard='True', warmup_proportion=0.1, weight_decay=0.01)
+2026-10-28 20:21:27,606 - INFO - trainUtils.py - load_model_and_parallel - 113 - Use single gpu in: ['-1']
+2026-10-28 20:21:31,655 - INFO - main.py - train - 73 - ¡¾train¡¿ epoch:0 0/338 loss:160.0221
+2026-10-28 20:21:35,583 - INFO - main.py - train - 73 - ¡¾train¡¿ epoch:0 1/338 loss:180.3047

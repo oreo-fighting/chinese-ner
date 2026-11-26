@@ -1,0 +1,2382 @@
+2026-11-03 14:37:52,964 - INFO - main.py - main - 475 - args: {
+  "variant_file": "variant.json",
+  "data_name": "ich_ner",
+  "data_dir": "./data/ich_ner",
+  "bert_dir": "../model_hub/chinese-bert-wwm-ext/",
+  "output_dir": "./checkpoints/bnd_seed_123",
+  "log_dir": "./logs/bnd_seed_123",
+  "model_name": "bert_crf",
+  "use_bert": "True",
+  "use_lstm": "False",
+  "use_idcnn": "False",
+  "use_crf": "True",
+  "use_kd": "False",
+  "use_pinyin": "False",
+  "use_radical": "False",
+  "use_gate": "False",
+  "concat_norm": "False",
+  "gate_hidden": 128,
+  "use_bnd": "True",
+  "bnd_max_len": 16,
+  "bnd_weight": 0.5,
+  "bnd_thresh": 0.6,
+  "bnd_max_delta": 4,
+  "bnd_apply": "True",
+  "use_knn": "False",
+  "knn_k": 32,
+  "knn_tau": 1.0,
+  "knn_lambdas": "0.2,0.4,0.6",
+  "knn_store": "",
+  "knn_save": "",
+  "knn_max_entries": 0,
+  "embed_dim": 768,
+  "lstm_hidden": 256,
+  "num_layers": 1,
+  "mid_linear_dims": 256,
+  "pinyin_vocab_size": 0,
+  "pinyin_embed_dim": 64,
+  "radical_vocab_size": 0,
+  "radical_embed_dim": 32,
+  "pinyin_style": "normal",
+  "dropout": 0.3,
+  "bert_dropout": 0.1,
+  "lr": 5e-05,
+  "other_lr": 0.0003,
+  "crf_lr": 0.01,
+  "weight_decay": 0.01,
+  "adam_epsilon": 1e-08,
+  "warmup_proportion": 0.1,
+  "max_grad_norm": 5.0,
+  "seed": 123,
+  "train_batch_size": 16,
+  "eval_batch_size": 32,
+  "max_seq_len": 128,
+  "epoch": 20,
+  "eval_steps": 90,
+  "patience": 0,
+  "num_workers": 0,
+  "gpu_ids": "0",
+  "num_tags": 33,
+  "rebuild_features": "False",
+  "only_eval": "False",
+  "save_predictions": "True",
+  "predict_text": null
+}
+2026-11-03 14:37:52,964 - INFO - preprocess_ich.py - ensure_features - 423 - 复用已有特征（./data/ich_ner/final_data/feature_meta.json）
+2026-11-03 14:37:56,363 - INFO - trainUtils.py - load_model_and_parallel - 117 - Use single gpu in: ['0']
+2026-11-03 14:37:56,365 - INFO - main.py - main - 509 - model=bert_crf use_bert=True use_lstm=False pinyin=False radical=False gate=False
+2026-11-03 14:37:56,365 - INFO - main.py - main - 512 - 参数量：102.49 M（可训练 102.49 M）
+2026-11-03 14:37:56,626 - INFO - main.py - train - 278 - ***** Running training *****
+2026-11-03 14:37:56,626 - INFO - main.py - train - 279 -   train batches = 375, epochs = 20, total steps = 7500, eval_steps = 90
+2026-11-03 14:37:56,626 - INFO - main.py - train - 281 -   lr=5.00e-05 other_lr=3.00e-04 crf_lr=1.00e-02 warmup=750
+2026-11-03 14:37:56,650 - INFO - main.py - train - 293 - tensorboard 曲线写入 ./logs/bnd_seed_123/tensorboard/bert_crf
+2026-11-03 14:37:58,864 - INFO - main.py - train - 322 - epoch 1 step 10/375 global 10 loss 157.7533
+2026-11-03 14:38:00,669 - INFO - main.py - train - 322 - epoch 1 step 20/375 global 20 loss 175.9268
+2026-11-03 14:38:02,477 - INFO - main.py - train - 322 - epoch 1 step 30/375 global 30 loss 150.6512
+2026-11-03 14:38:04,285 - INFO - main.py - train - 322 - epoch 1 step 40/375 global 40 loss 152.5925
+2026-11-03 14:38:06,089 - INFO - main.py - train - 322 - epoch 1 step 50/375 global 50 loss 134.9818
+2026-11-03 14:38:07,918 - INFO - main.py - train - 322 - epoch 1 step 60/375 global 60 loss 125.4952
+2026-11-03 14:38:09,733 - INFO - main.py - train - 322 - epoch 1 step 70/375 global 70 loss 87.3456
+2026-11-03 14:38:11,534 - INFO - main.py - train - 322 - epoch 1 step 80/375 global 80 loss 62.5879
+2026-11-03 14:38:13,356 - INFO - main.py - train - 322 - epoch 1 step 90/375 global 90 loss 52.0566
+2026-11-03 14:38:14,600 - INFO - main.py - evaluate - 212 - [dev] precision=0.0000 recall=0.0000 micro_f1=0.0000 sent_em=0.1165 (87/747)
+2026-11-03 14:38:14,600 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.0000    0.0000    0.0000       256
+     HeriName     0.0000    0.0000    0.0000       611
+     Location     0.0000    0.0000    0.0000       584
+     Material     0.0000    0.0000    0.0000       102
+       Nation     0.0000    0.0000    0.0000        62
+ Organization     0.0000    0.0000    0.0000        76
+       Person     0.0000    0.0000    0.0000        92
+         Time     0.0000    0.0000    0.0000       258
+
+     micro-f1     0.0000    0.0000    0.0000      2041
+
+2026-11-03 14:38:14,602 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ./checkpoints/bnd_seed_123/bert_crf (step=90)
+2026-11-03 14:38:16,870 - INFO - main.py - train - 322 - epoch 1 step 100/375 global 100 loss 46.6566
+2026-11-03 14:38:18,671 - INFO - main.py - train - 322 - epoch 1 step 110/375 global 110 loss 38.6987
+2026-11-03 14:38:20,482 - INFO - main.py - train - 322 - epoch 1 step 120/375 global 120 loss 38.9587
+2026-11-03 14:38:22,278 - INFO - main.py - train - 322 - epoch 1 step 130/375 global 130 loss 29.5677
+2026-11-03 14:38:24,104 - INFO - main.py - train - 322 - epoch 1 step 140/375 global 140 loss 31.8869
+2026-11-03 14:38:25,918 - INFO - main.py - train - 322 - epoch 1 step 150/375 global 150 loss 26.6981
+2026-11-03 14:38:27,720 - INFO - main.py - train - 322 - epoch 1 step 160/375 global 160 loss 24.6431
+2026-11-03 14:38:29,518 - INFO - main.py - train - 322 - epoch 1 step 170/375 global 170 loss 23.5959
+2026-11-03 14:38:31,319 - INFO - main.py - train - 322 - epoch 1 step 180/375 global 180 loss 20.7934
+2026-11-03 14:38:32,569 - INFO - main.py - evaluate - 212 - [dev] precision=0.5536 recall=0.5037 micro_f1=0.5274 sent_em=0.3481 (260/747)
+2026-11-03 14:38:32,570 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8846    0.0898    0.1631       256
+     HeriName     0.4324    0.5810    0.4958       611
+     Location     0.6109    0.7877    0.6881       584
+     Material     0.0000    0.0000    0.0000       102
+       Nation     0.0000    0.0000    0.0000        62
+ Organization     0.0000    0.0000    0.0000        76
+       Person     0.0000    0.0000    0.0000        92
+         Time     0.7393    0.7364    0.7379       258
+
+     micro-f1     0.5536    0.5037    0.5274      2041
+
+2026-11-03 14:38:32,572 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ./checkpoints/bnd_seed_123/bert_crf (step=180)
+2026-11-03 14:38:35,885 - INFO - main.py - train - 322 - epoch 1 step 190/375 global 190 loss 18.8732
+2026-11-03 14:38:37,724 - INFO - main.py - train - 322 - epoch 1 step 200/375 global 200 loss 18.4902
+2026-11-03 14:38:39,549 - INFO - main.py - train - 322 - epoch 1 step 210/375 global 210 loss 17.6432
+2026-11-03 14:38:41,390 - INFO - main.py - train - 322 - epoch 1 step 220/375 global 220 loss 20.4980
+2026-11-03 14:38:43,221 - INFO - main.py - train - 322 - epoch 1 step 230/375 global 230 loss 16.0978
+2026-11-03 14:38:45,076 - INFO - main.py - train - 322 - epoch 1 step 240/375 global 240 loss 15.6418
+2026-11-03 14:38:46,882 - INFO - main.py - train - 322 - epoch 1 step 250/375 global 250 loss 14.1267
+2026-11-03 14:38:48,706 - INFO - main.py - train - 322 - epoch 1 step 260/375 global 260 loss 13.4913
+2026-11-03 14:38:50,526 - INFO - main.py - train - 322 - epoch 1 step 270/375 global 270 loss 12.2022
+2026-11-03 14:38:51,789 - INFO - main.py - evaluate - 212 - [dev] precision=0.6586 recall=0.6521 micro_f1=0.6553 sent_em=0.4538 (339/747)
+2026-11-03 14:38:51,789 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.6137    0.5586    0.5849       256
+     HeriName     0.5619    0.6759    0.6137       611
+     Location     0.6912    0.8048    0.7437       584
+     Material     0.0000    0.0000    0.0000       102
+       Nation     0.0000    0.0000    0.0000        62
+ Organization     0.0000    0.0000    0.0000        76
+       Person     0.7647    0.8478    0.8041        92
+         Time     0.8502    0.8798    0.8648       258
+
+     micro-f1     0.6586    0.6521    0.6553      2041
+
+2026-11-03 14:38:51,791 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ./checkpoints/bnd_seed_123/bert_crf (step=270)
+2026-11-03 14:38:55,124 - INFO - main.py - train - 322 - epoch 1 step 280/375 global 280 loss 12.1537
+2026-11-03 14:38:56,926 - INFO - main.py - train - 322 - epoch 1 step 290/375 global 290 loss 11.8989
+2026-11-03 14:38:58,748 - INFO - main.py - train - 322 - epoch 1 step 300/375 global 300 loss 10.5823
+2026-11-03 14:39:00,561 - INFO - main.py - train - 322 - epoch 1 step 310/375 global 310 loss 9.8858
+2026-11-03 14:39:02,368 - INFO - main.py - train - 322 - epoch 1 step 320/375 global 320 loss 9.4196
+2026-11-03 14:39:04,194 - INFO - main.py - train - 322 - epoch 1 step 330/375 global 330 loss 10.5110
+2026-11-03 14:39:06,005 - INFO - main.py - train - 322 - epoch 1 step 340/375 global 340 loss 9.0408
+2026-11-03 14:39:07,819 - INFO - main.py - train - 322 - epoch 1 step 350/375 global 350 loss 7.8832
+2026-11-03 14:39:09,803 - INFO - main.py - train - 322 - epoch 1 step 360/375 global 360 loss 9.4843
+2026-11-03 14:39:11,084 - INFO - main.py - evaluate - 212 - [dev] precision=0.6634 recall=0.7202 micro_f1=0.6906 sent_em=0.4538 (339/747)
+2026-11-03 14:39:11,085 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.6221    0.7266    0.6703       256
+     HeriName     0.5632    0.6710    0.6124       611
+     Location     0.7589    0.7705    0.7647       584
+     Material     0.4674    0.4216    0.4433       102
+       Nation     0.5735    0.6290    0.6000        62
+ Organization     0.7917    0.5000    0.6129        76
+       Person     0.7207    0.8696    0.7882        92
+         Time     0.8087    0.8682    0.8374       258
+
+     micro-f1     0.6634    0.7202    0.6906      2041
+
+2026-11-03 14:39:11,087 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ./checkpoints/bnd_seed_123/bert_crf (step=360)
+2026-11-03 14:39:14,391 - INFO - main.py - train - 322 - epoch 1 step 370/375 global 370 loss 8.0891
+2026-11-03 14:39:16,559 - INFO - main.py - evaluate - 212 - [dev] precision=0.6220 recall=0.7604 micro_f1=0.6843 sent_em=0.3748 (280/747)
+2026-11-03 14:39:16,559 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.6321    0.7383    0.6811       256
+     HeriName     0.5193    0.7496    0.6135       611
+     Location     0.7072    0.7860    0.7445       584
+     Material     0.3851    0.5588    0.4560       102
+       Nation     0.6308    0.6613    0.6457        62
+ Organization     0.7586    0.5789    0.6567        76
+       Person     0.6441    0.8261    0.7238        92
+         Time     0.8261    0.8837    0.8539       258
+
+     micro-f1     0.6220    0.7604    0.6843      2041
+
+2026-11-03 14:39:16,561 - INFO - main.py - train - 361 - epoch 1 done, best dev f1=0.6906 @step 360, elapsed 1.3 min
+2026-11-03 14:39:17,478 - INFO - main.py - train - 322 - epoch 2 step 5/375 global 380 loss 3.9778
+2026-11-03 14:39:19,298 - INFO - main.py - train - 322 - epoch 2 step 15/375 global 390 loss 6.0464
+2026-11-03 14:39:21,125 - INFO - main.py - train - 322 - epoch 2 step 25/375 global 400 loss 7.1705
+2026-11-03 14:39:22,950 - INFO - main.py - train - 322 - epoch 2 step 35/375 global 410 loss 8.6914
+2026-11-03 14:39:24,782 - INFO - main.py - train - 322 - epoch 2 step 45/375 global 420 loss 6.4891
+2026-11-03 14:39:26,618 - INFO - main.py - train - 322 - epoch 2 step 55/375 global 430 loss 7.1793
+2026-11-03 14:39:28,455 - INFO - main.py - train - 322 - epoch 2 step 65/375 global 440 loss 6.2584
+2026-11-03 14:39:30,266 - INFO - main.py - train - 322 - epoch 2 step 75/375 global 450 loss 5.8661
+2026-11-03 14:39:31,520 - INFO - main.py - evaluate - 212 - [dev] precision=0.7444 recall=0.7776 micro_f1=0.7606 sent_em=0.5288 (395/747)
+2026-11-03 14:39:31,520 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8660    0.7070    0.7785       256
+     HeriName     0.6632    0.7316    0.6957       611
+     Location     0.8079    0.8425    0.8248       584
+     Material     0.4776    0.6275    0.5424       102
+       Nation     0.6875    0.7097    0.6984        62
+ Organization     0.7500    0.5921    0.6618        76
+       Person     0.6639    0.8587    0.7488        92
+         Time     0.8935    0.9109    0.9021       258
+
+     micro-f1     0.7444    0.7776    0.7606      2041
+
+2026-11-03 14:39:31,522 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ./checkpoints/bnd_seed_123/bert_crf (step=450)
+2026-11-03 14:39:34,834 - INFO - main.py - train - 322 - epoch 2 step 85/375 global 460 loss 5.3252
+2026-11-03 14:39:36,641 - INFO - main.py - train - 322 - epoch 2 step 95/375 global 470 loss 6.4298
+2026-11-03 14:39:38,475 - INFO - main.py - train - 322 - epoch 2 step 105/375 global 480 loss 7.1444
+2026-11-03 14:39:40,291 - INFO - main.py - train - 322 - epoch 2 step 115/375 global 490 loss 5.5828
+2026-11-03 14:39:42,099 - INFO - main.py - train - 322 - epoch 2 step 125/375 global 500 loss 4.8164
+2026-11-03 14:39:43,923 - INFO - main.py - train - 322 - epoch 2 step 135/375 global 510 loss 5.7703
+2026-11-03 14:39:45,784 - INFO - main.py - train - 322 - epoch 2 step 145/375 global 520 loss 5.7422
+2026-11-03 14:39:47,615 - INFO - main.py - train - 322 - epoch 2 step 155/375 global 530 loss 5.7577
+2026-11-03 14:39:49,446 - INFO - main.py - train - 322 - epoch 2 step 165/375 global 540 loss 5.3301
+2026-11-03 14:39:50,714 - INFO - main.py - evaluate - 212 - [dev] precision=0.6984 recall=0.8089 micro_f1=0.7496 sent_em=0.4645 (347/747)
+2026-11-03 14:39:50,714 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.7123    0.8125    0.7591       256
+     HeriName     0.5291    0.7741    0.6286       611
+     Location     0.8429    0.8545    0.8486       584
+     Material     0.6829    0.5490    0.6087       102
+       Nation     0.6984    0.7097    0.7040        62
+ Organization     0.7333    0.7237    0.7285        76
+       Person     0.7963    0.9348    0.8600        92
+         Time     0.8915    0.8915    0.8915       258
+
+     micro-f1     0.6984    0.8089    0.7496      2041
+
+2026-11-03 14:39:52,529 - INFO - main.py - train - 322 - epoch 2 step 175/375 global 550 loss 6.2951
+2026-11-03 14:39:54,354 - INFO - main.py - train - 322 - epoch 2 step 185/375 global 560 loss 4.5123
+2026-11-03 14:39:56,174 - INFO - main.py - train - 322 - epoch 2 step 195/375 global 570 loss 5.0398
+2026-11-03 14:39:57,987 - INFO - main.py - train - 322 - epoch 2 step 205/375 global 580 loss 4.9640
+2026-11-03 14:39:59,799 - INFO - main.py - train - 322 - epoch 2 step 215/375 global 590 loss 5.0328
+2026-11-03 14:40:01,660 - INFO - main.py - train - 322 - epoch 2 step 225/375 global 600 loss 4.9168
+2026-11-03 14:40:03,510 - INFO - main.py - train - 322 - epoch 2 step 235/375 global 610 loss 4.8488
+2026-11-03 14:40:05,334 - INFO - main.py - train - 322 - epoch 2 step 245/375 global 620 loss 5.3931
+2026-11-03 14:40:07,155 - INFO - main.py - train - 322 - epoch 2 step 255/375 global 630 loss 4.5187
+2026-11-03 14:40:08,421 - INFO - main.py - evaluate - 212 - [dev] precision=0.7731 recall=0.7844 micro_f1=0.7787 sent_em=0.5569 (416/747)
+2026-11-03 14:40:08,422 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8160    0.7969    0.8063       256
+     HeriName     0.7297    0.6628    0.6947       611
+     Location     0.7819    0.8716    0.8243       584
+     Material     0.6174    0.6961    0.6544       102
+       Nation     0.7500    0.7258    0.7377        62
+ Organization     0.6627    0.7237    0.6918        76
+       Person     0.9149    0.9348    0.9247        92
+         Time     0.8593    0.8760    0.8676       258
+
+     micro-f1     0.7731    0.7844    0.7787      2041
+
+2026-11-03 14:40:08,424 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ./checkpoints/bnd_seed_123/bert_crf (step=630)
+2026-11-03 14:40:10,764 - INFO - main.py - train - 322 - epoch 2 step 265/375 global 640 loss 4.6338
+2026-11-03 14:40:12,595 - INFO - main.py - train - 322 - epoch 2 step 275/375 global 650 loss 5.7445
+2026-11-03 14:40:14,415 - INFO - main.py - train - 322 - epoch 2 step 285/375 global 660 loss 4.4680
+2026-11-03 14:40:16,239 - INFO - main.py - train - 322 - epoch 2 step 295/375 global 670 loss 5.4151
+2026-11-03 14:40:18,062 - INFO - main.py - train - 322 - epoch 2 step 305/375 global 680 loss 5.2832
+2026-11-03 14:40:19,898 - INFO - main.py - train - 322 - epoch 2 step 315/375 global 690 loss 3.7225
+2026-11-03 14:40:21,736 - INFO - main.py - train - 322 - epoch 2 step 325/375 global 700 loss 4.4686
+2026-11-03 14:40:23,563 - INFO - main.py - train - 322 - epoch 2 step 335/375 global 710 loss 5.0417
+2026-11-03 14:40:25,391 - INFO - main.py - train - 322 - epoch 2 step 345/375 global 720 loss 4.4736
+2026-11-03 14:40:26,659 - INFO - main.py - evaluate - 212 - [dev] precision=0.7737 recall=0.7874 micro_f1=0.7805 sent_em=0.5636 (421/747)
+2026-11-03 14:40:26,660 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8386    0.7305    0.7808       256
+     HeriName     0.7487    0.7119    0.7299       611
+     Location     0.7947    0.8750    0.8329       584
+     Material     0.5573    0.7157    0.6266       102
+       Nation     0.7231    0.7581    0.7402        62
+ Organization     0.7368    0.7368    0.7368        76
+       Person     0.9425    0.8913    0.9162        92
+         Time     0.7970    0.8372    0.8166       258
+
+     micro-f1     0.7737    0.7874    0.7805      2041
+
+2026-11-03 14:40:26,663 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ./checkpoints/bnd_seed_123/bert_crf (step=720)
+2026-11-03 14:40:29,956 - INFO - main.py - train - 322 - epoch 2 step 355/375 global 730 loss 4.3593
+2026-11-03 14:40:31,754 - INFO - main.py - train - 322 - epoch 2 step 365/375 global 740 loss 4.6702
+2026-11-03 14:40:33,575 - INFO - main.py - train - 322 - epoch 2 step 375/375 global 750 loss 5.1332
+2026-11-03 14:40:34,820 - INFO - main.py - evaluate - 212 - [dev] precision=0.7890 recall=0.7785 micro_f1=0.7837 sent_em=0.5556 (415/747)
+2026-11-03 14:40:34,820 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.9184    0.7031    0.7965       256
+     HeriName     0.7385    0.6563    0.6950       611
+     Location     0.8581    0.8699    0.8639       584
+     Material     0.4793    0.7941    0.5978       102
+       Nation     0.7143    0.7258    0.7200        62
+ Organization     0.6000    0.8289    0.6961        76
+       Person     0.9670    0.9565    0.9617        92
+         Time     0.8745    0.8643    0.8694       258
+
+     micro-f1     0.7890    0.7785    0.7837      2041
+
+2026-11-03 14:40:34,822 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ./checkpoints/bnd_seed_123/bert_crf (step=750)
+2026-11-03 14:40:36,279 - INFO - main.py - train - 361 - epoch 2 done, best dev f1=0.7837 @step 750, elapsed 2.7 min
+2026-11-03 14:40:38,117 - INFO - main.py - train - 322 - epoch 3 step 10/375 global 760 loss 2.6998
+2026-11-03 14:40:39,916 - INFO - main.py - train - 322 - epoch 3 step 20/375 global 770 loss 3.8084
+2026-11-03 14:40:41,741 - INFO - main.py - train - 322 - epoch 3 step 30/375 global 780 loss 3.0997
+2026-11-03 14:40:43,570 - INFO - main.py - train - 322 - epoch 3 step 40/375 global 790 loss 2.7734
+2026-11-03 14:40:45,386 - INFO - main.py - train - 322 - epoch 3 step 50/375 global 800 loss 3.0774
+2026-11-03 14:40:47,194 - INFO - main.py - train - 322 - epoch 3 step 60/375 global 810 loss 3.0661
+2026-11-03 14:40:48,453 - INFO - main.py - evaluate - 212 - [dev] precision=0.8066 recall=0.8094 micro_f1=0.8080 sent_em=0.5890 (440/747)
+2026-11-03 14:40:48,454 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8716    0.7422    0.8017       256
+     HeriName     0.7737    0.7218    0.7468       611
+     Location     0.8497    0.8904    0.8696       584
+     Material     0.6881    0.7353    0.7109       102
+       Nation     0.7794    0.8548    0.8154        62
+ Organization     0.7229    0.7895    0.7547        76
+       Person     0.7807    0.9674    0.8641        92
+         Time     0.8175    0.8682    0.8421       258
+
+     micro-f1     0.8066    0.8094    0.8080      2041
+
+2026-11-03 14:40:48,455 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ./checkpoints/bnd_seed_123/bert_crf (step=810)
+2026-11-03 14:40:51,777 - INFO - main.py - train - 322 - epoch 3 step 70/375 global 820 loss 3.6550
+2026-11-03 14:40:53,624 - INFO - main.py - train - 322 - epoch 3 step 80/375 global 830 loss 2.6976
+2026-11-03 14:40:55,457 - INFO - main.py - train - 322 - epoch 3 step 90/375 global 840 loss 3.4554
+2026-11-03 14:40:57,284 - INFO - main.py - train - 322 - epoch 3 step 100/375 global 850 loss 2.9545
+2026-11-03 14:40:59,100 - INFO - main.py - train - 322 - epoch 3 step 110/375 global 860 loss 3.6851
+2026-11-03 14:41:00,940 - INFO - main.py - train - 322 - epoch 3 step 120/375 global 870 loss 2.8801
+2026-11-03 14:41:02,765 - INFO - main.py - train - 322 - epoch 3 step 130/375 global 880 loss 2.7991
+2026-11-03 14:41:04,580 - INFO - main.py - train - 322 - epoch 3 step 140/375 global 890 loss 2.5712
+2026-11-03 14:41:06,395 - INFO - main.py - train - 322 - epoch 3 step 150/375 global 900 loss 2.3446
+2026-11-03 14:41:07,652 - INFO - main.py - evaluate - 212 - [dev] precision=0.7306 recall=0.8236 micro_f1=0.7743 sent_em=0.5234 (391/747)
+2026-11-03 14:41:07,652 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.7572    0.8164    0.7857       256
+     HeriName     0.6272    0.7627    0.6883       611
+     Location     0.8132    0.8647    0.8382       584
+     Material     0.5920    0.7255    0.6520       102
+       Nation     0.7500    0.8226    0.7846        62
+ Organization     0.6941    0.7763    0.7329        76
+       Person     0.7679    0.9348    0.8431        92
+         Time     0.8524    0.8953    0.8733       258
+
+     micro-f1     0.7306    0.8236    0.7743      2041
+
+2026-11-03 14:41:09,478 - INFO - main.py - train - 322 - epoch 3 step 160/375 global 910 loss 2.2744
+2026-11-03 14:41:11,295 - INFO - main.py - train - 322 - epoch 3 step 170/375 global 920 loss 2.5425
+2026-11-03 14:41:13,127 - INFO - main.py - train - 322 - epoch 3 step 180/375 global 930 loss 2.6433
+2026-11-03 14:41:14,967 - INFO - main.py - train - 322 - epoch 3 step 190/375 global 940 loss 2.8597
+2026-11-03 14:41:16,774 - INFO - main.py - train - 322 - epoch 3 step 200/375 global 950 loss 2.9672
+2026-11-03 14:41:18,603 - INFO - main.py - train - 322 - epoch 3 step 210/375 global 960 loss 3.2285
+2026-11-03 14:41:20,422 - INFO - main.py - train - 322 - epoch 3 step 220/375 global 970 loss 3.6197
+2026-11-03 14:41:22,239 - INFO - main.py - train - 322 - epoch 3 step 230/375 global 980 loss 3.1478
+2026-11-03 14:41:24,080 - INFO - main.py - train - 322 - epoch 3 step 240/375 global 990 loss 2.9418
+2026-11-03 14:41:25,341 - INFO - main.py - evaluate - 212 - [dev] precision=0.7936 recall=0.7496 micro_f1=0.7710 sent_em=0.5716 (427/747)
+2026-11-03 14:41:25,341 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8662    0.5312    0.6586       256
+     HeriName     0.7744    0.6236    0.6908       611
+     Location     0.8040    0.8853    0.8427       584
+     Material     0.6396    0.6961    0.6667       102
+       Nation     0.7105    0.8710    0.7826        62
+ Organization     0.8286    0.7632    0.7945        76
+       Person     0.7288    0.9348    0.8190        92
+         Time     0.8697    0.8798    0.8748       258
+
+     micro-f1     0.7936    0.7496    0.7710      2041
+
+2026-11-03 14:41:27,164 - INFO - main.py - train - 322 - epoch 3 step 250/375 global 1000 loss 2.5911
+2026-11-03 14:41:29,014 - INFO - main.py - train - 322 - epoch 3 step 260/375 global 1010 loss 2.7503
+2026-11-03 14:41:30,842 - INFO - main.py - train - 322 - epoch 3 step 270/375 global 1020 loss 2.2904
+2026-11-03 14:41:32,654 - INFO - main.py - train - 322 - epoch 3 step 280/375 global 1030 loss 2.9051
+2026-11-03 14:41:34,463 - INFO - main.py - train - 322 - epoch 3 step 290/375 global 1040 loss 2.5319
+2026-11-03 14:41:36,268 - INFO - main.py - train - 322 - epoch 3 step 300/375 global 1050 loss 2.7447
+2026-11-03 14:41:38,083 - INFO - main.py - train - 322 - epoch 3 step 310/375 global 1060 loss 2.9595
+2026-11-03 14:41:39,885 - INFO - main.py - train - 322 - epoch 3 step 320/375 global 1070 loss 1.8932
+2026-11-03 14:41:41,696 - INFO - main.py - train - 322 - epoch 3 step 330/375 global 1080 loss 2.0944
+2026-11-03 14:41:42,946 - INFO - main.py - evaluate - 212 - [dev] precision=0.7774 recall=0.8094 micro_f1=0.7931 sent_em=0.5823 (435/747)
+2026-11-03 14:41:42,946 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8804    0.7188    0.7914       256
+     HeriName     0.7081    0.7463    0.7267       611
+     Location     0.8177    0.8682    0.8422       584
+     Material     0.5540    0.7549    0.6390       102
+       Nation     0.7538    0.7903    0.7717        62
+ Organization     0.7901    0.8421    0.8153        76
+       Person     0.7928    0.9565    0.8670        92
+         Time     0.8867    0.8798    0.8833       258
+
+     micro-f1     0.7774    0.8094    0.7931      2041
+
+2026-11-03 14:41:44,770 - INFO - main.py - train - 322 - epoch 3 step 340/375 global 1090 loss 2.9252
+2026-11-03 14:41:46,565 - INFO - main.py - train - 322 - epoch 3 step 350/375 global 1100 loss 2.8523
+2026-11-03 14:41:48,383 - INFO - main.py - train - 322 - epoch 3 step 360/375 global 1110 loss 2.9182
+2026-11-03 14:41:50,205 - INFO - main.py - train - 322 - epoch 3 step 370/375 global 1120 loss 2.6300
+2026-11-03 14:41:52,356 - INFO - main.py - evaluate - 212 - [dev] precision=0.7610 recall=0.8285 micro_f1=0.7933 sent_em=0.5810 (434/747)
+2026-11-03 14:41:52,356 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.7681    0.7891    0.7784       256
+     HeriName     0.6979    0.7791    0.7363       611
+     Location     0.7883    0.8801    0.8317       584
+     Material     0.6119    0.8039    0.6949       102
+       Nation     0.7727    0.8226    0.7969        62
+ Organization     0.7260    0.6974    0.7114        76
+       Person     0.9167    0.9565    0.9362        92
+         Time     0.8789    0.8721    0.8755       258
+
+     micro-f1     0.7610    0.8285    0.7933      2041
+
+2026-11-03 14:41:52,358 - INFO - main.py - train - 361 - epoch 3 done, best dev f1=0.8080 @step 810, elapsed 3.9 min
+2026-11-03 14:41:53,282 - INFO - main.py - train - 322 - epoch 4 step 5/375 global 1130 loss 0.6916
+2026-11-03 14:41:55,130 - INFO - main.py - train - 322 - epoch 4 step 15/375 global 1140 loss 1.6926
+2026-11-03 14:41:56,956 - INFO - main.py - train - 322 - epoch 4 step 25/375 global 1150 loss 1.4361
+2026-11-03 14:41:58,780 - INFO - main.py - train - 322 - epoch 4 step 35/375 global 1160 loss 1.5605
+2026-11-03 14:42:00,584 - INFO - main.py - train - 322 - epoch 4 step 45/375 global 1170 loss 1.2688
+2026-11-03 14:42:01,841 - INFO - main.py - evaluate - 212 - [dev] precision=0.8091 recall=0.8182 micro_f1=0.8136 sent_em=0.5917 (442/747)
+2026-11-03 14:42:01,841 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8384    0.7500    0.7918       256
+     HeriName     0.7632    0.7807    0.7718       611
+     Location     0.8657    0.8613    0.8635       584
+     Material     0.6869    0.6667    0.6766       102
+       Nation     0.7222    0.8387    0.7761        62
+ Organization     0.6526    0.8158    0.7251        76
+       Person     0.8800    0.9565    0.9167        92
+         Time     0.8669    0.8837    0.8752       258
+
+     micro-f1     0.8091    0.8182    0.8136      2041
+
+2026-11-03 14:42:01,843 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ./checkpoints/bnd_seed_123/bert_crf (step=1170)
+2026-11-03 14:42:05,169 - INFO - main.py - train - 322 - epoch 4 step 55/375 global 1180 loss 2.3508
+2026-11-03 14:42:06,979 - INFO - main.py - train - 322 - epoch 4 step 65/375 global 1190 loss 1.6272
+2026-11-03 14:42:08,788 - INFO - main.py - train - 322 - epoch 4 step 75/375 global 1200 loss 2.0000
+2026-11-03 14:42:10,606 - INFO - main.py - train - 322 - epoch 4 step 85/375 global 1210 loss 2.4226
+2026-11-03 14:42:12,394 - INFO - main.py - train - 322 - epoch 4 step 95/375 global 1220 loss 1.6081
+2026-11-03 14:42:14,201 - INFO - main.py - train - 322 - epoch 4 step 105/375 global 1230 loss 1.6440
+2026-11-03 14:42:16,005 - INFO - main.py - train - 322 - epoch 4 step 115/375 global 1240 loss 1.2116
+2026-11-03 14:42:17,809 - INFO - main.py - train - 322 - epoch 4 step 125/375 global 1250 loss 2.2198
+2026-11-03 14:42:19,682 - INFO - main.py - train - 322 - epoch 4 step 135/375 global 1260 loss 2.4298
+2026-11-03 14:42:20,973 - INFO - main.py - evaluate - 212 - [dev] precision=0.7910 recall=0.8251 micro_f1=0.8077 sent_em=0.5877 (439/747)
+2026-11-03 14:42:20,973 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.9132    0.7812    0.8421       256
+     HeriName     0.7123    0.7741    0.7420       611
+     Location     0.8819    0.8699    0.8759       584
+     Material     0.5652    0.7647    0.6500       102
+       Nation     0.7123    0.8387    0.7704        62
+ Organization     0.6146    0.7763    0.6860        76
+       Person     0.8788    0.9457    0.9110        92
+         Time     0.8598    0.8798    0.8697       258
+
+     micro-f1     0.7910    0.8251    0.8077      2041
+
+2026-11-03 14:42:22,823 - INFO - main.py - train - 322 - epoch 4 step 145/375 global 1270 loss 1.4616
+2026-11-03 14:42:24,854 - INFO - main.py - train - 322 - epoch 4 step 155/375 global 1280 loss 2.0815
+2026-11-03 14:42:26,665 - INFO - main.py - train - 322 - epoch 4 step 165/375 global 1290 loss 1.2055
+2026-11-03 14:42:28,466 - INFO - main.py - train - 322 - epoch 4 step 175/375 global 1300 loss 2.3958
+2026-11-03 14:42:30,283 - INFO - main.py - train - 322 - epoch 4 step 185/375 global 1310 loss 1.2509
+2026-11-03 14:42:32,101 - INFO - main.py - train - 322 - epoch 4 step 195/375 global 1320 loss 2.2584
+2026-11-03 14:42:33,907 - INFO - main.py - train - 322 - epoch 4 step 205/375 global 1330 loss 1.7821
+2026-11-03 14:42:35,708 - INFO - main.py - train - 322 - epoch 4 step 215/375 global 1340 loss 2.0766
+2026-11-03 14:42:37,521 - INFO - main.py - train - 322 - epoch 4 step 225/375 global 1350 loss 1.6859
+2026-11-03 14:42:38,774 - INFO - main.py - evaluate - 212 - [dev] precision=0.7901 recall=0.8393 micro_f1=0.8140 sent_em=0.6064 (453/747)
+2026-11-03 14:42:38,774 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.7769    0.7891    0.7829       256
+     HeriName     0.7443    0.8003    0.7713       611
+     Location     0.8687    0.8836    0.8761       584
+     Material     0.6107    0.7843    0.6867       102
+       Nation     0.6901    0.7903    0.7368        62
+ Organization     0.7831    0.8553    0.8176        76
+       Person     0.7478    0.9348    0.8309        92
+         Time     0.8794    0.8760    0.8777       258
+
+     micro-f1     0.7901    0.8393    0.8140      2041
+
+2026-11-03 14:42:38,776 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ./checkpoints/bnd_seed_123/bert_crf (step=1350)
+2026-11-03 14:42:42,086 - INFO - main.py - train - 322 - epoch 4 step 235/375 global 1360 loss 2.4035
+2026-11-03 14:42:43,937 - INFO - main.py - train - 322 - epoch 4 step 245/375 global 1370 loss 1.6183
+2026-11-03 14:42:45,759 - INFO - main.py - train - 322 - epoch 4 step 255/375 global 1380 loss 1.5929
+2026-11-03 14:42:47,567 - INFO - main.py - train - 322 - epoch 4 step 265/375 global 1390 loss 1.7393
+2026-11-03 14:42:49,367 - INFO - main.py - train - 322 - epoch 4 step 275/375 global 1400 loss 1.3612
+2026-11-03 14:42:51,175 - INFO - main.py - train - 322 - epoch 4 step 285/375 global 1410 loss 1.3571
+2026-11-03 14:42:53,012 - INFO - main.py - train - 322 - epoch 4 step 295/375 global 1420 loss 1.4119
+2026-11-03 14:42:54,845 - INFO - main.py - train - 322 - epoch 4 step 305/375 global 1430 loss 1.4714
+2026-11-03 14:42:56,662 - INFO - main.py - train - 322 - epoch 4 step 315/375 global 1440 loss 1.4912
+2026-11-03 14:42:57,918 - INFO - main.py - evaluate - 212 - [dev] precision=0.8023 recall=0.8212 micro_f1=0.8116 sent_em=0.6037 (451/747)
+2026-11-03 14:42:57,918 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8398    0.7578    0.7967       256
+     HeriName     0.7862    0.7823    0.7842       611
+     Location     0.8059    0.8818    0.8422       584
+     Material     0.5385    0.7549    0.6286       102
+       Nation     0.8030    0.8548    0.8281        62
+ Organization     0.8387    0.6842    0.7536        76
+       Person     0.9362    0.9565    0.9462        92
+         Time     0.8902    0.8488    0.8690       258
+
+     micro-f1     0.8023    0.8212    0.8116      2041
+
+2026-11-03 14:42:59,725 - INFO - main.py - train - 322 - epoch 4 step 325/375 global 1450 loss 1.7788
+2026-11-03 14:43:01,543 - INFO - main.py - train - 322 - epoch 4 step 335/375 global 1460 loss 1.1974
+2026-11-03 14:43:03,338 - INFO - main.py - train - 322 - epoch 4 step 345/375 global 1470 loss 1.6249
+2026-11-03 14:43:05,136 - INFO - main.py - train - 322 - epoch 4 step 355/375 global 1480 loss 1.3323
+2026-11-03 14:43:06,940 - INFO - main.py - train - 322 - epoch 4 step 365/375 global 1490 loss 1.8052
+2026-11-03 14:43:08,734 - INFO - main.py - train - 322 - epoch 4 step 375/375 global 1500 loss 2.1187
+2026-11-03 14:43:09,983 - INFO - main.py - evaluate - 212 - [dev] precision=0.8003 recall=0.8285 micro_f1=0.8142 sent_em=0.6104 (456/747)
+2026-11-03 14:43:09,984 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8414    0.7461    0.7909       256
+     HeriName     0.7414    0.7791    0.7598       611
+     Location     0.8410    0.8784    0.8593       584
+     Material     0.6250    0.7353    0.6757       102
+       Nation     0.7910    0.8548    0.8217        62
+ Organization     0.8077    0.8289    0.8182        76
+       Person     0.8165    0.9674    0.8856        92
+         Time     0.8885    0.8953    0.8919       258
+
+     micro-f1     0.8003    0.8285    0.8142      2041
+
+2026-11-03 14:43:09,985 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ./checkpoints/bnd_seed_123/bert_crf (step=1500)
+2026-11-03 14:43:11,434 - INFO - main.py - train - 361 - epoch 4 done, best dev f1=0.8142 @step 1500, elapsed 5.2 min
+2026-11-03 14:43:13,292 - INFO - main.py - train - 322 - epoch 5 step 10/375 global 1510 loss 1.1902
+2026-11-03 14:43:15,115 - INFO - main.py - train - 322 - epoch 5 step 20/375 global 1520 loss 0.7393
+2026-11-03 14:43:16,926 - INFO - main.py - train - 322 - epoch 5 step 30/375 global 1530 loss 0.9282
+2026-11-03 14:43:18,184 - INFO - main.py - evaluate - 212 - [dev] precision=0.7837 recall=0.8168 micro_f1=0.7999 sent_em=0.5823 (435/747)
+2026-11-03 14:43:18,184 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.7852    0.7852    0.7852       256
+     HeriName     0.7390    0.7414    0.7402       611
+     Location     0.8627    0.8716    0.8671       584
+     Material     0.5479    0.7843    0.6452       102
+       Nation     0.7656    0.7903    0.7778        62
+ Organization     0.6907    0.8816    0.7746        76
+       Person     0.8091    0.9674    0.8812        92
+         Time     0.8725    0.8488    0.8605       258
+
+     micro-f1     0.7837    0.8168    0.7999      2041
+
+2026-11-03 14:43:20,025 - INFO - main.py - train - 322 - epoch 5 step 40/375 global 1540 loss 1.5591
+2026-11-03 14:43:21,854 - INFO - main.py - train - 322 - epoch 5 step 50/375 global 1550 loss 1.1286
+2026-11-03 14:43:23,689 - INFO - main.py - train - 322 - epoch 5 step 60/375 global 1560 loss 1.0713
+2026-11-03 14:43:25,513 - INFO - main.py - train - 322 - epoch 5 step 70/375 global 1570 loss 0.8651
+2026-11-03 14:43:27,331 - INFO - main.py - train - 322 - epoch 5 step 80/375 global 1580 loss 0.8179
+2026-11-03 14:43:29,160 - INFO - main.py - train - 322 - epoch 5 step 90/375 global 1590 loss 2.2477
+2026-11-03 14:43:31,000 - INFO - main.py - train - 322 - epoch 5 step 100/375 global 1600 loss 1.1028
+2026-11-03 14:43:32,825 - INFO - main.py - train - 322 - epoch 5 step 110/375 global 1610 loss 0.8222
+2026-11-03 14:43:34,641 - INFO - main.py - train - 322 - epoch 5 step 120/375 global 1620 loss 0.9243
+2026-11-03 14:43:35,904 - INFO - main.py - evaluate - 212 - [dev] precision=0.8054 recall=0.8295 micro_f1=0.8173 sent_em=0.6051 (452/747)
+2026-11-03 14:43:35,905 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8584    0.7344    0.7916       256
+     HeriName     0.7659    0.7872    0.7764       611
+     Location     0.8512    0.8818    0.8663       584
+     Material     0.5588    0.7451    0.6387       102
+       Nation     0.8182    0.8710    0.8438        62
+ Organization     0.7333    0.8684    0.7952        76
+       Person     0.8725    0.9674    0.9175        92
+         Time     0.8750    0.8682    0.8716       258
+
+     micro-f1     0.8054    0.8295    0.8173      2041
+
+2026-11-03 14:43:35,907 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ./checkpoints/bnd_seed_123/bert_crf (step=1620)
+2026-11-03 14:43:39,168 - INFO - main.py - train - 322 - epoch 5 step 130/375 global 1630 loss 0.7513
+2026-11-03 14:43:40,975 - INFO - main.py - train - 322 - epoch 5 step 140/375 global 1640 loss 1.4760
+2026-11-03 14:43:42,779 - INFO - main.py - train - 322 - epoch 5 step 150/375 global 1650 loss 0.9514
+2026-11-03 14:43:44,582 - INFO - main.py - train - 322 - epoch 5 step 160/375 global 1660 loss 1.2627
+2026-11-03 14:43:46,377 - INFO - main.py - train - 322 - epoch 5 step 170/375 global 1670 loss 1.3070
+2026-11-03 14:43:48,185 - INFO - main.py - train - 322 - epoch 5 step 180/375 global 1680 loss 0.9930
+2026-11-03 14:43:49,996 - INFO - main.py - train - 322 - epoch 5 step 190/375 global 1690 loss 1.3142
+2026-11-03 14:43:51,808 - INFO - main.py - train - 322 - epoch 5 step 200/375 global 1700 loss 1.2765
+2026-11-03 14:43:53,639 - INFO - main.py - train - 322 - epoch 5 step 210/375 global 1710 loss 1.1382
+2026-11-03 14:43:54,896 - INFO - main.py - evaluate - 212 - [dev] precision=0.7996 recall=0.8310 micro_f1=0.8150 sent_em=0.6118 (457/747)
+2026-11-03 14:43:54,896 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.7782    0.8086    0.7931       256
+     HeriName     0.7676    0.7840    0.7757       611
+     Location     0.8613    0.8613    0.8613       584
+     Material     0.6061    0.7843    0.6838       102
+       Nation     0.7647    0.8387    0.8000        62
+ Organization     0.6176    0.8289    0.7079        76
+       Person     0.9780    0.9674    0.9727        92
+         Time     0.8780    0.8643    0.8711       258
+
+     micro-f1     0.7996    0.8310    0.8150      2041
+
+2026-11-03 14:43:56,696 - INFO - main.py - train - 322 - epoch 5 step 220/375 global 1720 loss 0.8531
+2026-11-03 14:43:58,496 - INFO - main.py - train - 322 - epoch 5 step 230/375 global 1730 loss 1.1204
+2026-11-03 14:44:00,305 - INFO - main.py - train - 322 - epoch 5 step 240/375 global 1740 loss 1.4152
+2026-11-03 14:44:02,132 - INFO - main.py - train - 322 - epoch 5 step 250/375 global 1750 loss 0.7758
+2026-11-03 14:44:03,952 - INFO - main.py - train - 322 - epoch 5 step 260/375 global 1760 loss 0.9173
+2026-11-03 14:44:05,764 - INFO - main.py - train - 322 - epoch 5 step 270/375 global 1770 loss 1.1124
+2026-11-03 14:44:07,577 - INFO - main.py - train - 322 - epoch 5 step 280/375 global 1780 loss 1.2759
+2026-11-03 14:44:09,386 - INFO - main.py - train - 322 - epoch 5 step 290/375 global 1790 loss 1.2927
+2026-11-03 14:44:11,202 - INFO - main.py - train - 322 - epoch 5 step 300/375 global 1800 loss 0.9839
+2026-11-03 14:44:12,447 - INFO - main.py - evaluate - 212 - [dev] precision=0.8089 recall=0.8275 micro_f1=0.8181 sent_em=0.6212 (464/747)
+2026-11-03 14:44:12,448 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8107    0.7695    0.7896       256
+     HeriName     0.7470    0.8069    0.7758       611
+     Location     0.8763    0.8613    0.8687       584
+     Material     0.6952    0.7157    0.7053       102
+       Nation     0.7606    0.8710    0.8120        62
+ Organization     0.6465    0.8421    0.7314        76
+       Person     0.9362    0.9565    0.9462        92
+         Time     0.8967    0.8411    0.8680       258
+
+     micro-f1     0.8089    0.8275    0.8181      2041
+
+2026-11-03 14:44:12,450 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ./checkpoints/bnd_seed_123/bert_crf (step=1800)
+2026-11-03 14:44:15,746 - INFO - main.py - train - 322 - epoch 5 step 310/375 global 1810 loss 1.2048
+2026-11-03 14:44:17,574 - INFO - main.py - train - 322 - epoch 5 step 320/375 global 1820 loss 1.0243
+2026-11-03 14:44:19,405 - INFO - main.py - train - 322 - epoch 5 step 330/375 global 1830 loss 0.9369
+2026-11-03 14:44:21,231 - INFO - main.py - train - 322 - epoch 5 step 340/375 global 1840 loss 1.2152
+2026-11-03 14:44:23,218 - INFO - main.py - train - 322 - epoch 5 step 350/375 global 1850 loss 0.8825
+2026-11-03 14:44:25,051 - INFO - main.py - train - 322 - epoch 5 step 360/375 global 1860 loss 0.9743
+2026-11-03 14:44:26,870 - INFO - main.py - train - 322 - epoch 5 step 370/375 global 1870 loss 1.2713
+2026-11-03 14:44:29,021 - INFO - main.py - evaluate - 212 - [dev] precision=0.7800 recall=0.8373 micro_f1=0.8077 sent_em=0.5917 (442/747)
+2026-11-03 14:44:29,021 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8300    0.8008    0.8151       256
+     HeriName     0.6956    0.8265    0.7554       611
+     Location     0.8383    0.8699    0.8538       584
+     Material     0.6696    0.7549    0.7097       102
+       Nation     0.8060    0.8710    0.8372        62
+ Organization     0.7742    0.6316    0.6957        76
+       Person     0.8208    0.9457    0.8788        92
+         Time     0.8588    0.8721    0.8654       258
+
+     micro-f1     0.7800    0.8373    0.8077      2041
+
+2026-11-03 14:44:29,023 - INFO - main.py - train - 361 - epoch 5 done, best dev f1=0.8181 @step 1800, elapsed 6.5 min
+2026-11-03 14:44:29,932 - INFO - main.py - train - 322 - epoch 6 step 5/375 global 1880 loss 0.4102
+2026-11-03 14:44:31,742 - INFO - main.py - train - 322 - epoch 6 step 15/375 global 1890 loss 0.7419
+2026-11-03 14:44:32,990 - INFO - main.py - evaluate - 212 - [dev] precision=0.8309 recall=0.8187 micro_f1=0.8248 sent_em=0.6305 (471/747)
+2026-11-03 14:44:32,991 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8850    0.7812    0.8299       256
+     HeriName     0.7990    0.7545    0.7761       611
+     Location     0.8622    0.8784    0.8702       584
+     Material     0.7609    0.6863    0.7216       102
+       Nation     0.7794    0.8548    0.8154        62
+ Organization     0.7529    0.8421    0.7950        76
+       Person     0.8056    0.9457    0.8700        92
+         Time     0.8577    0.8643    0.8610       258
+
+     micro-f1     0.8309    0.8187    0.8248      2041
+
+2026-11-03 14:44:32,993 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ./checkpoints/bnd_seed_123/bert_crf (step=1890)
+2026-11-03 14:44:36,292 - INFO - main.py - train - 322 - epoch 6 step 25/375 global 1900 loss 0.4774
+2026-11-03 14:44:38,103 - INFO - main.py - train - 322 - epoch 6 step 35/375 global 1910 loss 0.7151
+2026-11-03 14:44:39,908 - INFO - main.py - train - 322 - epoch 6 step 45/375 global 1920 loss 0.8131
+2026-11-03 14:44:41,714 - INFO - main.py - train - 322 - epoch 6 step 55/375 global 1930 loss 0.7332
+2026-11-03 14:44:43,530 - INFO - main.py - train - 322 - epoch 6 step 65/375 global 1940 loss 0.9738
+2026-11-03 14:44:45,351 - INFO - main.py - train - 322 - epoch 6 step 75/375 global 1950 loss 0.7559
+2026-11-03 14:44:47,157 - INFO - main.py - train - 322 - epoch 6 step 85/375 global 1960 loss 0.9758
+2026-11-03 14:44:48,974 - INFO - main.py - train - 322 - epoch 6 step 95/375 global 1970 loss 0.5852
+2026-11-03 14:44:50,787 - INFO - main.py - train - 322 - epoch 6 step 105/375 global 1980 loss 0.8244
+2026-11-03 14:44:52,042 - INFO - main.py - evaluate - 212 - [dev] precision=0.7744 recall=0.8373 micro_f1=0.8046 sent_em=0.5984 (447/747)
+2026-11-03 14:44:52,043 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8132    0.8164    0.8148       256
+     HeriName     0.7319    0.7774    0.7540       611
+     Location     0.8138    0.8904    0.8504       584
+     Material     0.6396    0.6961    0.6667       102
+       Nation     0.7273    0.9032    0.8058        62
+ Organization     0.7625    0.8026    0.7821        76
+       Person     0.7236    0.9674    0.8279        92
+         Time     0.8413    0.8837    0.8620       258
+
+     micro-f1     0.7744    0.8373    0.8046      2041
+
+2026-11-03 14:44:53,870 - INFO - main.py - train - 322 - epoch 6 step 115/375 global 1990 loss 0.7551
+2026-11-03 14:44:55,692 - INFO - main.py - train - 322 - epoch 6 step 125/375 global 2000 loss 0.5074
+2026-11-03 14:44:57,502 - INFO - main.py - train - 322 - epoch 6 step 135/375 global 2010 loss 0.5909
+2026-11-03 14:44:59,320 - INFO - main.py - train - 322 - epoch 6 step 145/375 global 2020 loss 0.7724
+2026-11-03 14:45:01,151 - INFO - main.py - train - 322 - epoch 6 step 155/375 global 2030 loss 0.5931
+2026-11-03 14:45:02,982 - INFO - main.py - train - 322 - epoch 6 step 165/375 global 2040 loss 0.6815
+2026-11-03 14:45:04,804 - INFO - main.py - train - 322 - epoch 6 step 175/375 global 2050 loss 0.7683
+2026-11-03 14:45:06,650 - INFO - main.py - train - 322 - epoch 6 step 185/375 global 2060 loss 0.8817
+2026-11-03 14:45:08,490 - INFO - main.py - train - 322 - epoch 6 step 195/375 global 2070 loss 0.5298
+2026-11-03 14:45:09,748 - INFO - main.py - evaluate - 212 - [dev] precision=0.7958 recall=0.8172 micro_f1=0.8064 sent_em=0.5944 (444/747)
+2026-11-03 14:45:09,748 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8670    0.6875    0.7669       256
+     HeriName     0.7492    0.7823    0.7654       611
+     Location     0.8430    0.8921    0.8669       584
+     Material     0.5868    0.6961    0.6368       102
+       Nation     0.7286    0.8226    0.7727        62
+ Organization     0.7500    0.7895    0.7692        76
+       Person     0.7788    0.9565    0.8585        92
+         Time     0.8814    0.8643    0.8728       258
+
+     micro-f1     0.7958    0.8172    0.8064      2041
+
+2026-11-03 14:45:11,583 - INFO - main.py - train - 322 - epoch 6 step 205/375 global 2080 loss 1.3512
+2026-11-03 14:45:13,415 - INFO - main.py - train - 322 - epoch 6 step 215/375 global 2090 loss 0.8805
+2026-11-03 14:45:15,251 - INFO - main.py - train - 322 - epoch 6 step 225/375 global 2100 loss 0.7350
+2026-11-03 14:45:17,056 - INFO - main.py - train - 322 - epoch 6 step 235/375 global 2110 loss 0.5866
+2026-11-03 14:45:18,878 - INFO - main.py - train - 322 - epoch 6 step 245/375 global 2120 loss 0.7183
+2026-11-03 14:45:20,693 - INFO - main.py - train - 322 - epoch 6 step 255/375 global 2130 loss 0.6186
+2026-11-03 14:45:22,516 - INFO - main.py - train - 322 - epoch 6 step 265/375 global 2140 loss 0.6422
+2026-11-03 14:45:24,349 - INFO - main.py - train - 322 - epoch 6 step 275/375 global 2150 loss 0.6148
+2026-11-03 14:45:26,189 - INFO - main.py - train - 322 - epoch 6 step 285/375 global 2160 loss 1.4977
+2026-11-03 14:45:27,445 - INFO - main.py - evaluate - 212 - [dev] precision=0.7979 recall=0.8339 micro_f1=0.8155 sent_em=0.6037 (451/747)
+2026-11-03 14:45:27,445 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8145    0.7031    0.7547       256
+     HeriName     0.7577    0.8036    0.7800       611
+     Location     0.8478    0.8870    0.8669       584
+     Material     0.6029    0.8039    0.6891       102
+       Nation     0.7778    0.9032    0.8358        62
+ Organization     0.7654    0.8158    0.7898        76
+       Person     0.8131    0.9457    0.8744        92
+         Time     0.8794    0.8760    0.8777       258
+
+     micro-f1     0.7979    0.8339    0.8155      2041
+
+2026-11-03 14:45:29,251 - INFO - main.py - train - 322 - epoch 6 step 295/375 global 2170 loss 0.6806
+2026-11-03 14:45:31,081 - INFO - main.py - train - 322 - epoch 6 step 305/375 global 2180 loss 0.4811
+2026-11-03 14:45:32,907 - INFO - main.py - train - 322 - epoch 6 step 315/375 global 2190 loss 1.1676
+2026-11-03 14:45:34,716 - INFO - main.py - train - 322 - epoch 6 step 325/375 global 2200 loss 0.9249
+2026-11-03 14:45:36,524 - INFO - main.py - train - 322 - epoch 6 step 335/375 global 2210 loss 0.9657
+2026-11-03 14:45:38,329 - INFO - main.py - train - 322 - epoch 6 step 345/375 global 2220 loss 0.8219
+2026-11-03 14:45:40,138 - INFO - main.py - train - 322 - epoch 6 step 355/375 global 2230 loss 0.7713
+2026-11-03 14:45:41,938 - INFO - main.py - train - 322 - epoch 6 step 365/375 global 2240 loss 1.1118
+2026-11-03 14:45:43,766 - INFO - main.py - train - 322 - epoch 6 step 375/375 global 2250 loss 0.7353
+2026-11-03 14:45:45,026 - INFO - main.py - evaluate - 212 - [dev] precision=0.7977 recall=0.8172 micro_f1=0.8074 sent_em=0.6064 (453/747)
+2026-11-03 14:45:45,026 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8532    0.7266    0.7848       256
+     HeriName     0.7658    0.7332    0.7492       611
+     Location     0.8238    0.8887    0.8550       584
+     Material     0.6299    0.7843    0.6987       102
+       Nation     0.7160    0.9355    0.8112        62
+ Organization     0.8133    0.8026    0.8079        76
+       Person     0.7946    0.9674    0.8725        92
+         Time     0.8631    0.8798    0.8714       258
+
+     micro-f1     0.7977    0.8172    0.8074      2041
+
+2026-11-03 14:45:45,028 - INFO - main.py - train - 361 - epoch 6 done, best dev f1=0.8248 @step 1890, elapsed 7.8 min
+2026-11-03 14:45:46,834 - INFO - main.py - train - 322 - epoch 7 step 10/375 global 2260 loss 0.3034
+2026-11-03 14:45:48,651 - INFO - main.py - train - 322 - epoch 7 step 20/375 global 2270 loss 0.3201
+2026-11-03 14:45:50,455 - INFO - main.py - train - 322 - epoch 7 step 30/375 global 2280 loss 0.5248
+2026-11-03 14:45:52,273 - INFO - main.py - train - 322 - epoch 7 step 40/375 global 2290 loss 0.8147
+2026-11-03 14:45:54,093 - INFO - main.py - train - 322 - epoch 7 step 50/375 global 2300 loss 0.4275
+2026-11-03 14:45:55,918 - INFO - main.py - train - 322 - epoch 7 step 60/375 global 2310 loss 0.6298
+2026-11-03 14:45:57,748 - INFO - main.py - train - 322 - epoch 7 step 70/375 global 2320 loss 0.4647
+2026-11-03 14:45:59,568 - INFO - main.py - train - 322 - epoch 7 step 80/375 global 2330 loss 0.4737
+2026-11-03 14:46:01,434 - INFO - main.py - train - 322 - epoch 7 step 90/375 global 2340 loss 0.6986
+2026-11-03 14:46:02,697 - INFO - main.py - evaluate - 212 - [dev] precision=0.8235 recall=0.8182 micro_f1=0.8208 sent_em=0.6051 (452/747)
+2026-11-03 14:46:02,698 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.7893    0.8047    0.7969       256
+     HeriName     0.8205    0.7480    0.7825       611
+     Location     0.8774    0.8699    0.8736       584
+     Material     0.5985    0.7745    0.6752       102
+       Nation     0.7162    0.8548    0.7794        62
+ Organization     0.8261    0.7500    0.7862        76
+       Person     0.8148    0.9565    0.8800        92
+         Time     0.8952    0.8605    0.8775       258
+
+     micro-f1     0.8235    0.8182    0.8208      2041
+
+2026-11-03 14:46:04,585 - INFO - main.py - train - 322 - epoch 7 step 100/375 global 2350 loss 0.5790
+2026-11-03 14:46:06,410 - INFO - main.py - train - 322 - epoch 7 step 110/375 global 2360 loss 0.5603
+2026-11-03 14:46:08,234 - INFO - main.py - train - 322 - epoch 7 step 120/375 global 2370 loss 0.3943
+2026-11-03 14:46:10,060 - INFO - main.py - train - 322 - epoch 7 step 130/375 global 2380 loss 0.4514
+2026-11-03 14:46:11,877 - INFO - main.py - train - 322 - epoch 7 step 140/375 global 2390 loss 0.5836
+2026-11-03 14:46:13,729 - INFO - main.py - train - 322 - epoch 7 step 150/375 global 2400 loss 0.5652
+2026-11-03 14:46:15,566 - INFO - main.py - train - 322 - epoch 7 step 160/375 global 2410 loss 0.6641
+2026-11-03 14:46:17,598 - INFO - main.py - train - 322 - epoch 7 step 170/375 global 2420 loss 0.2550
+2026-11-03 14:46:19,527 - INFO - main.py - train - 322 - epoch 7 step 180/375 global 2430 loss 0.4639
+2026-11-03 14:46:20,821 - INFO - main.py - evaluate - 212 - [dev] precision=0.7865 recall=0.8393 micro_f1=0.8120 sent_em=0.6131 (458/747)
+2026-11-03 14:46:20,821 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8017    0.7578    0.7791       256
+     HeriName     0.7621    0.8020    0.7815       611
+     Location     0.8517    0.8750    0.8632       584
+     Material     0.5473    0.7941    0.6480       102
+       Nation     0.7500    0.9194    0.8261        62
+ Organization     0.6000    0.8289    0.6961        76
+       Person     0.9072    0.9565    0.9312        92
+         Time     0.8577    0.8876    0.8724       258
+
+     micro-f1     0.7865    0.8393    0.8120      2041
+
+2026-11-03 14:46:22,706 - INFO - main.py - train - 322 - epoch 7 step 190/375 global 2440 loss 1.2512
+2026-11-03 14:46:24,599 - INFO - main.py - train - 322 - epoch 7 step 200/375 global 2450 loss 0.4952
+2026-11-03 14:46:26,484 - INFO - main.py - train - 322 - epoch 7 step 210/375 global 2460 loss 0.6882
+2026-11-03 14:46:28,339 - INFO - main.py - train - 322 - epoch 7 step 220/375 global 2470 loss 0.5533
+2026-11-03 14:46:30,177 - INFO - main.py - train - 322 - epoch 7 step 230/375 global 2480 loss 0.5593
+2026-11-03 14:46:32,015 - INFO - main.py - train - 322 - epoch 7 step 240/375 global 2490 loss 0.6238
+2026-11-03 14:46:33,855 - INFO - main.py - train - 322 - epoch 7 step 250/375 global 2500 loss 0.4958
+2026-11-03 14:46:35,721 - INFO - main.py - train - 322 - epoch 7 step 260/375 global 2510 loss 0.5765
+2026-11-03 14:46:37,590 - INFO - main.py - train - 322 - epoch 7 step 270/375 global 2520 loss 0.3397
+2026-11-03 14:46:38,845 - INFO - main.py - evaluate - 212 - [dev] precision=0.8045 recall=0.8207 micro_f1=0.8125 sent_em=0.6131 (458/747)
+2026-11-03 14:46:38,845 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8531    0.7031    0.7709       256
+     HeriName     0.7515    0.7971    0.7736       611
+     Location     0.8595    0.8801    0.8697       584
+     Material     0.6087    0.6863    0.6452       102
+       Nation     0.7794    0.8548    0.8154        62
+ Organization     0.6383    0.7895    0.7059        76
+       Person     0.9062    0.9457    0.9255        92
+         Time     0.8889    0.8682    0.8784       258
+
+     micro-f1     0.8045    0.8207    0.8125      2041
+
+2026-11-03 14:46:40,692 - INFO - main.py - train - 322 - epoch 7 step 280/375 global 2530 loss 0.6485
+2026-11-03 14:46:42,549 - INFO - main.py - train - 322 - epoch 7 step 290/375 global 2540 loss 0.3666
+2026-11-03 14:46:44,430 - INFO - main.py - train - 322 - epoch 7 step 300/375 global 2550 loss 0.6452
+2026-11-03 14:46:46,267 - INFO - main.py - train - 322 - epoch 7 step 310/375 global 2560 loss 0.7126
+2026-11-03 14:46:48,098 - INFO - main.py - train - 322 - epoch 7 step 320/375 global 2570 loss 0.4147
+2026-11-03 14:46:49,929 - INFO - main.py - train - 322 - epoch 7 step 330/375 global 2580 loss 0.4560
+2026-11-03 14:46:51,804 - INFO - main.py - train - 322 - epoch 7 step 340/375 global 2590 loss 0.7764
+2026-11-03 14:46:53,630 - INFO - main.py - train - 322 - epoch 7 step 350/375 global 2600 loss 0.7092
+2026-11-03 14:46:55,438 - INFO - main.py - train - 322 - epoch 7 step 360/375 global 2610 loss 0.5083
+2026-11-03 14:46:56,691 - INFO - main.py - evaluate - 212 - [dev] precision=0.8067 recall=0.8324 micro_f1=0.8194 sent_em=0.6118 (457/747)
+2026-11-03 14:46:56,692 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8478    0.7617    0.8025       256
+     HeriName     0.7736    0.8052    0.7891       611
+     Location     0.8365    0.8938    0.8642       584
+     Material     0.6634    0.6569    0.6601       102
+       Nation     0.7714    0.8710    0.8182        62
+ Organization     0.7500    0.7895    0.7692        76
+       Person     0.7788    0.9565    0.8585        92
+         Time     0.8770    0.8566    0.8667       258
+
+     micro-f1     0.8067    0.8324    0.8194      2041
+
+2026-11-03 14:46:58,493 - INFO - main.py - train - 322 - epoch 7 step 370/375 global 2620 loss 0.4003
+2026-11-03 14:47:00,635 - INFO - main.py - evaluate - 212 - [dev] precision=0.8104 recall=0.8442 micro_f1=0.8270 sent_em=0.6078 (454/747)
+2026-11-03 14:47:00,636 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8313    0.8086    0.8198       256
+     HeriName     0.7638    0.8151    0.7886       611
+     Location     0.8731    0.8955    0.8842       584
+     Material     0.6636    0.6961    0.6794       102
+       Nation     0.7910    0.8548    0.8217        62
+ Organization     0.7126    0.8158    0.7607        76
+       Person     0.7414    0.9348    0.8269        92
+         Time     0.8956    0.8643    0.8797       258
+
+     micro-f1     0.8104    0.8442    0.8270      2041
+
+2026-11-03 14:47:00,638 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ./checkpoints/bnd_seed_123/bert_crf (step=2625)
+2026-11-03 14:47:02,129 - INFO - main.py - train - 361 - epoch 7 done, best dev f1=0.8270 @step 2625, elapsed 9.1 min
+2026-11-03 14:47:03,057 - INFO - main.py - train - 322 - epoch 8 step 5/375 global 2630 loss 0.1622
+2026-11-03 14:47:04,879 - INFO - main.py - train - 322 - epoch 8 step 15/375 global 2640 loss 0.3356
+2026-11-03 14:47:06,748 - INFO - main.py - train - 322 - epoch 8 step 25/375 global 2650 loss 0.3633
+2026-11-03 14:47:08,604 - INFO - main.py - train - 322 - epoch 8 step 35/375 global 2660 loss 0.2395
+2026-11-03 14:47:10,472 - INFO - main.py - train - 322 - epoch 8 step 45/375 global 2670 loss 0.3620
+2026-11-03 14:47:12,334 - INFO - main.py - train - 322 - epoch 8 step 55/375 global 2680 loss 0.2970
+2026-11-03 14:47:14,205 - INFO - main.py - train - 322 - epoch 8 step 65/375 global 2690 loss 0.3891
+2026-11-03 14:47:16,066 - INFO - main.py - train - 322 - epoch 8 step 75/375 global 2700 loss 0.5666
+2026-11-03 14:47:17,336 - INFO - main.py - evaluate - 212 - [dev] precision=0.8155 recall=0.8123 micro_f1=0.8139 sent_em=0.6037 (451/747)
+2026-11-03 14:47:17,336 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8660    0.6562    0.7467       256
+     HeriName     0.7923    0.8052    0.7987       611
+     Location     0.8739    0.8664    0.8702       584
+     Material     0.6602    0.6667    0.6634       102
+       Nation     0.6829    0.9032    0.7778        62
+ Organization     0.7093    0.8026    0.7531        76
+       Person     0.7414    0.9348    0.8269        92
+         Time     0.8770    0.8566    0.8667       258
+
+     micro-f1     0.8155    0.8123    0.8139      2041
+
+2026-11-03 14:47:19,204 - INFO - main.py - train - 322 - epoch 8 step 85/375 global 2710 loss 0.2152
+2026-11-03 14:47:21,058 - INFO - main.py - train - 322 - epoch 8 step 95/375 global 2720 loss 0.3596
+2026-11-03 14:47:22,932 - INFO - main.py - train - 322 - epoch 8 step 105/375 global 2730 loss 0.3165
+2026-11-03 14:47:24,780 - INFO - main.py - train - 322 - epoch 8 step 115/375 global 2740 loss 0.3169
+2026-11-03 14:47:26,607 - INFO - main.py - train - 322 - epoch 8 step 125/375 global 2750 loss 0.8331
+2026-11-03 14:47:28,427 - INFO - main.py - train - 322 - epoch 8 step 135/375 global 2760 loss 0.3729
+2026-11-03 14:47:30,245 - INFO - main.py - train - 322 - epoch 8 step 145/375 global 2770 loss 0.5008
+2026-11-03 14:47:32,074 - INFO - main.py - train - 322 - epoch 8 step 155/375 global 2780 loss 0.4702
+2026-11-03 14:47:33,896 - INFO - main.py - train - 322 - epoch 8 step 165/375 global 2790 loss 0.2452
+2026-11-03 14:47:35,161 - INFO - main.py - evaluate - 212 - [dev] precision=0.7988 recall=0.8266 micro_f1=0.8124 sent_em=0.6104 (456/747)
+2026-11-03 14:47:35,161 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8454    0.6836    0.7559       256
+     HeriName     0.7389    0.8151    0.7751       611
+     Location     0.8639    0.8699    0.8669       584
+     Material     0.7030    0.6961    0.6995       102
+       Nation     0.7746    0.8871    0.8271        62
+ Organization     0.5841    0.8684    0.6984        76
+       Person     0.8866    0.9348    0.9101        92
+         Time     0.8736    0.8837    0.8786       258
+
+     micro-f1     0.7988    0.8266    0.8124      2041
+
+2026-11-03 14:47:36,992 - INFO - main.py - train - 322 - epoch 8 step 175/375 global 2800 loss 0.2874
+2026-11-03 14:47:38,817 - INFO - main.py - train - 322 - epoch 8 step 185/375 global 2810 loss 0.5818
+2026-11-03 14:47:40,634 - INFO - main.py - train - 322 - epoch 8 step 195/375 global 2820 loss 0.4089
+2026-11-03 14:47:42,451 - INFO - main.py - train - 322 - epoch 8 step 205/375 global 2830 loss 0.3195
+2026-11-03 14:47:44,284 - INFO - main.py - train - 322 - epoch 8 step 215/375 global 2840 loss 0.2428
+2026-11-03 14:47:46,109 - INFO - main.py - train - 322 - epoch 8 step 225/375 global 2850 loss 0.3580
+2026-11-03 14:47:47,926 - INFO - main.py - train - 322 - epoch 8 step 235/375 global 2860 loss 0.4372
+2026-11-03 14:47:49,762 - INFO - main.py - train - 322 - epoch 8 step 245/375 global 2870 loss 0.5067
+2026-11-03 14:47:51,625 - INFO - main.py - train - 322 - epoch 8 step 255/375 global 2880 loss 0.5319
+2026-11-03 14:47:52,895 - INFO - main.py - evaluate - 212 - [dev] precision=0.8168 recall=0.8104 micro_f1=0.8136 sent_em=0.6037 (451/747)
+2026-11-03 14:47:52,896 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8789    0.6523    0.7489       256
+     HeriName     0.7662    0.7725    0.7694       611
+     Location     0.8682    0.8801    0.8741       584
+     Material     0.6697    0.7157    0.6919       102
+       Nation     0.7606    0.8710    0.8120        62
+ Organization     0.6346    0.8684    0.7333        76
+       Person     0.8515    0.9348    0.8912        92
+         Time     0.9174    0.8605    0.8880       258
+
+     micro-f1     0.8168    0.8104    0.8136      2041
+
+2026-11-03 14:47:54,760 - INFO - main.py - train - 322 - epoch 8 step 265/375 global 2890 loss 0.4687
+2026-11-03 14:47:56,608 - INFO - main.py - train - 322 - epoch 8 step 275/375 global 2900 loss 0.4859
+2026-11-03 14:47:58,458 - INFO - main.py - train - 322 - epoch 8 step 285/375 global 2910 loss 0.6022
+2026-11-03 14:48:00,277 - INFO - main.py - train - 322 - epoch 8 step 295/375 global 2920 loss 0.4601
+2026-11-03 14:48:02,152 - INFO - main.py - train - 322 - epoch 8 step 305/375 global 2930 loss 0.3530
+2026-11-03 14:48:03,955 - INFO - main.py - train - 322 - epoch 8 step 315/375 global 2940 loss 0.2182
+2026-11-03 14:48:05,766 - INFO - main.py - train - 322 - epoch 8 step 325/375 global 2950 loss 0.4462
+2026-11-03 14:48:07,583 - INFO - main.py - train - 322 - epoch 8 step 335/375 global 2960 loss 0.1772
+2026-11-03 14:48:09,387 - INFO - main.py - train - 322 - epoch 8 step 345/375 global 2970 loss 0.3927
+2026-11-03 14:48:10,646 - INFO - main.py - evaluate - 212 - [dev] precision=0.7953 recall=0.8319 micro_f1=0.8132 sent_em=0.5944 (444/747)
+2026-11-03 14:48:10,647 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.7843    0.7812    0.7828       256
+     HeriName     0.7735    0.7823    0.7779       611
+     Location     0.8415    0.8818    0.8612       584
+     Material     0.6090    0.7941    0.6894       102
+       Nation     0.7391    0.8226    0.7786        62
+ Organization     0.5859    0.7632    0.6629        76
+       Person     0.9362    0.9565    0.9462        92
+         Time     0.8902    0.8798    0.8850       258
+
+     micro-f1     0.7953    0.8319    0.8132      2041
+
+2026-11-03 14:48:12,466 - INFO - main.py - train - 322 - epoch 8 step 355/375 global 2980 loss 0.7030
+2026-11-03 14:48:14,283 - INFO - main.py - train - 322 - epoch 8 step 365/375 global 2990 loss 0.5882
+2026-11-03 14:48:16,096 - INFO - main.py - train - 322 - epoch 8 step 375/375 global 3000 loss 0.2740
+2026-11-03 14:48:17,365 - INFO - main.py - evaluate - 212 - [dev] precision=0.8006 recall=0.8319 micro_f1=0.8160 sent_em=0.6037 (451/747)
+2026-11-03 14:48:17,365 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8008    0.7852    0.7929       256
+     HeriName     0.7575    0.7823    0.7697       611
+     Location     0.8588    0.8750    0.8668       584
+     Material     0.6142    0.7647    0.6812       102
+       Nation     0.7571    0.8548    0.8030        62
+ Organization     0.6226    0.8684    0.7253        76
+       Person     0.9255    0.9457    0.9355        92
+         Time     0.9069    0.8682    0.8871       258
+
+     micro-f1     0.8006    0.8319    0.8160      2041
+
+2026-11-03 14:48:17,367 - INFO - main.py - train - 361 - epoch 8 done, best dev f1=0.8270 @step 2625, elapsed 10.3 min
+2026-11-03 14:48:19,215 - INFO - main.py - train - 322 - epoch 9 step 10/375 global 3010 loss 0.2436
+2026-11-03 14:48:21,081 - INFO - main.py - train - 322 - epoch 9 step 20/375 global 3020 loss 0.2697
+2026-11-03 14:48:22,956 - INFO - main.py - train - 322 - epoch 9 step 30/375 global 3030 loss 0.2718
+2026-11-03 14:48:24,840 - INFO - main.py - train - 322 - epoch 9 step 40/375 global 3040 loss 0.2124
+2026-11-03 14:48:26,694 - INFO - main.py - train - 322 - epoch 9 step 50/375 global 3050 loss 0.2298
+2026-11-03 14:48:28,580 - INFO - main.py - train - 322 - epoch 9 step 60/375 global 3060 loss 0.2452
+2026-11-03 14:48:29,851 - INFO - main.py - evaluate - 212 - [dev] precision=0.7817 recall=0.8403 micro_f1=0.8099 sent_em=0.5957 (445/747)
+2026-11-03 14:48:29,851 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.7952    0.7734    0.7842       256
+     HeriName     0.7454    0.7905    0.7673       611
+     Location     0.8301    0.8870    0.8576       584
+     Material     0.5683    0.7745    0.6556       102
+       Nation     0.7465    0.8548    0.7970        62
+ Organization     0.7209    0.8158    0.7654        76
+       Person     0.7928    0.9565    0.8670        92
+         Time     0.8797    0.9070    0.8931       258
+
+     micro-f1     0.7817    0.8403    0.8099      2041
+
+2026-11-03 14:48:31,693 - INFO - main.py - train - 322 - epoch 9 step 70/375 global 3070 loss 0.1717
+2026-11-03 14:48:33,560 - INFO - main.py - train - 322 - epoch 9 step 80/375 global 3080 loss 0.2471
+2026-11-03 14:48:35,415 - INFO - main.py - train - 322 - epoch 9 step 90/375 global 3090 loss 0.3237
+2026-11-03 14:48:37,243 - INFO - main.py - train - 322 - epoch 9 step 100/375 global 3100 loss 0.3136
+2026-11-03 14:48:39,050 - INFO - main.py - train - 322 - epoch 9 step 110/375 global 3110 loss 0.1932
+2026-11-03 14:48:40,859 - INFO - main.py - train - 322 - epoch 9 step 120/375 global 3120 loss 0.3725
+2026-11-03 14:48:42,672 - INFO - main.py - train - 322 - epoch 9 step 130/375 global 3130 loss 0.2047
+2026-11-03 14:48:44,493 - INFO - main.py - train - 322 - epoch 9 step 140/375 global 3140 loss 0.4305
+2026-11-03 14:48:46,322 - INFO - main.py - train - 322 - epoch 9 step 150/375 global 3150 loss 0.2477
+2026-11-03 14:48:47,579 - INFO - main.py - evaluate - 212 - [dev] precision=0.7839 recall=0.8442 micro_f1=0.8129 sent_em=0.5944 (444/747)
+2026-11-03 14:48:47,579 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.7673    0.8242    0.7947       256
+     HeriName     0.7473    0.7938    0.7698       611
+     Location     0.8780    0.8750    0.8765       584
+     Material     0.5263    0.7843    0.6299       102
+       Nation     0.6628    0.9194    0.7703        62
+ Organization     0.7654    0.8158    0.7898        76
+       Person     0.7542    0.9674    0.8476        92
+         Time     0.8941    0.8837    0.8889       258
+
+     micro-f1     0.7839    0.8442    0.8129      2041
+
+2026-11-03 14:48:49,391 - INFO - main.py - train - 322 - epoch 9 step 160/375 global 3160 loss 0.2214
+2026-11-03 14:48:51,235 - INFO - main.py - train - 322 - epoch 9 step 170/375 global 3170 loss 0.4655
+2026-11-03 14:48:53,089 - INFO - main.py - train - 322 - epoch 9 step 180/375 global 3180 loss 0.3330
+2026-11-03 14:48:54,941 - INFO - main.py - train - 322 - epoch 9 step 190/375 global 3190 loss 0.3352
+2026-11-03 14:48:56,785 - INFO - main.py - train - 322 - epoch 9 step 200/375 global 3200 loss 0.2320
+2026-11-03 14:48:58,628 - INFO - main.py - train - 322 - epoch 9 step 210/375 global 3210 loss 0.2664
+2026-11-03 14:49:00,451 - INFO - main.py - train - 322 - epoch 9 step 220/375 global 3220 loss 0.1606
+2026-11-03 14:49:02,309 - INFO - main.py - train - 322 - epoch 9 step 230/375 global 3230 loss 0.2384
+2026-11-03 14:49:04,167 - INFO - main.py - train - 322 - epoch 9 step 240/375 global 3240 loss 0.2346
+2026-11-03 14:49:05,429 - INFO - main.py - evaluate - 212 - [dev] precision=0.8106 recall=0.8432 micro_f1=0.8266 sent_em=0.6118 (457/747)
+2026-11-03 14:49:05,429 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.7581    0.8203    0.7880       256
+     HeriName     0.7829    0.8085    0.7955       611
+     Location     0.8756    0.8801    0.8779       584
+     Material     0.6446    0.7647    0.6996       102
+       Nation     0.7681    0.8548    0.8092        62
+ Organization     0.7671    0.7368    0.7517        76
+       Person     0.7857    0.9565    0.8627        92
+         Time     0.9012    0.8837    0.8924       258
+
+     micro-f1     0.8106    0.8432    0.8266      2041
+
+2026-11-03 14:49:07,283 - INFO - main.py - train - 322 - epoch 9 step 250/375 global 3250 loss 0.2217
+2026-11-03 14:49:09,130 - INFO - main.py - train - 322 - epoch 9 step 260/375 global 3260 loss 0.4850
+2026-11-03 14:49:10,964 - INFO - main.py - train - 322 - epoch 9 step 270/375 global 3270 loss 0.1884
+2026-11-03 14:49:12,787 - INFO - main.py - train - 322 - epoch 9 step 280/375 global 3280 loss 0.3354
+2026-11-03 14:49:14,625 - INFO - main.py - train - 322 - epoch 9 step 290/375 global 3290 loss 0.1577
+2026-11-03 14:49:16,473 - INFO - main.py - train - 322 - epoch 9 step 300/375 global 3300 loss 0.4080
+2026-11-03 14:49:18,293 - INFO - main.py - train - 322 - epoch 9 step 310/375 global 3310 loss 0.1808
+2026-11-03 14:49:20,099 - INFO - main.py - train - 322 - epoch 9 step 320/375 global 3320 loss 0.3408
+2026-11-03 14:49:21,904 - INFO - main.py - train - 322 - epoch 9 step 330/375 global 3330 loss 0.1914
+2026-11-03 14:49:23,154 - INFO - main.py - evaluate - 212 - [dev] precision=0.8081 recall=0.8231 micro_f1=0.8155 sent_em=0.6051 (452/747)
+2026-11-03 14:49:23,155 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8475    0.7383    0.7891       256
+     HeriName     0.7615    0.7889    0.7749       611
+     Location     0.8620    0.8767    0.8693       584
+     Material     0.5693    0.7647    0.6527       102
+       Nation     0.8776    0.6935    0.7748        62
+ Organization     0.7927    0.8553    0.8228        76
+       Person     0.7909    0.9457    0.8614        92
+         Time     0.8924    0.8682    0.8802       258
+
+     micro-f1     0.8081    0.8231    0.8155      2041
+
+2026-11-03 14:49:24,994 - INFO - main.py - train - 322 - epoch 9 step 340/375 global 3340 loss 0.3999
+2026-11-03 14:49:26,807 - INFO - main.py - train - 322 - epoch 9 step 350/375 global 3350 loss 0.4576
+2026-11-03 14:49:28,648 - INFO - main.py - train - 322 - epoch 9 step 360/375 global 3360 loss 0.5425
+2026-11-03 14:49:30,465 - INFO - main.py - train - 322 - epoch 9 step 370/375 global 3370 loss 0.5465
+2026-11-03 14:49:32,631 - INFO - main.py - evaluate - 212 - [dev] precision=0.8118 recall=0.8413 micro_f1=0.8263 sent_em=0.6118 (457/747)
+2026-11-03 14:49:32,631 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.7810    0.8359    0.8075       256
+     HeriName     0.7751    0.7954    0.7851       611
+     Location     0.8769    0.8784    0.8777       584
+     Material     0.6441    0.7451    0.6909       102
+       Nation     0.7333    0.8871    0.8029        62
+ Organization     0.7317    0.7895    0.7595        76
+       Person     0.8302    0.9565    0.8889        92
+         Time     0.9073    0.8721    0.8893       258
+
+     micro-f1     0.8118    0.8413    0.8263      2041
+
+2026-11-03 14:49:32,633 - INFO - main.py - train - 361 - epoch 9 done, best dev f1=0.8270 @step 2625, elapsed 11.6 min
+2026-11-03 14:49:33,550 - INFO - main.py - train - 322 - epoch 10 step 5/375 global 3380 loss 0.0764
+2026-11-03 14:49:35,372 - INFO - main.py - train - 322 - epoch 10 step 15/375 global 3390 loss 0.1443
+2026-11-03 14:49:37,182 - INFO - main.py - train - 322 - epoch 10 step 25/375 global 3400 loss 0.1629
+2026-11-03 14:49:39,004 - INFO - main.py - train - 322 - epoch 10 step 35/375 global 3410 loss 0.1028
+2026-11-03 14:49:40,843 - INFO - main.py - train - 322 - epoch 10 step 45/375 global 3420 loss 0.3245
+2026-11-03 14:49:42,093 - INFO - main.py - evaluate - 212 - [dev] precision=0.8004 recall=0.8486 micro_f1=0.8238 sent_em=0.6104 (456/747)
+2026-11-03 14:49:42,093 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8084    0.8242    0.8162       256
+     HeriName     0.7709    0.7987    0.7846       611
+     Location     0.8588    0.8853    0.8718       584
+     Material     0.5714    0.7843    0.6612       102
+       Nation     0.7714    0.8710    0.8182        62
+ Organization     0.7273    0.8421    0.7805        76
+       Person     0.7607    0.9674    0.8517        92
+         Time     0.9051    0.8876    0.8963       258
+
+     micro-f1     0.8004    0.8486    0.8238      2041
+
+2026-11-03 14:49:43,913 - INFO - main.py - train - 322 - epoch 10 step 55/375 global 3430 loss 0.1990
+2026-11-03 14:49:45,741 - INFO - main.py - train - 322 - epoch 10 step 65/375 global 3440 loss 0.2326
+2026-11-03 14:49:47,752 - INFO - main.py - train - 322 - epoch 10 step 75/375 global 3450 loss 0.1551
+2026-11-03 14:49:49,556 - INFO - main.py - train - 322 - epoch 10 step 85/375 global 3460 loss 0.2151
+2026-11-03 14:49:51,362 - INFO - main.py - train - 322 - epoch 10 step 95/375 global 3470 loss 0.2660
+2026-11-03 14:49:53,201 - INFO - main.py - train - 322 - epoch 10 step 105/375 global 3480 loss 0.1785
+2026-11-03 14:49:55,027 - INFO - main.py - train - 322 - epoch 10 step 115/375 global 3490 loss 0.2644
+2026-11-03 14:49:56,833 - INFO - main.py - train - 322 - epoch 10 step 125/375 global 3500 loss 0.2836
+2026-11-03 14:49:58,718 - INFO - main.py - train - 322 - epoch 10 step 135/375 global 3510 loss 0.1022
+2026-11-03 14:49:59,994 - INFO - main.py - evaluate - 212 - [dev] precision=0.8074 recall=0.8462 micro_f1=0.8263 sent_em=0.6104 (456/747)
+2026-11-03 14:49:59,995 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8541    0.7773    0.8139       256
+     HeriName     0.7660    0.8249    0.7943       611
+     Location     0.8862    0.8801    0.8832       584
+     Material     0.5442    0.7843    0.6426       102
+       Nation     0.8254    0.8387    0.8320        62
+ Organization     0.6139    0.8158    0.7006        76
+       Person     0.8318    0.9674    0.8945        92
+         Time     0.9080    0.8798    0.8937       258
+
+     micro-f1     0.8074    0.8462    0.8263      2041
+
+2026-11-03 14:50:01,882 - INFO - main.py - train - 322 - epoch 10 step 145/375 global 3520 loss 0.1177
+2026-11-03 14:50:03,749 - INFO - main.py - train - 322 - epoch 10 step 155/375 global 3530 loss 0.2041
+2026-11-03 14:50:05,616 - INFO - main.py - train - 322 - epoch 10 step 165/375 global 3540 loss 0.2572
+2026-11-03 14:50:07,452 - INFO - main.py - train - 322 - epoch 10 step 175/375 global 3550 loss 0.1601
+2026-11-03 14:50:09,275 - INFO - main.py - train - 322 - epoch 10 step 185/375 global 3560 loss 0.3005
+2026-11-03 14:50:11,096 - INFO - main.py - train - 322 - epoch 10 step 195/375 global 3570 loss 0.2269
+2026-11-03 14:50:12,930 - INFO - main.py - train - 322 - epoch 10 step 205/375 global 3580 loss 0.2052
+2026-11-03 14:50:14,759 - INFO - main.py - train - 322 - epoch 10 step 215/375 global 3590 loss 0.2547
+2026-11-03 14:50:16,577 - INFO - main.py - train - 322 - epoch 10 step 225/375 global 3600 loss 0.4111
+2026-11-03 14:50:17,833 - INFO - main.py - evaluate - 212 - [dev] precision=0.7966 recall=0.8579 micro_f1=0.8261 sent_em=0.6345 (474/747)
+2026-11-03 14:50:17,833 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.7465    0.8398    0.7904       256
+     HeriName     0.7734    0.8101    0.7914       611
+     Location     0.8727    0.8921    0.8823       584
+     Material     0.5775    0.8039    0.6721       102
+       Nation     0.7887    0.9032    0.8421        62
+ Organization     0.6505    0.8816    0.7486        76
+       Person     0.8462    0.9565    0.8980        92
+         Time     0.8972    0.8798    0.8885       258
+
+     micro-f1     0.7966    0.8579    0.8261      2041
+
+2026-11-03 14:50:19,669 - INFO - main.py - train - 322 - epoch 10 step 235/375 global 3610 loss 0.2415
+2026-11-03 14:50:21,491 - INFO - main.py - train - 322 - epoch 10 step 245/375 global 3620 loss 0.1223
+2026-11-03 14:50:23,319 - INFO - main.py - train - 322 - epoch 10 step 255/375 global 3630 loss 0.3097
+2026-11-03 14:50:25,142 - INFO - main.py - train - 322 - epoch 10 step 265/375 global 3640 loss 0.3347
+2026-11-03 14:50:26,963 - INFO - main.py - train - 322 - epoch 10 step 275/375 global 3650 loss 0.1212
+2026-11-03 14:50:28,778 - INFO - main.py - train - 322 - epoch 10 step 285/375 global 3660 loss 0.1034
+2026-11-03 14:50:30,592 - INFO - main.py - train - 322 - epoch 10 step 295/375 global 3670 loss 0.2011
+2026-11-03 14:50:32,450 - INFO - main.py - train - 322 - epoch 10 step 305/375 global 3680 loss 0.2197
+2026-11-03 14:50:34,322 - INFO - main.py - train - 322 - epoch 10 step 315/375 global 3690 loss 0.2639
+2026-11-03 14:50:35,588 - INFO - main.py - evaluate - 212 - [dev] precision=0.8213 recall=0.8442 micro_f1=0.8326 sent_em=0.6319 (472/747)
+2026-11-03 14:50:35,588 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8340    0.8047    0.8191       256
+     HeriName     0.7984    0.8036    0.8010       611
+     Location     0.8838    0.8853    0.8845       584
+     Material     0.6612    0.7843    0.7175       102
+       Nation     0.7571    0.8548    0.8030        62
+ Organization     0.6471    0.8684    0.7416        76
+       Person     0.8515    0.9348    0.8912        92
+         Time     0.8716    0.8682    0.8699       258
+
+     micro-f1     0.8213    0.8442    0.8326      2041
+
+2026-11-03 14:50:35,590 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ./checkpoints/bnd_seed_123/bert_crf (step=3690)
+2026-11-03 14:50:38,953 - INFO - main.py - train - 322 - epoch 10 step 325/375 global 3700 loss 0.2903
+2026-11-03 14:50:40,843 - INFO - main.py - train - 322 - epoch 10 step 335/375 global 3710 loss 0.1895
+2026-11-03 14:50:42,717 - INFO - main.py - train - 322 - epoch 10 step 345/375 global 3720 loss 0.3241
+2026-11-03 14:50:44,593 - INFO - main.py - train - 322 - epoch 10 step 355/375 global 3730 loss 0.2730
+2026-11-03 14:50:46,491 - INFO - main.py - train - 322 - epoch 10 step 365/375 global 3740 loss 0.1822
+2026-11-03 14:50:48,316 - INFO - main.py - train - 322 - epoch 10 step 375/375 global 3750 loss 0.3531
+2026-11-03 14:50:49,566 - INFO - main.py - evaluate - 212 - [dev] precision=0.8150 recall=0.8373 micro_f1=0.8260 sent_em=0.6118 (457/747)
+2026-11-03 14:50:49,566 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8326    0.7773    0.8040       256
+     HeriName     0.7881    0.8036    0.7958       611
+     Location     0.8657    0.8938    0.8795       584
+     Material     0.6475    0.7745    0.7054       102
+       Nation     0.7429    0.8387    0.7879        62
+ Organization     0.6778    0.8026    0.7349        76
+       Person     0.8286    0.9457    0.8832        92
+         Time     0.8898    0.8450    0.8668       258
+
+     micro-f1     0.8150    0.8373    0.8260      2041
+
+2026-11-03 14:50:49,568 - INFO - main.py - train - 361 - epoch 10 done, best dev f1=0.8326 @step 3690, elapsed 12.9 min
+2026-11-03 14:50:51,384 - INFO - main.py - train - 322 - epoch 11 step 10/375 global 3760 loss 0.2200
+2026-11-03 14:50:53,223 - INFO - main.py - train - 322 - epoch 11 step 20/375 global 3770 loss 0.1719
+2026-11-03 14:50:55,058 - INFO - main.py - train - 322 - epoch 11 step 30/375 global 3780 loss 0.2049
+2026-11-03 14:50:56,304 - INFO - main.py - evaluate - 212 - [dev] precision=0.8068 recall=0.8388 micro_f1=0.8225 sent_em=0.6104 (456/747)
+2026-11-03 14:50:56,304 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8400    0.7383    0.7859       256
+     HeriName     0.7674    0.8101    0.7882       611
+     Location     0.8530    0.9041    0.8778       584
+     Material     0.6250    0.7843    0.6957       102
+       Nation     0.7714    0.8710    0.8182        62
+ Organization     0.6484    0.7763    0.7066        76
+       Person     0.8713    0.9565    0.9119        92
+         Time     0.9012    0.8488    0.8743       258
+
+     micro-f1     0.8068    0.8388    0.8225      2041
+
+2026-11-03 14:50:58,123 - INFO - main.py - train - 322 - epoch 11 step 40/375 global 3790 loss 0.0853
+2026-11-03 14:50:59,934 - INFO - main.py - train - 322 - epoch 11 step 50/375 global 3800 loss 0.0849
+2026-11-03 14:51:01,759 - INFO - main.py - train - 322 - epoch 11 step 60/375 global 3810 loss 0.0273
+2026-11-03 14:51:03,568 - INFO - main.py - train - 322 - epoch 11 step 70/375 global 3820 loss 0.1486
+2026-11-03 14:51:05,393 - INFO - main.py - train - 322 - epoch 11 step 80/375 global 3830 loss 0.1683
+2026-11-03 14:51:07,202 - INFO - main.py - train - 322 - epoch 11 step 90/375 global 3840 loss 0.2449
+2026-11-03 14:51:09,035 - INFO - main.py - train - 322 - epoch 11 step 100/375 global 3850 loss 0.2291
+2026-11-03 14:51:10,851 - INFO - main.py - train - 322 - epoch 11 step 110/375 global 3860 loss 0.1577
+2026-11-03 14:51:12,676 - INFO - main.py - train - 322 - epoch 11 step 120/375 global 3870 loss 0.2074
+2026-11-03 14:51:13,924 - INFO - main.py - evaluate - 212 - [dev] precision=0.8256 recall=0.8329 micro_f1=0.8293 sent_em=0.6319 (472/747)
+2026-11-03 14:51:13,924 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8901    0.6641    0.7606       256
+     HeriName     0.8129    0.8036    0.8082       611
+     Location     0.8528    0.9024    0.8769       584
+     Material     0.6400    0.7843    0.7048       102
+       Nation     0.7534    0.8871    0.8148        62
+ Organization     0.7241    0.8289    0.7730        76
+       Person     0.7699    0.9457    0.8488        92
+         Time     0.9153    0.8798    0.8972       258
+
+     micro-f1     0.8256    0.8329    0.8293      2041
+
+2026-11-03 14:51:15,750 - INFO - main.py - train - 322 - epoch 11 step 130/375 global 3880 loss 0.2001
+2026-11-03 14:51:17,567 - INFO - main.py - train - 322 - epoch 11 step 140/375 global 3890 loss 0.4139
+2026-11-03 14:51:19,403 - INFO - main.py - train - 322 - epoch 11 step 150/375 global 3900 loss 0.1329
+2026-11-03 14:51:21,221 - INFO - main.py - train - 322 - epoch 11 step 160/375 global 3910 loss 0.2349
+2026-11-03 14:51:23,042 - INFO - main.py - train - 322 - epoch 11 step 170/375 global 3920 loss 0.1288
+2026-11-03 14:51:24,875 - INFO - main.py - train - 322 - epoch 11 step 180/375 global 3930 loss 0.1584
+2026-11-03 14:51:26,704 - INFO - main.py - train - 322 - epoch 11 step 190/375 global 3940 loss 0.1361
+2026-11-03 14:51:28,522 - INFO - main.py - train - 322 - epoch 11 step 200/375 global 3950 loss 0.1501
+2026-11-03 14:51:30,325 - INFO - main.py - train - 322 - epoch 11 step 210/375 global 3960 loss 0.1214
+2026-11-03 14:51:31,569 - INFO - main.py - evaluate - 212 - [dev] precision=0.8099 recall=0.8515 micro_f1=0.8302 sent_em=0.6185 (462/747)
+2026-11-03 14:51:31,569 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.7984    0.8047    0.8016       256
+     HeriName     0.7866    0.8085    0.7974       611
+     Location     0.8637    0.9007    0.8818       584
+     Material     0.6500    0.7647    0.7027       102
+       Nation     0.7397    0.8710    0.8000        62
+ Organization     0.7111    0.8421    0.7711        76
+       Person     0.7788    0.9565    0.8585        92
+         Time     0.8941    0.8837    0.8889       258
+
+     micro-f1     0.8099    0.8515    0.8302      2041
+
+2026-11-03 14:51:33,402 - INFO - main.py - train - 322 - epoch 11 step 220/375 global 3970 loss 0.1177
+2026-11-03 14:51:35,229 - INFO - main.py - train - 322 - epoch 11 step 230/375 global 3980 loss 0.0422
+2026-11-03 14:51:37,214 - INFO - main.py - train - 322 - epoch 11 step 240/375 global 3990 loss 0.0991
+2026-11-03 14:51:39,048 - INFO - main.py - train - 322 - epoch 11 step 250/375 global 4000 loss 0.1449
+2026-11-03 14:51:40,861 - INFO - main.py - train - 322 - epoch 11 step 260/375 global 4010 loss 0.0802
+2026-11-03 14:51:42,698 - INFO - main.py - train - 322 - epoch 11 step 270/375 global 4020 loss 0.2416
+2026-11-03 14:51:44,513 - INFO - main.py - train - 322 - epoch 11 step 280/375 global 4030 loss 0.1420
+2026-11-03 14:51:46,346 - INFO - main.py - train - 322 - epoch 11 step 290/375 global 4040 loss 0.1419
+2026-11-03 14:51:48,152 - INFO - main.py - train - 322 - epoch 11 step 300/375 global 4050 loss 0.2186
+2026-11-03 14:51:49,410 - INFO - main.py - evaluate - 212 - [dev] precision=0.8095 recall=0.8388 micro_f1=0.8239 sent_em=0.6198 (463/747)
+2026-11-03 14:51:49,410 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8452    0.7891    0.8162       256
+     HeriName     0.7678    0.8118    0.7892       611
+     Location     0.8531    0.8750    0.8639       584
+     Material     0.6972    0.7451    0.7204       102
+       Nation     0.7846    0.8226    0.8031        62
+ Organization     0.7093    0.8026    0.7531        76
+       Person     0.7719    0.9565    0.8544        92
+         Time     0.8833    0.8798    0.8816       258
+
+     micro-f1     0.8095    0.8388    0.8239      2041
+
+2026-11-03 14:51:51,240 - INFO - main.py - train - 322 - epoch 11 step 310/375 global 4060 loss 0.2262
+2026-11-03 14:51:53,070 - INFO - main.py - train - 322 - epoch 11 step 320/375 global 4070 loss 0.1140
+2026-11-03 14:51:54,901 - INFO - main.py - train - 322 - epoch 11 step 330/375 global 4080 loss 0.1555
+2026-11-03 14:51:56,716 - INFO - main.py - train - 322 - epoch 11 step 340/375 global 4090 loss 0.5872
+2026-11-03 14:51:58,532 - INFO - main.py - train - 322 - epoch 11 step 350/375 global 4100 loss 0.1353
+2026-11-03 14:52:00,347 - INFO - main.py - train - 322 - epoch 11 step 360/375 global 4110 loss 0.1720
+2026-11-03 14:52:02,174 - INFO - main.py - train - 322 - epoch 11 step 370/375 global 4120 loss 0.0452
+2026-11-03 14:52:04,351 - INFO - main.py - evaluate - 212 - [dev] precision=0.8167 recall=0.8383 micro_f1=0.8274 sent_em=0.6292 (470/747)
+2026-11-03 14:52:04,351 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8615    0.7773    0.8172       256
+     HeriName     0.7753    0.8020    0.7884       611
+     Location     0.8548    0.8870    0.8706       584
+     Material     0.6696    0.7549    0.7097       102
+       Nation     0.7536    0.8387    0.7939        62
+ Organization     0.7381    0.8158    0.7750        76
+       Person     0.7768    0.9457    0.8529        92
+         Time     0.9187    0.8760    0.8968       258
+
+     micro-f1     0.8167    0.8383    0.8274      2041
+
+2026-11-03 14:52:04,352 - INFO - main.py - train - 361 - epoch 11 done, best dev f1=0.8326 @step 3690, elapsed 14.1 min
+2026-11-03 14:52:05,271 - INFO - main.py - train - 322 - epoch 12 step 5/375 global 4130 loss 0.0728
+2026-11-03 14:52:07,103 - INFO - main.py - train - 322 - epoch 12 step 15/375 global 4140 loss 0.1694
+2026-11-03 14:52:08,361 - INFO - main.py - evaluate - 212 - [dev] precision=0.8105 recall=0.8383 micro_f1=0.8242 sent_em=0.6185 (462/747)
+2026-11-03 14:52:08,361 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8458    0.7930    0.8185       256
+     HeriName     0.7817    0.7971    0.7893       611
+     Location     0.8483    0.8904    0.8688       584
+     Material     0.6393    0.7647    0.6964       102
+       Nation     0.7536    0.8387    0.7939        62
+ Organization     0.7176    0.8026    0.7578        76
+       Person     0.7719    0.9565    0.8544        92
+         Time     0.9061    0.8605    0.8827       258
+
+     micro-f1     0.8105    0.8383    0.8242      2041
+
+2026-11-03 14:52:10,191 - INFO - main.py - train - 322 - epoch 12 step 25/375 global 4150 loss 0.1152
+2026-11-03 14:52:11,993 - INFO - main.py - train - 322 - epoch 12 step 35/375 global 4160 loss 0.0676
+2026-11-03 14:52:13,823 - INFO - main.py - train - 322 - epoch 12 step 45/375 global 4170 loss 0.0646
+2026-11-03 14:52:15,645 - INFO - main.py - train - 322 - epoch 12 step 55/375 global 4180 loss 0.0457
+2026-11-03 14:52:17,477 - INFO - main.py - train - 322 - epoch 12 step 65/375 global 4190 loss 0.1480
+2026-11-03 14:52:19,304 - INFO - main.py - train - 322 - epoch 12 step 75/375 global 4200 loss 0.0955
+2026-11-03 14:52:21,133 - INFO - main.py - train - 322 - epoch 12 step 85/375 global 4210 loss 0.0355
+2026-11-03 14:52:22,967 - INFO - main.py - train - 322 - epoch 12 step 95/375 global 4220 loss 0.0282
+2026-11-03 14:52:24,801 - INFO - main.py - train - 322 - epoch 12 step 105/375 global 4230 loss 0.1036
+2026-11-03 14:52:26,074 - INFO - main.py - evaluate - 212 - [dev] precision=0.8214 recall=0.8427 micro_f1=0.8319 sent_em=0.6265 (468/747)
+2026-11-03 14:52:26,074 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8506    0.8008    0.8249       256
+     HeriName     0.7750    0.8003    0.7874       611
+     Location     0.8845    0.8784    0.8814       584
+     Material     0.6810    0.7745    0.7248       102
+       Nation     0.7324    0.8387    0.7820        62
+ Organization     0.6854    0.8026    0.7394        76
+       Person     0.7928    0.9565    0.8670        92
+         Time     0.9137    0.9031    0.9084       258
+
+     micro-f1     0.8214    0.8427    0.8319      2041
+
+2026-11-03 14:52:27,895 - INFO - main.py - train - 322 - epoch 12 step 115/375 global 4240 loss 0.0601
+2026-11-03 14:52:29,709 - INFO - main.py - train - 322 - epoch 12 step 125/375 global 4250 loss 0.1371
+2026-11-03 14:52:31,536 - INFO - main.py - train - 322 - epoch 12 step 135/375 global 4260 loss 0.1932
+2026-11-03 14:52:33,374 - INFO - main.py - train - 322 - epoch 12 step 145/375 global 4270 loss 0.0952
+2026-11-03 14:52:35,218 - INFO - main.py - train - 322 - epoch 12 step 155/375 global 4280 loss 0.0246
+2026-11-03 14:52:37,086 - INFO - main.py - train - 322 - epoch 12 step 165/375 global 4290 loss 0.0641
+2026-11-03 14:52:38,943 - INFO - main.py - train - 322 - epoch 12 step 175/375 global 4300 loss 0.1749
+2026-11-03 14:52:40,776 - INFO - main.py - train - 322 - epoch 12 step 185/375 global 4310 loss 0.1248
+2026-11-03 14:52:42,626 - INFO - main.py - train - 322 - epoch 12 step 195/375 global 4320 loss 0.1537
+2026-11-03 14:52:43,896 - INFO - main.py - evaluate - 212 - [dev] precision=0.8124 recall=0.8403 micro_f1=0.8261 sent_em=0.6104 (456/747)
+2026-11-03 14:52:43,896 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8377    0.7461    0.7893       256
+     HeriName     0.7780    0.8085    0.7929       611
+     Location     0.8628    0.8938    0.8780       584
+     Material     0.6694    0.7941    0.7265       102
+       Nation     0.7297    0.8710    0.7941        62
+ Organization     0.6818    0.7895    0.7317        76
+       Person     0.7719    0.9565    0.8544        92
+         Time     0.9146    0.8721    0.8929       258
+
+     micro-f1     0.8124    0.8403    0.8261      2041
+
+2026-11-03 14:52:45,732 - INFO - main.py - train - 322 - epoch 12 step 205/375 global 4330 loss 0.1161
+2026-11-03 14:52:47,542 - INFO - main.py - train - 322 - epoch 12 step 215/375 global 4340 loss 0.1194
+2026-11-03 14:52:49,366 - INFO - main.py - train - 322 - epoch 12 step 225/375 global 4350 loss 0.1074
+2026-11-03 14:52:51,172 - INFO - main.py - train - 322 - epoch 12 step 235/375 global 4360 loss 0.0199
+2026-11-03 14:52:52,996 - INFO - main.py - train - 322 - epoch 12 step 245/375 global 4370 loss 0.0752
+2026-11-03 14:52:54,831 - INFO - main.py - train - 322 - epoch 12 step 255/375 global 4380 loss 0.1591
+2026-11-03 14:52:56,647 - INFO - main.py - train - 322 - epoch 12 step 265/375 global 4390 loss 0.0559
+2026-11-03 14:52:58,460 - INFO - main.py - train - 322 - epoch 12 step 275/375 global 4400 loss 0.2148
+2026-11-03 14:53:00,287 - INFO - main.py - train - 322 - epoch 12 step 285/375 global 4410 loss 0.1303
+2026-11-03 14:53:01,535 - INFO - main.py - evaluate - 212 - [dev] precision=0.8068 recall=0.8427 micro_f1=0.8243 sent_em=0.6131 (458/747)
+2026-11-03 14:53:01,535 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8546    0.7578    0.8033       256
+     HeriName     0.7783    0.8216    0.7994       611
+     Location     0.8633    0.8870    0.8750       584
+     Material     0.6045    0.7941    0.6864       102
+       Nation     0.7647    0.8387    0.8000        62
+ Organization     0.6495    0.8289    0.7283        76
+       Person     0.7586    0.9565    0.8462        92
+         Time     0.9061    0.8605    0.8827       258
+
+     micro-f1     0.8068    0.8427    0.8243      2041
+
+2026-11-03 14:53:03,361 - INFO - main.py - train - 322 - epoch 12 step 295/375 global 4420 loss 0.1726
+2026-11-03 14:53:05,181 - INFO - main.py - train - 322 - epoch 12 step 305/375 global 4430 loss 0.0412
+2026-11-03 14:53:07,007 - INFO - main.py - train - 322 - epoch 12 step 315/375 global 4440 loss 0.1468
+2026-11-03 14:53:08,842 - INFO - main.py - train - 322 - epoch 12 step 325/375 global 4450 loss 0.1880
+2026-11-03 14:53:10,664 - INFO - main.py - train - 322 - epoch 12 step 335/375 global 4460 loss 0.2590
+2026-11-03 14:53:12,489 - INFO - main.py - train - 322 - epoch 12 step 345/375 global 4470 loss 0.0390
+2026-11-03 14:53:14,330 - INFO - main.py - train - 322 - epoch 12 step 355/375 global 4480 loss 0.1678
+2026-11-03 14:53:16,167 - INFO - main.py - train - 322 - epoch 12 step 365/375 global 4490 loss 0.0633
+2026-11-03 14:53:17,977 - INFO - main.py - train - 322 - epoch 12 step 375/375 global 4500 loss 0.1042
+2026-11-03 14:53:19,224 - INFO - main.py - evaluate - 212 - [dev] precision=0.8258 recall=0.8359 micro_f1=0.8308 sent_em=0.6278 (469/747)
+2026-11-03 14:53:19,224 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8511    0.7812    0.8147       256
+     HeriName     0.7898    0.7872    0.7885       611
+     Location     0.8670    0.8818    0.8744       584
+     Material     0.6842    0.7647    0.7222       102
+       Nation     0.7571    0.8548    0.8030        62
+ Organization     0.7590    0.8289    0.7925        76
+       Person     0.7946    0.9674    0.8725        92
+         Time     0.9116    0.8798    0.8955       258
+
+     micro-f1     0.8258    0.8359    0.8308      2041
+
+2026-11-03 14:53:19,226 - INFO - main.py - train - 361 - epoch 12 done, best dev f1=0.8326 @step 3690, elapsed 15.4 min
+2026-11-03 14:53:21,056 - INFO - main.py - train - 322 - epoch 13 step 10/375 global 4510 loss 0.0252
+2026-11-03 14:53:22,871 - INFO - main.py - train - 322 - epoch 13 step 20/375 global 4520 loss 0.0175
+2026-11-03 14:53:24,698 - INFO - main.py - train - 322 - epoch 13 step 30/375 global 4530 loss 0.1483
+2026-11-03 14:53:26,525 - INFO - main.py - train - 322 - epoch 13 step 40/375 global 4540 loss 0.0395
+2026-11-03 14:53:28,347 - INFO - main.py - train - 322 - epoch 13 step 50/375 global 4550 loss 0.0323
+2026-11-03 14:53:30,166 - INFO - main.py - train - 322 - epoch 13 step 60/375 global 4560 loss 0.1017
+2026-11-03 14:53:31,979 - INFO - main.py - train - 322 - epoch 13 step 70/375 global 4570 loss 0.0792
+2026-11-03 14:53:33,808 - INFO - main.py - train - 322 - epoch 13 step 80/375 global 4580 loss 0.1838
+2026-11-03 14:53:35,639 - INFO - main.py - train - 322 - epoch 13 step 90/375 global 4590 loss 0.1626
+2026-11-03 14:53:36,892 - INFO - main.py - evaluate - 212 - [dev] precision=0.7931 recall=0.8525 micro_f1=0.8217 sent_em=0.6145 (459/747)
+2026-11-03 14:53:36,892 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8214    0.8086    0.8150       256
+     HeriName     0.7434    0.8249    0.7820       611
+     Location     0.8650    0.8887    0.8767       584
+     Material     0.5786    0.7941    0.6694       102
+       Nation     0.7571    0.8548    0.8030        62
+ Organization     0.7386    0.8553    0.7927        76
+       Person     0.7542    0.9674    0.8476        92
+         Time     0.8952    0.8605    0.8775       258
+
+     micro-f1     0.7931    0.8525    0.8217      2041
+
+2026-11-03 14:53:38,705 - INFO - main.py - train - 322 - epoch 13 step 100/375 global 4600 loss 0.1831
+2026-11-03 14:53:40,522 - INFO - main.py - train - 322 - epoch 13 step 110/375 global 4610 loss 0.0559
+2026-11-03 14:53:42,331 - INFO - main.py - train - 322 - epoch 13 step 120/375 global 4620 loss 0.0436
+2026-11-03 14:53:44,177 - INFO - main.py - train - 322 - epoch 13 step 130/375 global 4630 loss 0.0821
+2026-11-03 14:53:46,013 - INFO - main.py - train - 322 - epoch 13 step 140/375 global 4640 loss 0.0498
+2026-11-03 14:53:47,856 - INFO - main.py - train - 322 - epoch 13 step 150/375 global 4650 loss 0.0821
+2026-11-03 14:53:49,674 - INFO - main.py - train - 322 - epoch 13 step 160/375 global 4660 loss 0.0969
+2026-11-03 14:53:51,504 - INFO - main.py - train - 322 - epoch 13 step 170/375 global 4670 loss 0.0898
+2026-11-03 14:53:53,346 - INFO - main.py - train - 322 - epoch 13 step 180/375 global 4680 loss 0.0910
+2026-11-03 14:53:54,598 - INFO - main.py - evaluate - 212 - [dev] precision=0.8084 recall=0.8393 micro_f1=0.8236 sent_em=0.6198 (463/747)
+2026-11-03 14:53:54,598 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8487    0.7891    0.8178       256
+     HeriName     0.7781    0.8036    0.7907       611
+     Location     0.8602    0.8853    0.8726       584
+     Material     0.6198    0.7353    0.6726       102
+       Nation     0.7639    0.8871    0.8209        62
+ Organization     0.6774    0.8289    0.7456        76
+       Person     0.7876    0.9674    0.8683        92
+         Time     0.8840    0.8566    0.8701       258
+
+     micro-f1     0.8084    0.8393    0.8236      2041
+
+2026-11-03 14:53:56,423 - INFO - main.py - train - 322 - epoch 13 step 190/375 global 4690 loss 0.0299
+2026-11-03 14:53:58,237 - INFO - main.py - train - 322 - epoch 13 step 200/375 global 4700 loss 0.3091
+2026-11-03 14:54:00,073 - INFO - main.py - train - 322 - epoch 13 step 210/375 global 4710 loss 0.0914
+2026-11-03 14:54:01,911 - INFO - main.py - train - 322 - epoch 13 step 220/375 global 4720 loss 0.0158
+2026-11-03 14:54:03,722 - INFO - main.py - train - 322 - epoch 13 step 230/375 global 4730 loss 0.0972
+2026-11-03 14:54:05,545 - INFO - main.py - train - 322 - epoch 13 step 240/375 global 4740 loss 0.1215
+2026-11-03 14:54:07,362 - INFO - main.py - train - 322 - epoch 13 step 250/375 global 4750 loss 0.0367
+2026-11-03 14:54:09,164 - INFO - main.py - train - 322 - epoch 13 step 260/375 global 4760 loss 0.0776
+2026-11-03 14:54:10,978 - INFO - main.py - train - 322 - epoch 13 step 270/375 global 4770 loss 0.1380
+2026-11-03 14:54:12,227 - INFO - main.py - evaluate - 212 - [dev] precision=0.8106 recall=0.8471 micro_f1=0.8285 sent_em=0.6238 (466/747)
+2026-11-03 14:54:12,227 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8327    0.8359    0.8343       256
+     HeriName     0.7908    0.7921    0.7915       611
+     Location     0.8557    0.8938    0.8744       584
+     Material     0.5970    0.7843    0.6780       102
+       Nation     0.7639    0.8871    0.8209        62
+ Organization     0.7436    0.7632    0.7532        76
+       Person     0.7521    0.9565    0.8421        92
+         Time     0.9012    0.8837    0.8924       258
+
+     micro-f1     0.8106    0.8471    0.8285      2041
+
+2026-11-03 14:54:14,065 - INFO - main.py - train - 322 - epoch 13 step 280/375 global 4780 loss 0.0662
+2026-11-03 14:54:15,897 - INFO - main.py - train - 322 - epoch 13 step 290/375 global 4790 loss 0.1070
+2026-11-03 14:54:17,718 - INFO - main.py - train - 322 - epoch 13 step 300/375 global 4800 loss 0.0208
+2026-11-03 14:54:19,527 - INFO - main.py - train - 322 - epoch 13 step 310/375 global 4810 loss 0.0787
+2026-11-03 14:54:21,344 - INFO - main.py - train - 322 - epoch 13 step 320/375 global 4820 loss 0.0198
+2026-11-03 14:54:23,173 - INFO - main.py - train - 322 - epoch 13 step 330/375 global 4830 loss 0.0613
+2026-11-03 14:54:25,017 - INFO - main.py - train - 322 - epoch 13 step 340/375 global 4840 loss 0.2492
+2026-11-03 14:54:26,849 - INFO - main.py - train - 322 - epoch 13 step 350/375 global 4850 loss 0.1475
+2026-11-03 14:54:28,666 - INFO - main.py - train - 322 - epoch 13 step 360/375 global 4860 loss 0.0597
+2026-11-03 14:54:29,920 - INFO - main.py - evaluate - 212 - [dev] precision=0.8137 recall=0.8476 micro_f1=0.8303 sent_em=0.6278 (469/747)
+2026-11-03 14:54:29,920 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8164    0.8164    0.8164       256
+     HeriName     0.7993    0.7954    0.7974       611
+     Location     0.8579    0.8887    0.8730       584
+     Material     0.6299    0.7843    0.6987       102
+       Nation     0.7432    0.8871    0.8088        62
+ Organization     0.7303    0.8553    0.7879        76
+       Person     0.7807    0.9674    0.8641        92
+         Time     0.8972    0.8798    0.8885       258
+
+     micro-f1     0.8137    0.8476    0.8303      2041
+
+2026-11-03 14:54:31,737 - INFO - main.py - train - 322 - epoch 13 step 370/375 global 4870 loss 0.0780
+2026-11-03 14:54:34,084 - INFO - main.py - evaluate - 212 - [dev] precision=0.8170 recall=0.8442 micro_f1=0.8304 sent_em=0.6332 (473/747)
+2026-11-03 14:54:34,084 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8247    0.8086    0.8166       256
+     HeriName     0.7848    0.7938    0.7893       611
+     Location     0.8704    0.8853    0.8778       584
+     Material     0.6378    0.7941    0.7074       102
+       Nation     0.7432    0.8871    0.8088        62
+ Organization     0.7778    0.8289    0.8025        76
+       Person     0.7876    0.9674    0.8683        92
+         Time     0.9004    0.8760    0.8880       258
+
+     micro-f1     0.8170    0.8442    0.8304      2041
+
+2026-11-03 14:54:34,086 - INFO - main.py - train - 361 - epoch 13 done, best dev f1=0.8326 @step 3690, elapsed 16.6 min
+2026-11-03 14:54:35,005 - INFO - main.py - train - 322 - epoch 14 step 5/375 global 4880 loss 0.0878
+2026-11-03 14:54:36,834 - INFO - main.py - train - 322 - epoch 14 step 15/375 global 4890 loss 0.0717
+2026-11-03 14:54:38,661 - INFO - main.py - train - 322 - epoch 14 step 25/375 global 4900 loss 0.0090
+2026-11-03 14:54:40,485 - INFO - main.py - train - 322 - epoch 14 step 35/375 global 4910 loss 0.0553
+2026-11-03 14:54:42,314 - INFO - main.py - train - 322 - epoch 14 step 45/375 global 4920 loss 0.0341
+2026-11-03 14:54:44,145 - INFO - main.py - train - 322 - epoch 14 step 55/375 global 4930 loss 0.0226
+2026-11-03 14:54:46,000 - INFO - main.py - train - 322 - epoch 14 step 65/375 global 4940 loss 0.0458
+2026-11-03 14:54:47,831 - INFO - main.py - train - 322 - epoch 14 step 75/375 global 4950 loss 0.1072
+2026-11-03 14:54:49,079 - INFO - main.py - evaluate - 212 - [dev] precision=0.8134 recall=0.8501 micro_f1=0.8313 sent_em=0.6238 (466/747)
+2026-11-03 14:54:49,080 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8548    0.8047    0.8290       256
+     HeriName     0.7690    0.8118    0.7898       611
+     Location     0.8735    0.8870    0.8802       584
+     Material     0.6231    0.7941    0.6983       102
+       Nation     0.7297    0.8710    0.7941        62
+ Organization     0.7875    0.8289    0.8077        76
+       Person     0.7807    0.9674    0.8641        92
+         Time     0.8906    0.8837    0.8872       258
+
+     micro-f1     0.8134    0.8501    0.8313      2041
+
+2026-11-03 14:54:50,910 - INFO - main.py - train - 322 - epoch 14 step 85/375 global 4960 loss 0.0673
+2026-11-03 14:54:52,754 - INFO - main.py - train - 322 - epoch 14 step 95/375 global 4970 loss 0.0681
+2026-11-03 14:54:54,605 - INFO - main.py - train - 322 - epoch 14 step 105/375 global 4980 loss 0.0582
+2026-11-03 14:54:56,440 - INFO - main.py - train - 322 - epoch 14 step 115/375 global 4990 loss 0.0091
+2026-11-03 14:54:58,251 - INFO - main.py - train - 322 - epoch 14 step 125/375 global 5000 loss 0.1055
+2026-11-03 14:55:00,116 - INFO - main.py - train - 322 - epoch 14 step 135/375 global 5010 loss 0.0184
+2026-11-03 14:55:02,021 - INFO - main.py - train - 322 - epoch 14 step 145/375 global 5020 loss 0.0320
+2026-11-03 14:55:03,917 - INFO - main.py - train - 322 - epoch 14 step 155/375 global 5030 loss 0.0138
+2026-11-03 14:55:05,778 - INFO - main.py - train - 322 - epoch 14 step 165/375 global 5040 loss 0.0124
+2026-11-03 14:55:07,051 - INFO - main.py - evaluate - 212 - [dev] precision=0.8134 recall=0.8476 micro_f1=0.8301 sent_em=0.6225 (465/747)
+2026-11-03 14:55:07,051 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8421    0.8125    0.8270       256
+     HeriName     0.7856    0.8036    0.7945       611
+     Location     0.8586    0.8938    0.8758       584
+     Material     0.6552    0.7451    0.6972       102
+       Nation     0.7500    0.8710    0.8060        62
+ Organization     0.7143    0.8553    0.7784        76
+       Person     0.7807    0.9674    0.8641        92
+         Time     0.8858    0.8721    0.8789       258
+
+     micro-f1     0.8134    0.8476    0.8301      2041
+
+2026-11-03 14:55:08,878 - INFO - main.py - train - 322 - epoch 14 step 175/375 global 5050 loss 0.0899
+2026-11-03 14:55:10,721 - INFO - main.py - train - 322 - epoch 14 step 185/375 global 5060 loss 0.0181
+2026-11-03 14:55:12,556 - INFO - main.py - train - 322 - epoch 14 step 195/375 global 5070 loss 0.0646
+2026-11-03 14:55:14,413 - INFO - main.py - train - 322 - epoch 14 step 205/375 global 5080 loss 0.1195
+2026-11-03 14:55:16,272 - INFO - main.py - train - 322 - epoch 14 step 215/375 global 5090 loss 0.1039
+2026-11-03 14:55:18,103 - INFO - main.py - train - 322 - epoch 14 step 225/375 global 5100 loss 0.0241
+2026-11-03 14:55:19,940 - INFO - main.py - train - 322 - epoch 14 step 235/375 global 5110 loss 0.0477
+2026-11-03 14:55:21,784 - INFO - main.py - train - 322 - epoch 14 step 245/375 global 5120 loss 0.0416
+2026-11-03 14:55:23,627 - INFO - main.py - train - 322 - epoch 14 step 255/375 global 5130 loss 0.0402
+2026-11-03 14:55:24,895 - INFO - main.py - evaluate - 212 - [dev] precision=0.8134 recall=0.8413 micro_f1=0.8271 sent_em=0.6171 (461/747)
+2026-11-03 14:55:24,895 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8313    0.7891    0.8096       256
+     HeriName     0.7941    0.7889    0.7915       611
+     Location     0.8595    0.8904    0.8747       584
+     Material     0.6504    0.7843    0.7111       102
+       Nation     0.7361    0.8548    0.7910        62
+ Organization     0.7065    0.8553    0.7738        76
+       Person     0.7807    0.9674    0.8641        92
+         Time     0.8863    0.8760    0.8811       258
+
+     micro-f1     0.8134    0.8413    0.8271      2041
+
+2026-11-03 14:55:26,743 - INFO - main.py - train - 322 - epoch 14 step 265/375 global 5140 loss 0.1517
+2026-11-03 14:55:28,584 - INFO - main.py - train - 322 - epoch 14 step 275/375 global 5150 loss 0.0251
+2026-11-03 14:55:30,423 - INFO - main.py - train - 322 - epoch 14 step 285/375 global 5160 loss 0.0894
+2026-11-03 14:55:32,245 - INFO - main.py - train - 322 - epoch 14 step 295/375 global 5170 loss 0.0642
+2026-11-03 14:55:34,085 - INFO - main.py - train - 322 - epoch 14 step 305/375 global 5180 loss 0.1557
+2026-11-03 14:55:35,917 - INFO - main.py - train - 322 - epoch 14 step 315/375 global 5190 loss 0.1179
+2026-11-03 14:55:37,763 - INFO - main.py - train - 322 - epoch 14 step 325/375 global 5200 loss 0.0612
+2026-11-03 14:55:39,583 - INFO - main.py - train - 322 - epoch 14 step 335/375 global 5210 loss 0.0751
+2026-11-03 14:55:41,426 - INFO - main.py - train - 322 - epoch 14 step 345/375 global 5220 loss 0.1025
+2026-11-03 14:55:42,699 - INFO - main.py - evaluate - 212 - [dev] precision=0.7966 recall=0.8462 micro_f1=0.8206 sent_em=0.6104 (456/747)
+2026-11-03 14:55:42,700 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8340    0.7852    0.8089       256
+     HeriName     0.7707    0.7921    0.7813       611
+     Location     0.8357    0.8973    0.8654       584
+     Material     0.6107    0.7843    0.6867       102
+       Nation     0.7368    0.9032    0.8116        62
+ Organization     0.6837    0.8816    0.7701        76
+       Person     0.7876    0.9674    0.8683        92
+         Time     0.8898    0.8760    0.8828       258
+
+     micro-f1     0.7966    0.8462    0.8206      2041
+
+2026-11-03 14:55:44,542 - INFO - main.py - train - 322 - epoch 14 step 355/375 global 5230 loss 0.0549
+2026-11-03 14:55:46,368 - INFO - main.py - train - 322 - epoch 14 step 365/375 global 5240 loss 0.1164
+2026-11-03 14:55:48,215 - INFO - main.py - train - 322 - epoch 14 step 375/375 global 5250 loss 0.0402
+2026-11-03 14:55:49,490 - INFO - main.py - evaluate - 212 - [dev] precision=0.8132 recall=0.8364 micro_f1=0.8246 sent_em=0.6198 (463/747)
+2026-11-03 14:55:49,491 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8546    0.7578    0.8033       256
+     HeriName     0.7870    0.7921    0.7896       611
+     Location     0.8522    0.8887    0.8701       584
+     Material     0.6190    0.7647    0.6842       102
+       Nation     0.7260    0.8548    0.7852        62
+ Organization     0.7586    0.8684    0.8098        76
+       Person     0.7876    0.9674    0.8683        92
+         Time     0.8996    0.8682    0.8836       258
+
+     micro-f1     0.8132    0.8364    0.8246      2041
+
+2026-11-03 14:55:49,492 - INFO - main.py - train - 361 - epoch 14 done, best dev f1=0.8326 @step 3690, elapsed 17.9 min
+2026-11-03 14:55:51,330 - INFO - main.py - train - 322 - epoch 15 step 10/375 global 5260 loss 0.0098
+2026-11-03 14:55:53,187 - INFO - main.py - train - 322 - epoch 15 step 20/375 global 5270 loss 0.0476
+2026-11-03 14:55:55,057 - INFO - main.py - train - 322 - epoch 15 step 30/375 global 5280 loss 0.0414
+2026-11-03 14:55:56,886 - INFO - main.py - train - 322 - epoch 15 step 40/375 global 5290 loss 0.0542
+2026-11-03 14:55:58,749 - INFO - main.py - train - 322 - epoch 15 step 50/375 global 5300 loss 0.0103
+2026-11-03 14:56:00,601 - INFO - main.py - train - 322 - epoch 15 step 60/375 global 5310 loss 0.0749
+2026-11-03 14:56:01,872 - INFO - main.py - evaluate - 212 - [dev] precision=0.8114 recall=0.8349 micro_f1=0.8230 sent_em=0.6145 (459/747)
+2026-11-03 14:56:01,873 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8622    0.7578    0.8067       256
+     HeriName     0.7673    0.7987    0.7827       611
+     Location     0.8510    0.8801    0.8653       584
+     Material     0.6724    0.7647    0.7156       102
+       Nation     0.7162    0.8548    0.7794        62
+ Organization     0.7683    0.8289    0.7975        76
+       Person     0.7857    0.9565    0.8627        92
+         Time     0.9004    0.8760    0.8880       258
+
+     micro-f1     0.8114    0.8349    0.8230      2041
+
+2026-11-03 14:56:03,711 - INFO - main.py - train - 322 - epoch 15 step 70/375 global 5320 loss 0.0161
+2026-11-03 14:56:05,539 - INFO - main.py - train - 322 - epoch 15 step 80/375 global 5330 loss 0.0144
+2026-11-03 14:56:07,375 - INFO - main.py - train - 322 - epoch 15 step 90/375 global 5340 loss 0.0557
+2026-11-03 14:56:09,207 - INFO - main.py - train - 322 - epoch 15 step 100/375 global 5350 loss 0.0153
+2026-11-03 14:56:11,028 - INFO - main.py - train - 322 - epoch 15 step 110/375 global 5360 loss 0.0104
+2026-11-03 14:56:12,846 - INFO - main.py - train - 322 - epoch 15 step 120/375 global 5370 loss 0.1482
+2026-11-03 14:56:14,682 - INFO - main.py - train - 322 - epoch 15 step 130/375 global 5380 loss 0.0117
+2026-11-03 14:56:16,528 - INFO - main.py - train - 322 - epoch 15 step 140/375 global 5390 loss 0.0058
+2026-11-03 14:56:18,358 - INFO - main.py - train - 322 - epoch 15 step 150/375 global 5400 loss 0.0182
+2026-11-03 14:56:19,615 - INFO - main.py - evaluate - 212 - [dev] precision=0.8158 recall=0.8373 micro_f1=0.8264 sent_em=0.6158 (460/747)
+2026-11-03 14:56:19,615 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8185    0.7930    0.8056       256
+     HeriName     0.8094    0.7856    0.7973       611
+     Location     0.8517    0.8853    0.8682       584
+     Material     0.5954    0.7647    0.6695       102
+       Nation     0.7910    0.8548    0.8217        62
+ Organization     0.7442    0.8421    0.7901        76
+       Person     0.7946    0.9674    0.8725        92
+         Time     0.8964    0.8721    0.8841       258
+
+     micro-f1     0.8158    0.8373    0.8264      2041
+
+2026-11-03 14:56:21,443 - INFO - main.py - train - 322 - epoch 15 step 160/375 global 5410 loss 0.0357
+2026-11-03 14:56:23,269 - INFO - main.py - train - 322 - epoch 15 step 170/375 global 5420 loss 0.1088
+2026-11-03 14:56:25,116 - INFO - main.py - train - 322 - epoch 15 step 180/375 global 5430 loss 0.0083
+2026-11-03 14:56:26,946 - INFO - main.py - train - 322 - epoch 15 step 190/375 global 5440 loss 0.0937
+2026-11-03 14:56:28,770 - INFO - main.py - train - 322 - epoch 15 step 200/375 global 5450 loss 0.1077
+2026-11-03 14:56:30,594 - INFO - main.py - train - 322 - epoch 15 step 210/375 global 5460 loss 0.0306
+2026-11-03 14:56:32,416 - INFO - main.py - train - 322 - epoch 15 step 220/375 global 5470 loss 0.0144
+2026-11-03 14:56:34,252 - INFO - main.py - train - 322 - epoch 15 step 230/375 global 5480 loss 0.0099
+2026-11-03 14:56:36,077 - INFO - main.py - train - 322 - epoch 15 step 240/375 global 5490 loss 0.0448
+2026-11-03 14:56:37,342 - INFO - main.py - evaluate - 212 - [dev] precision=0.8213 recall=0.8310 micro_f1=0.8261 sent_em=0.6158 (460/747)
+2026-11-03 14:56:37,342 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8368    0.7812    0.8081       256
+     HeriName     0.7841    0.7725    0.7782       611
+     Location     0.8668    0.8801    0.8734       584
+     Material     0.6696    0.7549    0.7097       102
+       Nation     0.7465    0.8548    0.7970        62
+ Organization     0.7500    0.8684    0.8049        76
+       Person     0.7946    0.9674    0.8725        92
+         Time     0.9184    0.8721    0.8946       258
+
+     micro-f1     0.8213    0.8310    0.8261      2041
+
+2026-11-03 14:56:39,194 - INFO - main.py - train - 322 - epoch 15 step 250/375 global 5500 loss 0.0327
+2026-11-03 14:56:41,031 - INFO - main.py - train - 322 - epoch 15 step 260/375 global 5510 loss 0.0606
+2026-11-03 14:56:42,877 - INFO - main.py - train - 322 - epoch 15 step 270/375 global 5520 loss 0.0240
+2026-11-03 14:56:44,729 - INFO - main.py - train - 322 - epoch 15 step 280/375 global 5530 loss 0.0125
+2026-11-03 14:56:46,574 - INFO - main.py - train - 322 - epoch 15 step 290/375 global 5540 loss 0.0050
+2026-11-03 14:56:48,391 - INFO - main.py - train - 322 - epoch 15 step 300/375 global 5550 loss 0.1223
+2026-11-03 14:56:50,227 - INFO - main.py - train - 322 - epoch 15 step 310/375 global 5560 loss 0.0343
+2026-11-03 14:56:52,063 - INFO - main.py - train - 322 - epoch 15 step 320/375 global 5570 loss 0.0044
+2026-11-03 14:56:53,912 - INFO - main.py - train - 322 - epoch 15 step 330/375 global 5580 loss 0.1043
+2026-11-03 14:56:55,182 - INFO - main.py - evaluate - 212 - [dev] precision=0.8037 recall=0.8408 micro_f1=0.8218 sent_em=0.6104 (456/747)
+2026-11-03 14:56:55,182 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8230    0.7812    0.8016       256
+     HeriName     0.7473    0.7938    0.7698       611
+     Location     0.8567    0.8904    0.8732       584
+     Material     0.6667    0.7647    0.7123       102
+       Nation     0.7536    0.8387    0.7939        62
+ Organization     0.7765    0.8684    0.8199        76
+       Person     0.7946    0.9674    0.8725        92
+         Time     0.8933    0.8760    0.8845       258
+
+     micro-f1     0.8037    0.8408    0.8218      2041
+
+2026-11-03 14:56:57,002 - INFO - main.py - train - 322 - epoch 15 step 340/375 global 5590 loss 0.0565
+2026-11-03 14:56:58,838 - INFO - main.py - train - 322 - epoch 15 step 350/375 global 5600 loss 0.1304
+2026-11-03 14:57:00,673 - INFO - main.py - train - 322 - epoch 15 step 360/375 global 5610 loss 0.0087
+2026-11-03 14:57:02,515 - INFO - main.py - train - 322 - epoch 15 step 370/375 global 5620 loss 0.0353
+2026-11-03 14:57:04,693 - INFO - main.py - evaluate - 212 - [dev] precision=0.8028 recall=0.8398 micro_f1=0.8209 sent_em=0.6091 (455/747)
+2026-11-03 14:57:04,694 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8238    0.7852    0.8040       256
+     HeriName     0.7477    0.7905    0.7685       611
+     Location     0.8631    0.8853    0.8740       584
+     Material     0.6341    0.7647    0.6933       102
+       Nation     0.7429    0.8387    0.7879        62
+ Organization     0.7738    0.8553    0.8125        76
+       Person     0.7946    0.9674    0.8725        92
+         Time     0.8911    0.8876    0.8893       258
+
+     micro-f1     0.8028    0.8398    0.8209      2041
+
+2026-11-03 14:57:04,695 - INFO - main.py - train - 361 - epoch 15 done, best dev f1=0.8326 @step 3690, elapsed 19.1 min
+2026-11-03 14:57:05,613 - INFO - main.py - train - 322 - epoch 16 step 5/375 global 5630 loss 0.0034
+2026-11-03 14:57:07,453 - INFO - main.py - train - 322 - epoch 16 step 15/375 global 5640 loss 0.1110
+2026-11-03 14:57:09,283 - INFO - main.py - train - 322 - epoch 16 step 25/375 global 5650 loss 0.0756
+2026-11-03 14:57:11,109 - INFO - main.py - train - 322 - epoch 16 step 35/375 global 5660 loss 0.0796
+2026-11-03 14:57:12,941 - INFO - main.py - train - 322 - epoch 16 step 45/375 global 5670 loss 0.0228
+2026-11-03 14:57:14,206 - INFO - main.py - evaluate - 212 - [dev] precision=0.8091 recall=0.8388 micro_f1=0.8237 sent_em=0.6158 (460/747)
+2026-11-03 14:57:14,206 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8547    0.7812    0.8163       256
+     HeriName     0.7611    0.7823    0.7716       611
+     Location     0.8508    0.8887    0.8693       584
+     Material     0.6446    0.7647    0.6996       102
+       Nation     0.7647    0.8387    0.8000        62
+ Organization     0.7765    0.8684    0.8199        76
+       Person     0.7946    0.9674    0.8725        92
+         Time     0.8915    0.8915    0.8915       258
+
+     micro-f1     0.8091    0.8388    0.8237      2041
+
+2026-11-03 14:57:16,055 - INFO - main.py - train - 322 - epoch 16 step 55/375 global 5680 loss 0.0105
+2026-11-03 14:57:17,893 - INFO - main.py - train - 322 - epoch 16 step 65/375 global 5690 loss 0.0060
+2026-11-03 14:57:19,718 - INFO - main.py - train - 322 - epoch 16 step 75/375 global 5700 loss 0.0051
+2026-11-03 14:57:21,553 - INFO - main.py - train - 322 - epoch 16 step 85/375 global 5710 loss 0.0222
+2026-11-03 14:57:23,391 - INFO - main.py - train - 322 - epoch 16 step 95/375 global 5720 loss 0.0978
+2026-11-03 14:57:25,236 - INFO - main.py - train - 322 - epoch 16 step 105/375 global 5730 loss 0.0333
+2026-11-03 14:57:27,063 - INFO - main.py - train - 322 - epoch 16 step 115/375 global 5740 loss 0.0636
+2026-11-03 14:57:28,893 - INFO - main.py - train - 322 - epoch 16 step 125/375 global 5750 loss 0.0234
+2026-11-03 14:57:30,713 - INFO - main.py - train - 322 - epoch 16 step 135/375 global 5760 loss 0.0236
+2026-11-03 14:57:31,967 - INFO - main.py - evaluate - 212 - [dev] precision=0.8042 recall=0.8471 micro_f1=0.8251 sent_em=0.6145 (459/747)
+2026-11-03 14:57:31,967 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8388    0.7930    0.8153       256
+     HeriName     0.7573    0.8020    0.7790       611
+     Location     0.8474    0.8938    0.8700       584
+     Material     0.6583    0.7745    0.7117       102
+       Nation     0.7361    0.8548    0.7910        62
+ Organization     0.7416    0.8684    0.8000        76
+       Person     0.7946    0.9674    0.8725        92
+         Time     0.9008    0.8798    0.8902       258
+
+     micro-f1     0.8042    0.8471    0.8251      2041
+
+2026-11-03 14:57:33,798 - INFO - main.py - train - 322 - epoch 16 step 145/375 global 5770 loss 0.0681
+2026-11-03 14:57:35,630 - INFO - main.py - train - 322 - epoch 16 step 155/375 global 5780 loss 0.0244
+2026-11-03 14:57:37,483 - INFO - main.py - train - 322 - epoch 16 step 165/375 global 5790 loss 0.1049
+2026-11-03 14:57:39,318 - INFO - main.py - train - 322 - epoch 16 step 175/375 global 5800 loss 0.0124
+2026-11-03 14:57:41,145 - INFO - main.py - train - 322 - epoch 16 step 185/375 global 5810 loss 0.0092
+2026-11-03 14:57:42,983 - INFO - main.py - train - 322 - epoch 16 step 195/375 global 5820 loss 0.0082
+2026-11-03 14:57:44,798 - INFO - main.py - train - 322 - epoch 16 step 205/375 global 5830 loss 0.0236
+2026-11-03 14:57:46,624 - INFO - main.py - train - 322 - epoch 16 step 215/375 global 5840 loss 0.0828
+2026-11-03 14:57:48,443 - INFO - main.py - train - 322 - epoch 16 step 225/375 global 5850 loss 0.0090
+2026-11-03 14:57:49,688 - INFO - main.py - evaluate - 212 - [dev] precision=0.8131 recall=0.8417 micro_f1=0.8272 sent_em=0.6238 (466/747)
+2026-11-03 14:57:49,688 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8622    0.7578    0.8067       256
+     HeriName     0.7637    0.7987    0.7808       611
+     Location     0.8490    0.8955    0.8717       584
+     Material     0.6783    0.7647    0.7189       102
+       Nation     0.7500    0.8710    0.8060        62
+ Organization     0.7831    0.8553    0.8176        76
+       Person     0.7946    0.9674    0.8725        92
+         Time     0.9044    0.8798    0.8919       258
+
+     micro-f1     0.8131    0.8417    0.8272      2041
+
+2026-11-03 14:57:51,553 - INFO - main.py - train - 322 - epoch 16 step 235/375 global 5860 loss 0.0441
+2026-11-03 14:57:53,395 - INFO - main.py - train - 322 - epoch 16 step 245/375 global 5870 loss 0.0374
+2026-11-03 14:57:55,241 - INFO - main.py - train - 322 - epoch 16 step 255/375 global 5880 loss 0.0889
+2026-11-03 14:57:57,053 - INFO - main.py - train - 322 - epoch 16 step 265/375 global 5890 loss 0.0314
+2026-11-03 14:57:58,880 - INFO - main.py - train - 322 - epoch 16 step 275/375 global 5900 loss 0.0470
+2026-11-03 14:58:00,876 - INFO - main.py - train - 322 - epoch 16 step 285/375 global 5910 loss 0.0316
+2026-11-03 14:58:02,705 - INFO - main.py - train - 322 - epoch 16 step 295/375 global 5920 loss 0.0574
+2026-11-03 14:58:04,521 - INFO - main.py - train - 322 - epoch 16 step 305/375 global 5930 loss 0.0089
+2026-11-03 14:58:06,332 - INFO - main.py - train - 322 - epoch 16 step 315/375 global 5940 loss 0.0072
+2026-11-03 14:58:07,584 - INFO - main.py - evaluate - 212 - [dev] precision=0.8155 recall=0.8378 micro_f1=0.8265 sent_em=0.6238 (466/747)
+2026-11-03 14:58:07,584 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8515    0.7617    0.8041       256
+     HeriName     0.7799    0.7889    0.7844       611
+     Location     0.8553    0.8904    0.8725       584
+     Material     0.6555    0.7647    0.7059       102
+       Nation     0.7397    0.8710    0.8000        62
+ Organization     0.8250    0.8684    0.8462        76
+       Person     0.7876    0.9674    0.8683        92
+         Time     0.8794    0.8760    0.8777       258
+
+     micro-f1     0.8155    0.8378    0.8265      2041
+
+2026-11-03 14:58:09,417 - INFO - main.py - train - 322 - epoch 16 step 325/375 global 5950 loss 0.0757
+2026-11-03 14:58:11,231 - INFO - main.py - train - 322 - epoch 16 step 335/375 global 5960 loss 0.0064
+2026-11-03 14:58:13,067 - INFO - main.py - train - 322 - epoch 16 step 345/375 global 5970 loss 0.0160
+2026-11-03 14:58:14,898 - INFO - main.py - train - 322 - epoch 16 step 355/375 global 5980 loss 0.0423
+2026-11-03 14:58:16,713 - INFO - main.py - train - 322 - epoch 16 step 365/375 global 5990 loss 0.0246
+2026-11-03 14:58:18,521 - INFO - main.py - train - 322 - epoch 16 step 375/375 global 6000 loss 0.0479
+2026-11-03 14:58:19,774 - INFO - main.py - evaluate - 212 - [dev] precision=0.8127 recall=0.8398 micro_f1=0.8260 sent_em=0.6225 (465/747)
+2026-11-03 14:58:19,774 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8122    0.7773    0.7944       256
+     HeriName     0.7854    0.7905    0.7879       611
+     Location     0.8562    0.8870    0.8713       584
+     Material     0.6364    0.7549    0.6906       102
+       Nation     0.7397    0.8710    0.8000        62
+ Organization     0.8148    0.8684    0.8408        76
+       Person     0.7876    0.9674    0.8683        92
+         Time     0.8906    0.8837    0.8872       258
+
+     micro-f1     0.8127    0.8398    0.8260      2041
+
+2026-11-03 14:58:19,776 - INFO - main.py - train - 361 - epoch 16 done, best dev f1=0.8326 @step 3690, elapsed 20.4 min
+2026-11-03 14:58:21,597 - INFO - main.py - train - 322 - epoch 17 step 10/375 global 6010 loss 0.0118
+2026-11-03 14:58:23,437 - INFO - main.py - train - 322 - epoch 17 step 20/375 global 6020 loss 0.0579
+2026-11-03 14:58:25,275 - INFO - main.py - train - 322 - epoch 17 step 30/375 global 6030 loss 0.0456
+2026-11-03 14:58:26,531 - INFO - main.py - evaluate - 212 - [dev] precision=0.8094 recall=0.8466 micro_f1=0.8276 sent_em=0.6225 (465/747)
+2026-11-03 14:58:26,531 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8452    0.7891    0.8162       256
+     HeriName     0.7735    0.7938    0.7835       611
+     Location     0.8500    0.9024    0.8754       584
+     Material     0.6160    0.7549    0.6784       102
+       Nation     0.7333    0.8871    0.8029        62
+ Organization     0.8025    0.8553    0.8280        76
+       Person     0.7876    0.9674    0.8683        92
+         Time     0.8941    0.8837    0.8889       258
+
+     micro-f1     0.8094    0.8466    0.8276      2041
+
+2026-11-03 14:58:28,351 - INFO - main.py - train - 322 - epoch 17 step 40/375 global 6040 loss 0.0042
+2026-11-03 14:58:30,162 - INFO - main.py - train - 322 - epoch 17 step 50/375 global 6050 loss 0.0296
+2026-11-03 14:58:31,981 - INFO - main.py - train - 322 - epoch 17 step 60/375 global 6060 loss 0.0695
+2026-11-03 14:58:33,802 - INFO - main.py - train - 322 - epoch 17 step 70/375 global 6070 loss 0.0122
+2026-11-03 14:58:35,629 - INFO - main.py - train - 322 - epoch 17 step 80/375 global 6080 loss 0.0201
+2026-11-03 14:58:37,459 - INFO - main.py - train - 322 - epoch 17 step 90/375 global 6090 loss 0.0093
+2026-11-03 14:58:39,292 - INFO - main.py - train - 322 - epoch 17 step 100/375 global 6100 loss 0.1016
+2026-11-03 14:58:41,115 - INFO - main.py - train - 322 - epoch 17 step 110/375 global 6110 loss 0.0233
+2026-11-03 14:58:42,943 - INFO - main.py - train - 322 - epoch 17 step 120/375 global 6120 loss 0.0041
+2026-11-03 14:58:44,191 - INFO - main.py - evaluate - 212 - [dev] precision=0.8109 recall=0.8466 micro_f1=0.8284 sent_em=0.6225 (465/747)
+2026-11-03 14:58:44,191 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8361    0.7969    0.8160       256
+     HeriName     0.7744    0.8036    0.7888       611
+     Location     0.8567    0.8904    0.8732       584
+     Material     0.6387    0.7451    0.6878       102
+       Nation     0.7568    0.9032    0.8235        62
+ Organization     0.7356    0.8421    0.7853        76
+       Person     0.7946    0.9674    0.8725        92
+         Time     0.8976    0.8837    0.8906       258
+
+     micro-f1     0.8109    0.8466    0.8284      2041
+
+2026-11-03 14:58:46,019 - INFO - main.py - train - 322 - epoch 17 step 130/375 global 6130 loss 0.0115
+2026-11-03 14:58:47,823 - INFO - main.py - train - 322 - epoch 17 step 140/375 global 6140 loss 0.0656
+2026-11-03 14:58:49,626 - INFO - main.py - train - 322 - epoch 17 step 150/375 global 6150 loss 0.0556
+2026-11-03 14:58:51,442 - INFO - main.py - train - 322 - epoch 17 step 160/375 global 6160 loss 0.0292
+2026-11-03 14:58:53,293 - INFO - main.py - train - 322 - epoch 17 step 170/375 global 6170 loss 0.0415
+2026-11-03 14:58:55,133 - INFO - main.py - train - 322 - epoch 17 step 180/375 global 6180 loss 0.0045
+2026-11-03 14:58:56,950 - INFO - main.py - train - 322 - epoch 17 step 190/375 global 6190 loss 0.0053
+2026-11-03 14:58:58,761 - INFO - main.py - train - 322 - epoch 17 step 200/375 global 6200 loss 0.0295
+2026-11-03 14:59:00,566 - INFO - main.py - train - 322 - epoch 17 step 210/375 global 6210 loss 0.0048
+2026-11-03 14:59:01,827 - INFO - main.py - evaluate - 212 - [dev] precision=0.8259 recall=0.8388 micro_f1=0.8323 sent_em=0.6305 (471/747)
+2026-11-03 14:59:01,827 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8571    0.7734    0.8131       256
+     HeriName     0.7960    0.7856    0.7908       611
+     Location     0.8657    0.8938    0.8795       584
+     Material     0.6875    0.7549    0.7196       102
+       Nation     0.7746    0.8871    0.8271        62
+ Organization     0.7303    0.8553    0.7879        76
+       Person     0.7928    0.9565    0.8670        92
+         Time     0.8972    0.8798    0.8885       258
+
+     micro-f1     0.8259    0.8388    0.8323      2041
+
+2026-11-03 14:59:03,644 - INFO - main.py - train - 322 - epoch 17 step 220/375 global 6220 loss 0.0071
+2026-11-03 14:59:05,451 - INFO - main.py - train - 322 - epoch 17 step 230/375 global 6230 loss 0.0119
+2026-11-03 14:59:07,272 - INFO - main.py - train - 322 - epoch 17 step 240/375 global 6240 loss 0.0052
+2026-11-03 14:59:09,098 - INFO - main.py - train - 322 - epoch 17 step 250/375 global 6250 loss 0.0066
+2026-11-03 14:59:10,910 - INFO - main.py - train - 322 - epoch 17 step 260/375 global 6260 loss 0.0447
+2026-11-03 14:59:12,746 - INFO - main.py - train - 322 - epoch 17 step 270/375 global 6270 loss 0.0399
+2026-11-03 14:59:14,580 - INFO - main.py - train - 322 - epoch 17 step 280/375 global 6280 loss 0.0490
+2026-11-03 14:59:16,425 - INFO - main.py - train - 322 - epoch 17 step 290/375 global 6290 loss 0.0061
+2026-11-03 14:59:18,263 - INFO - main.py - train - 322 - epoch 17 step 300/375 global 6300 loss 0.0285
+2026-11-03 14:59:19,517 - INFO - main.py - evaluate - 212 - [dev] precision=0.8048 recall=0.8486 micro_f1=0.8261 sent_em=0.6238 (466/747)
+2026-11-03 14:59:19,517 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8226    0.7969    0.8095       256
+     HeriName     0.7635    0.8085    0.7854       611
+     Location     0.8607    0.8887    0.8745       584
+     Material     0.6160    0.7549    0.6784       102
+       Nation     0.7606    0.8710    0.8120        62
+ Organization     0.7416    0.8684    0.8000        76
+       Person     0.7946    0.9674    0.8725        92
+         Time     0.8911    0.8876    0.8893       258
+
+     micro-f1     0.8048    0.8486    0.8261      2041
+
+2026-11-03 14:59:21,350 - INFO - main.py - train - 322 - epoch 17 step 310/375 global 6310 loss 0.0502
+2026-11-03 14:59:23,186 - INFO - main.py - train - 322 - epoch 17 step 320/375 global 6320 loss 0.0216
+2026-11-03 14:59:25,037 - INFO - main.py - train - 322 - epoch 17 step 330/375 global 6330 loss 0.0341
+2026-11-03 14:59:26,873 - INFO - main.py - train - 322 - epoch 17 step 340/375 global 6340 loss 0.0130
+2026-11-03 14:59:28,694 - INFO - main.py - train - 322 - epoch 17 step 350/375 global 6350 loss 0.0795
+2026-11-03 14:59:30,515 - INFO - main.py - train - 322 - epoch 17 step 360/375 global 6360 loss 0.0079
+2026-11-03 14:59:32,343 - INFO - main.py - train - 322 - epoch 17 step 370/375 global 6370 loss 0.0132
+2026-11-03 14:59:34,515 - INFO - main.py - evaluate - 212 - [dev] precision=0.8189 recall=0.8442 micro_f1=0.8314 sent_em=0.6265 (468/747)
+2026-11-03 14:59:34,515 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8504    0.7773    0.8122       256
+     HeriName     0.7727    0.8069    0.7894       611
+     Location     0.8737    0.8887    0.8812       584
+     Material     0.6525    0.7549    0.7000       102
+       Nation     0.7746    0.8871    0.8271        62
+ Organization     0.7765    0.8684    0.8199        76
+       Person     0.7928    0.9565    0.8670        92
+         Time     0.8933    0.8760    0.8845       258
+
+     micro-f1     0.8189    0.8442    0.8314      2041
+
+2026-11-03 14:59:34,517 - INFO - main.py - train - 361 - epoch 17 done, best dev f1=0.8326 @step 3690, elapsed 21.6 min
+2026-11-03 14:59:35,441 - INFO - main.py - train - 322 - epoch 18 step 5/375 global 6380 loss 0.0032
+2026-11-03 14:59:37,276 - INFO - main.py - train - 322 - epoch 18 step 15/375 global 6390 loss 0.0075
+2026-11-03 14:59:38,542 - INFO - main.py - evaluate - 212 - [dev] precision=0.8187 recall=0.8432 micro_f1=0.8308 sent_em=0.6278 (469/747)
+2026-11-03 14:59:38,542 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8468    0.7773    0.8106       256
+     HeriName     0.7720    0.8036    0.7875       611
+     Location     0.8737    0.8887    0.8812       584
+     Material     0.6581    0.7549    0.7032       102
+       Nation     0.7639    0.8871    0.8209        62
+ Organization     0.7765    0.8684    0.8199        76
+       Person     0.7928    0.9565    0.8670        92
+         Time     0.8968    0.8760    0.8863       258
+
+     micro-f1     0.8187    0.8432    0.8308      2041
+
+2026-11-03 14:59:40,380 - INFO - main.py - train - 322 - epoch 18 step 25/375 global 6400 loss 0.0709
+2026-11-03 14:59:42,205 - INFO - main.py - train - 322 - epoch 18 step 35/375 global 6410 loss 0.0115
+2026-11-03 14:59:44,032 - INFO - main.py - train - 322 - epoch 18 step 45/375 global 6420 loss 0.0081
+2026-11-03 14:59:45,871 - INFO - main.py - train - 322 - epoch 18 step 55/375 global 6430 loss 0.0148
+2026-11-03 14:59:47,707 - INFO - main.py - train - 322 - epoch 18 step 65/375 global 6440 loss 0.0375
+2026-11-03 14:59:49,700 - INFO - main.py - train - 322 - epoch 18 step 75/375 global 6450 loss 0.0194
+2026-11-03 14:59:51,511 - INFO - main.py - train - 322 - epoch 18 step 85/375 global 6460 loss 0.0046
+2026-11-03 14:59:53,353 - INFO - main.py - train - 322 - epoch 18 step 95/375 global 6470 loss 0.0201
+2026-11-03 14:59:55,207 - INFO - main.py - train - 322 - epoch 18 step 105/375 global 6480 loss 0.0061
+2026-11-03 14:59:56,489 - INFO - main.py - evaluate - 212 - [dev] precision=0.8098 recall=0.8491 micro_f1=0.8290 sent_em=0.6212 (464/747)
+2026-11-03 14:59:56,490 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8584    0.7812    0.8180       256
+     HeriName     0.7554    0.8085    0.7810       611
+     Location     0.8628    0.8938    0.8780       584
+     Material     0.6423    0.7745    0.7022       102
+       Nation     0.7568    0.9032    0.8235        62
+ Organization     0.7882    0.8816    0.8323        76
+       Person     0.7876    0.9674    0.8683        92
+         Time     0.8933    0.8760    0.8845       258
+
+     micro-f1     0.8098    0.8491    0.8290      2041
+
+2026-11-03 14:59:58,333 - INFO - main.py - train - 322 - epoch 18 step 115/375 global 6490 loss 0.0262
+2026-11-03 15:00:00,205 - INFO - main.py - train - 322 - epoch 18 step 125/375 global 6500 loss 0.0034
+2026-11-03 15:00:02,089 - INFO - main.py - train - 322 - epoch 18 step 135/375 global 6510 loss 0.0050
+2026-11-03 15:00:03,962 - INFO - main.py - train - 322 - epoch 18 step 145/375 global 6520 loss 0.0325
+2026-11-03 15:00:05,797 - INFO - main.py - train - 322 - epoch 18 step 155/375 global 6530 loss 0.0042
+2026-11-03 15:00:07,657 - INFO - main.py - train - 322 - epoch 18 step 165/375 global 6540 loss 0.0706
+2026-11-03 15:00:09,479 - INFO - main.py - train - 322 - epoch 18 step 175/375 global 6550 loss 0.0210
+2026-11-03 15:00:11,302 - INFO - main.py - train - 322 - epoch 18 step 185/375 global 6560 loss 0.0029
+2026-11-03 15:00:13,136 - INFO - main.py - train - 322 - epoch 18 step 195/375 global 6570 loss 0.0747
+2026-11-03 15:00:14,397 - INFO - main.py - evaluate - 212 - [dev] precision=0.8144 recall=0.8408 micro_f1=0.8274 sent_em=0.6252 (467/747)
+2026-11-03 15:00:14,397 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8478    0.7617    0.8025       256
+     HeriName     0.7742    0.7971    0.7855       611
+     Location     0.8652    0.8904    0.8776       584
+     Material     0.6270    0.7745    0.6930       102
+       Nation     0.7297    0.8710    0.7941        62
+ Organization     0.7857    0.8684    0.8250        76
+       Person     0.7946    0.9674    0.8725        92
+         Time     0.9004    0.8760    0.8880       258
+
+     micro-f1     0.8144    0.8408    0.8274      2041
+
+2026-11-03 15:00:16,223 - INFO - main.py - train - 322 - epoch 18 step 205/375 global 6580 loss 0.0128
+2026-11-03 15:00:18,054 - INFO - main.py - train - 322 - epoch 18 step 215/375 global 6590 loss 0.0236
+2026-11-03 15:00:19,892 - INFO - main.py - train - 322 - epoch 18 step 225/375 global 6600 loss 0.0159
+2026-11-03 15:00:21,726 - INFO - main.py - train - 322 - epoch 18 step 235/375 global 6610 loss 0.0033
+2026-11-03 15:00:23,547 - INFO - main.py - train - 322 - epoch 18 step 245/375 global 6620 loss 0.0048
+2026-11-03 15:00:25,372 - INFO - main.py - train - 322 - epoch 18 step 255/375 global 6630 loss 0.0655
+2026-11-03 15:00:27,203 - INFO - main.py - train - 322 - epoch 18 step 265/375 global 6640 loss 0.0140
+2026-11-03 15:00:29,023 - INFO - main.py - train - 322 - epoch 18 step 275/375 global 6650 loss 0.0152
+2026-11-03 15:00:30,839 - INFO - main.py - train - 322 - epoch 18 step 285/375 global 6660 loss 0.0032
+2026-11-03 15:00:32,086 - INFO - main.py - evaluate - 212 - [dev] precision=0.8146 recall=0.8417 micro_f1=0.8280 sent_em=0.6265 (468/747)
+2026-11-03 15:00:32,086 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8468    0.7773    0.8106       256
+     HeriName     0.7767    0.7971    0.7868       611
+     Location     0.8648    0.8870    0.8757       584
+     Material     0.6400    0.7843    0.7048       102
+       Nation     0.7397    0.8710    0.8000        62
+ Organization     0.7738    0.8553    0.8125        76
+       Person     0.7946    0.9674    0.8725        92
+         Time     0.8898    0.8760    0.8828       258
+
+     micro-f1     0.8146    0.8417    0.8280      2041
+
+2026-11-03 15:00:33,892 - INFO - main.py - train - 322 - epoch 18 step 295/375 global 6670 loss 0.0054
+2026-11-03 15:00:35,690 - INFO - main.py - train - 322 - epoch 18 step 305/375 global 6680 loss 0.0042
+2026-11-03 15:00:37,512 - INFO - main.py - train - 322 - epoch 18 step 315/375 global 6690 loss 0.0300
+2026-11-03 15:00:39,319 - INFO - main.py - train - 322 - epoch 18 step 325/375 global 6700 loss 0.0018
+2026-11-03 15:00:41,131 - INFO - main.py - train - 322 - epoch 18 step 335/375 global 6710 loss 0.0274
+2026-11-03 15:00:42,953 - INFO - main.py - train - 322 - epoch 18 step 345/375 global 6720 loss 0.0108
+2026-11-03 15:00:44,767 - INFO - main.py - train - 322 - epoch 18 step 355/375 global 6730 loss 0.0067
+2026-11-03 15:00:46,591 - INFO - main.py - train - 322 - epoch 18 step 365/375 global 6740 loss 0.0035
+2026-11-03 15:00:48,420 - INFO - main.py - train - 322 - epoch 18 step 375/375 global 6750 loss 0.0020
+2026-11-03 15:00:49,667 - INFO - main.py - evaluate - 212 - [dev] precision=0.8160 recall=0.8408 micro_f1=0.8282 sent_em=0.6252 (467/747)
+2026-11-03 15:00:49,667 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8502    0.7539    0.7992       256
+     HeriName     0.7815    0.8020    0.7916       611
+     Location     0.8636    0.8887    0.8759       584
+     Material     0.6371    0.7745    0.6991       102
+       Nation     0.7500    0.8710    0.8060        62
+ Organization     0.7500    0.8684    0.8049        76
+       Person     0.7946    0.9674    0.8725        92
+         Time     0.8968    0.8760    0.8863       258
+
+     micro-f1     0.8160    0.8408    0.8282      2041
+
+2026-11-03 15:00:49,668 - INFO - main.py - train - 361 - epoch 18 done, best dev f1=0.8326 @step 3690, elapsed 22.9 min
+2026-11-03 15:00:51,491 - INFO - main.py - train - 322 - epoch 19 step 10/375 global 6760 loss 0.0684
+2026-11-03 15:00:53,345 - INFO - main.py - train - 322 - epoch 19 step 20/375 global 6770 loss 0.0041
+2026-11-03 15:00:55,213 - INFO - main.py - train - 322 - epoch 19 step 30/375 global 6780 loss 0.0031
+2026-11-03 15:00:57,048 - INFO - main.py - train - 322 - epoch 19 step 40/375 global 6790 loss 0.0235
+2026-11-03 15:00:58,866 - INFO - main.py - train - 322 - epoch 19 step 50/375 global 6800 loss 0.0033
+2026-11-03 15:01:00,666 - INFO - main.py - train - 322 - epoch 19 step 60/375 global 6810 loss 0.0644
+2026-11-03 15:01:02,477 - INFO - main.py - train - 322 - epoch 19 step 70/375 global 6820 loss 0.0052
+2026-11-03 15:01:04,291 - INFO - main.py - train - 322 - epoch 19 step 80/375 global 6830 loss 0.0051
+2026-11-03 15:01:06,101 - INFO - main.py - train - 322 - epoch 19 step 90/375 global 6840 loss 0.0131
+2026-11-03 15:01:07,349 - INFO - main.py - evaluate - 212 - [dev] precision=0.8152 recall=0.8452 micro_f1=0.8299 sent_em=0.6225 (465/747)
+2026-11-03 15:01:07,349 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8485    0.7656    0.8049       256
+     HeriName     0.7771    0.8101    0.7933       611
+     Location     0.8638    0.8904    0.8769       584
+     Material     0.6320    0.7745    0.6960       102
+       Nation     0.7397    0.8710    0.8000        62
+ Organization     0.7765    0.8684    0.8199        76
+       Person     0.7946    0.9674    0.8725        92
+         Time     0.9004    0.8760    0.8880       258
+
+     micro-f1     0.8152    0.8452    0.8299      2041
+
+2026-11-03 15:01:09,157 - INFO - main.py - train - 322 - epoch 19 step 100/375 global 6850 loss 0.0213
+2026-11-03 15:01:10,980 - INFO - main.py - train - 322 - epoch 19 step 110/375 global 6860 loss 0.0289
+2026-11-03 15:01:12,793 - INFO - main.py - train - 322 - epoch 19 step 120/375 global 6870 loss 0.0163
+2026-11-03 15:01:14,621 - INFO - main.py - train - 322 - epoch 19 step 130/375 global 6880 loss 0.0752
+2026-11-03 15:01:16,448 - INFO - main.py - train - 322 - epoch 19 step 140/375 global 6890 loss 0.0073
+2026-11-03 15:01:18,270 - INFO - main.py - train - 322 - epoch 19 step 150/375 global 6900 loss 0.0169
+2026-11-03 15:01:20,095 - INFO - main.py - train - 322 - epoch 19 step 160/375 global 6910 loss 0.0019
+2026-11-03 15:01:21,905 - INFO - main.py - train - 322 - epoch 19 step 170/375 global 6920 loss 0.0032
+2026-11-03 15:01:23,747 - INFO - main.py - train - 322 - epoch 19 step 180/375 global 6930 loss 0.0127
+2026-11-03 15:01:25,001 - INFO - main.py - evaluate - 212 - [dev] precision=0.8145 recall=0.8413 micro_f1=0.8277 sent_em=0.6225 (465/747)
+2026-11-03 15:01:25,001 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8634    0.7656    0.8116       256
+     HeriName     0.7647    0.8085    0.7860       611
+     Location     0.8639    0.8801    0.8719       584
+     Material     0.6446    0.7647    0.6996       102
+       Nation     0.7500    0.8710    0.8060        62
+ Organization     0.7765    0.8684    0.8199        76
+       Person     0.7857    0.9565    0.8627        92
+         Time     0.9080    0.8798    0.8937       258
+
+     micro-f1     0.8145    0.8413    0.8277      2041
+
+2026-11-03 15:01:26,844 - INFO - main.py - train - 322 - epoch 19 step 190/375 global 6940 loss 0.0242
+2026-11-03 15:01:28,682 - INFO - main.py - train - 322 - epoch 19 step 200/375 global 6950 loss 0.0178
+2026-11-03 15:01:30,498 - INFO - main.py - train - 322 - epoch 19 step 210/375 global 6960 loss 0.0142
+2026-11-03 15:01:32,322 - INFO - main.py - train - 322 - epoch 19 step 220/375 global 6970 loss 0.0134
+2026-11-03 15:01:34,142 - INFO - main.py - train - 322 - epoch 19 step 230/375 global 6980 loss 0.0082
+2026-11-03 15:01:35,961 - INFO - main.py - train - 322 - epoch 19 step 240/375 global 6990 loss 0.0030
+2026-11-03 15:01:37,783 - INFO - main.py - train - 322 - epoch 19 step 250/375 global 7000 loss 0.0186
+2026-11-03 15:01:39,603 - INFO - main.py - train - 322 - epoch 19 step 260/375 global 7010 loss 0.0034
+2026-11-03 15:01:41,418 - INFO - main.py - train - 322 - epoch 19 step 270/375 global 7020 loss 0.0666
+2026-11-03 15:01:42,672 - INFO - main.py - evaluate - 212 - [dev] precision=0.8158 recall=0.8373 micro_f1=0.8264 sent_em=0.6252 (467/747)
+2026-11-03 15:01:42,673 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8475    0.7383    0.7891       256
+     HeriName     0.7640    0.8052    0.7841       611
+     Location     0.8626    0.8818    0.8721       584
+     Material     0.6903    0.7647    0.7256       102
+       Nation     0.7465    0.8548    0.7970        62
+ Organization     0.7765    0.8684    0.8199        76
+       Person     0.7946    0.9674    0.8725        92
+         Time     0.9080    0.8798    0.8937       258
+
+     micro-f1     0.8158    0.8373    0.8264      2041
+
+2026-11-03 15:01:44,509 - INFO - main.py - train - 322 - epoch 19 step 280/375 global 7030 loss 0.0109
+2026-11-03 15:01:46,341 - INFO - main.py - train - 322 - epoch 19 step 290/375 global 7040 loss 0.0033
+2026-11-03 15:01:48,155 - INFO - main.py - train - 322 - epoch 19 step 300/375 global 7050 loss 0.0026
+2026-11-03 15:01:49,977 - INFO - main.py - train - 322 - epoch 19 step 310/375 global 7060 loss 0.0029
+2026-11-03 15:01:51,805 - INFO - main.py - train - 322 - epoch 19 step 320/375 global 7070 loss 0.0127
+2026-11-03 15:01:53,636 - INFO - main.py - train - 322 - epoch 19 step 330/375 global 7080 loss 0.0126
+2026-11-03 15:01:55,457 - INFO - main.py - train - 322 - epoch 19 step 340/375 global 7090 loss 0.0121
+2026-11-03 15:01:57,289 - INFO - main.py - train - 322 - epoch 19 step 350/375 global 7100 loss 0.0023
+2026-11-03 15:01:59,105 - INFO - main.py - train - 322 - epoch 19 step 360/375 global 7110 loss 0.0090
+2026-11-03 15:02:00,351 - INFO - main.py - evaluate - 212 - [dev] precision=0.8130 recall=0.8393 micro_f1=0.8259 sent_em=0.6252 (467/747)
+2026-11-03 15:02:00,352 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8444    0.7422    0.7900       256
+     HeriName     0.7604    0.8052    0.7822       611
+     Location     0.8633    0.8870    0.8750       584
+     Material     0.6667    0.7647    0.7123       102
+       Nation     0.7465    0.8548    0.7970        62
+ Organization     0.7765    0.8684    0.8199        76
+       Person     0.7946    0.9674    0.8725        92
+         Time     0.9080    0.8798    0.8937       258
+
+     micro-f1     0.8130    0.8393    0.8259      2041
+
+2026-11-03 15:02:02,191 - INFO - main.py - train - 322 - epoch 19 step 370/375 global 7120 loss 0.0765
+2026-11-03 15:02:04,349 - INFO - main.py - evaluate - 212 - [dev] precision=0.8154 recall=0.8398 micro_f1=0.8274 sent_em=0.6265 (468/747)
+2026-11-03 15:02:04,349 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8444    0.7422    0.7900       256
+     HeriName     0.7655    0.8069    0.7857       611
+     Location     0.8631    0.8853    0.8740       584
+     Material     0.6783    0.7647    0.7189       102
+       Nation     0.7500    0.8710    0.8060        62
+ Organization     0.7765    0.8684    0.8199        76
+       Person     0.7946    0.9674    0.8725        92
+         Time     0.9080    0.8798    0.8937       258
+
+     micro-f1     0.8154    0.8398    0.8274      2041
+
+2026-11-03 15:02:04,350 - INFO - main.py - train - 361 - epoch 19 done, best dev f1=0.8326 @step 3690, elapsed 24.1 min
+2026-11-03 15:02:05,250 - INFO - main.py - train - 322 - epoch 20 step 5/375 global 7130 loss 0.0046
+2026-11-03 15:02:07,083 - INFO - main.py - train - 322 - epoch 20 step 15/375 global 7140 loss 0.0036
+2026-11-03 15:02:08,896 - INFO - main.py - train - 322 - epoch 20 step 25/375 global 7150 loss 0.0029
+2026-11-03 15:02:10,700 - INFO - main.py - train - 322 - epoch 20 step 35/375 global 7160 loss 0.0066
+2026-11-03 15:02:12,526 - INFO - main.py - train - 322 - epoch 20 step 45/375 global 7170 loss 0.0038
+2026-11-03 15:02:14,342 - INFO - main.py - train - 322 - epoch 20 step 55/375 global 7180 loss 0.0026
+2026-11-03 15:02:16,171 - INFO - main.py - train - 322 - epoch 20 step 65/375 global 7190 loss 0.0034
+2026-11-03 15:02:17,985 - INFO - main.py - train - 322 - epoch 20 step 75/375 global 7200 loss 0.0089
+2026-11-03 15:02:19,240 - INFO - main.py - evaluate - 212 - [dev] precision=0.8129 recall=0.8432 micro_f1=0.8278 sent_em=0.6252 (467/747)
+2026-11-03 15:02:19,240 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8419    0.7695    0.8041       256
+     HeriName     0.7679    0.8069    0.7869       611
+     Location     0.8605    0.8870    0.8735       584
+     Material     0.6555    0.7647    0.7059       102
+       Nation     0.7397    0.8710    0.8000        62
+ Organization     0.7765    0.8684    0.8199        76
+       Person     0.7946    0.9674    0.8725        92
+         Time     0.9040    0.8760    0.8898       258
+
+     micro-f1     0.8129    0.8432    0.8278      2041
+
+2026-11-03 15:02:21,064 - INFO - main.py - train - 322 - epoch 20 step 85/375 global 7210 loss 0.0044
+2026-11-03 15:02:22,887 - INFO - main.py - train - 322 - epoch 20 step 95/375 global 7220 loss 0.0057
+2026-11-03 15:02:24,731 - INFO - main.py - train - 322 - epoch 20 step 105/375 global 7230 loss 0.0219
+2026-11-03 15:02:26,559 - INFO - main.py - train - 322 - epoch 20 step 115/375 global 7240 loss 0.0279
+2026-11-03 15:02:28,394 - INFO - main.py - train - 322 - epoch 20 step 125/375 global 7250 loss 0.0490
+2026-11-03 15:02:30,229 - INFO - main.py - train - 322 - epoch 20 step 135/375 global 7260 loss 0.0133
+2026-11-03 15:02:32,055 - INFO - main.py - train - 322 - epoch 20 step 145/375 global 7270 loss 0.0025
+2026-11-03 15:02:33,893 - INFO - main.py - train - 322 - epoch 20 step 155/375 global 7280 loss 0.0021
+2026-11-03 15:02:35,692 - INFO - main.py - train - 322 - epoch 20 step 165/375 global 7290 loss 0.0203
+2026-11-03 15:02:36,940 - INFO - main.py - evaluate - 212 - [dev] precision=0.8139 recall=0.8422 micro_f1=0.8278 sent_em=0.6265 (468/747)
+2026-11-03 15:02:36,941 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8428    0.7539    0.7959       256
+     HeriName     0.7719    0.8085    0.7898       611
+     Location     0.8576    0.8870    0.8721       584
+     Material     0.6555    0.7647    0.7059       102
+       Nation     0.7500    0.8710    0.8060        62
+ Organization     0.7791    0.8816    0.8272        76
+       Person     0.7946    0.9674    0.8725        92
+         Time     0.9040    0.8760    0.8898       258
+
+     micro-f1     0.8139    0.8422    0.8278      2041
+
+2026-11-03 15:02:38,757 - INFO - main.py - train - 322 - epoch 20 step 175/375 global 7300 loss 0.0096
+2026-11-03 15:02:40,567 - INFO - main.py - train - 322 - epoch 20 step 185/375 global 7310 loss 0.0394
+2026-11-03 15:02:42,379 - INFO - main.py - train - 322 - epoch 20 step 195/375 global 7320 loss 0.0021
+2026-11-03 15:02:44,219 - INFO - main.py - train - 322 - epoch 20 step 205/375 global 7330 loss 0.0020
+2026-11-03 15:02:46,045 - INFO - main.py - train - 322 - epoch 20 step 215/375 global 7340 loss 0.0028
+2026-11-03 15:02:47,863 - INFO - main.py - train - 322 - epoch 20 step 225/375 global 7350 loss 0.0261
+2026-11-03 15:02:49,663 - INFO - main.py - train - 322 - epoch 20 step 235/375 global 7360 loss 0.0046
+2026-11-03 15:02:51,481 - INFO - main.py - train - 322 - epoch 20 step 245/375 global 7370 loss 0.0155
+2026-11-03 15:02:53,310 - INFO - main.py - train - 322 - epoch 20 step 255/375 global 7380 loss 0.0255
+2026-11-03 15:02:54,560 - INFO - main.py - evaluate - 212 - [dev] precision=0.8148 recall=0.8427 micro_f1=0.8285 sent_em=0.6252 (467/747)
+2026-11-03 15:02:54,560 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8435    0.7578    0.7984       256
+     HeriName     0.7743    0.8085    0.7910       611
+     Location     0.8576    0.8870    0.8721       584
+     Material     0.6555    0.7647    0.7059       102
+       Nation     0.7500    0.8710    0.8060        62
+ Organization     0.7791    0.8816    0.8272        76
+       Person     0.7946    0.9674    0.8725        92
+         Time     0.9040    0.8760    0.8898       258
+
+     micro-f1     0.8148    0.8427    0.8285      2041
+
+2026-11-03 15:02:56,385 - INFO - main.py - train - 322 - epoch 20 step 265/375 global 7390 loss 0.0434
+2026-11-03 15:02:58,200 - INFO - main.py - train - 322 - epoch 20 step 275/375 global 7400 loss 0.0039
+2026-11-03 15:03:00,006 - INFO - main.py - train - 322 - epoch 20 step 285/375 global 7410 loss 0.0103
+2026-11-03 15:03:01,826 - INFO - main.py - train - 322 - epoch 20 step 295/375 global 7420 loss 0.0324
+2026-11-03 15:03:03,638 - INFO - main.py - train - 322 - epoch 20 step 305/375 global 7430 loss 0.0035
+2026-11-03 15:03:05,445 - INFO - main.py - train - 322 - epoch 20 step 315/375 global 7440 loss 0.0155
+2026-11-03 15:03:07,258 - INFO - main.py - train - 322 - epoch 20 step 325/375 global 7450 loss 0.0153
+2026-11-03 15:03:09,063 - INFO - main.py - train - 322 - epoch 20 step 335/375 global 7460 loss 0.0160
+2026-11-03 15:03:10,862 - INFO - main.py - train - 322 - epoch 20 step 345/375 global 7470 loss 0.0197
+2026-11-03 15:03:12,114 - INFO - main.py - evaluate - 212 - [dev] precision=0.8135 recall=0.8422 micro_f1=0.8276 sent_em=0.6252 (467/747)
+2026-11-03 15:03:12,114 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8435    0.7578    0.7984       256
+     HeriName     0.7715    0.8069    0.7888       611
+     Location     0.8562    0.8870    0.8713       584
+     Material     0.6555    0.7647    0.7059       102
+       Nation     0.7500    0.8710    0.8060        62
+ Organization     0.7791    0.8816    0.8272        76
+       Person     0.7946    0.9674    0.8725        92
+         Time     0.9040    0.8760    0.8898       258
+
+     micro-f1     0.8135    0.8422    0.8276      2041
+
+2026-11-03 15:03:13,941 - INFO - main.py - train - 322 - epoch 20 step 355/375 global 7480 loss 0.0417
+2026-11-03 15:03:15,932 - INFO - main.py - train - 322 - epoch 20 step 365/375 global 7490 loss 0.0320
+2026-11-03 15:03:17,755 - INFO - main.py - train - 322 - epoch 20 step 375/375 global 7500 loss 0.0017
+2026-11-03 15:03:19,011 - INFO - main.py - evaluate - 212 - [dev] precision=0.8135 recall=0.8422 micro_f1=0.8276 sent_em=0.6252 (467/747)
+2026-11-03 15:03:19,011 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8435    0.7578    0.7984       256
+     HeriName     0.7715    0.8069    0.7888       611
+     Location     0.8562    0.8870    0.8713       584
+     Material     0.6555    0.7647    0.7059       102
+       Nation     0.7500    0.8710    0.8060        62
+ Organization     0.7791    0.8816    0.8272        76
+       Person     0.7946    0.9674    0.8725        92
+         Time     0.9040    0.8760    0.8898       258
+
+     micro-f1     0.8135    0.8422    0.8276      2041
+
+2026-11-03 15:03:19,012 - INFO - main.py - train - 361 - epoch 20 done, best dev f1=0.8326 @step 3690, elapsed 25.4 min
+2026-11-03 15:03:19,024 - INFO - main.py - train - 373 - 训练结束：best dev f1=0.8326 @step 3690
+2026-11-03 15:03:20,864 - INFO - main.py - evaluate - 212 - [test] precision=0.8234 recall=0.8347 micro_f1=0.8290 sent_em=0.6512 (491/754)
+2026-11-03 15:03:20,864 - INFO - main.py - evaluate - 214 - 
+               precision    recall  f1-score   support
+
+Craftsmanship     0.8327    0.7763    0.8035       295
+     HeriName     0.8118    0.8450    0.8280       587
+     Location     0.8450    0.8534    0.8492       607
+     Material     0.7736    0.7664    0.7700       107
+       Nation     0.8657    0.8923    0.8788        65
+ Organization     0.6907    0.7614    0.7243        88
+       Person     0.8103    0.7899    0.8000       119
+         Time     0.8544    0.8956    0.8745       249
+
+     micro-f1     0.8234    0.8347    0.8290      2117
+
+2026-11-03 15:03:20,915 - INFO - main.py - main - 547 - ===== TEST RESULT (bert_crf) =====
+2026-11-03 15:03:20,915 - INFO - main.py - main - 548 - P=0.8234 R=0.8347 F1=0.8290 sent_em=0.6512
+2026-11-03 15:03:20,931 - INFO - preprocess_ich.py - convert_bert_example - 240 - *** predict-example-0 ***
+2026-11-03 15:03:20,932 - INFO - preprocess_ich.py - convert_bert_example - 241 - text: 景德镇手工制瓷技艺是国家级非物质文化遗产
+2026-11-03 15:03:20,932 - INFO - preprocess_ich.py - convert_bert_example - 242 - token_ids: [101, 3250, 2548, 7252, 2797, 2339, 1169, 4487, 2825, 5686, 3221, 1744, 2157, 5277, 7478, 4289, 6574, 3152, 1265, 6890, 772, 102, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+2026-11-03 15:03:20,932 - INFO - preprocess_ich.py - convert_bert_example - 247 - labels: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+2026-11-03 15:03:20,963 - INFO - main.py - predict - 429 - predict: 景德镇手工制瓷技艺是国家级非物质文化遗产 -> {"HeriName": [["景德镇手工制瓷技艺", 0]]}

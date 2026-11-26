@@ -1,0 +1,90 @@
+{
+  "split": "test",
+  "precision": 0.8243,
+  "recall": 0.8441,
+  "f1": 0.8341,
+  "sent_em": 0.6631,
+  "sent_total": 754,
+  "sent_exact": 500,
+  "per_type": {
+    "Craftsmanship": {
+      "p": 0.8417,
+      "r": 0.7932,
+      "f1": 0.8168,
+      "support": 295,
+      "tp": 234,
+      "fp": 44,
+      "fn": 61
+    },
+    "HeriName": {
+      "p": 0.8155,
+      "r": 0.8586,
+      "f1": 0.8365,
+      "support": 587,
+      "tp": 504,
+      "fp": 114,
+      "fn": 83
+    },
+    "Location": {
+      "p": 0.8286,
+      "r": 0.8682,
+      "f1": 0.8479,
+      "support": 607,
+      "tp": 527,
+      "fp": 109,
+      "fn": 80
+    },
+    "Material": {
+      "p": 0.7736,
+      "r": 0.7664,
+      "f1": 0.77,
+      "support": 107,
+      "tp": 82,
+      "fp": 24,
+      "fn": 25
+    },
+    "Nation": {
+      "p": 0.8333,
+      "r": 0.9231,
+      "f1": 0.8759,
+      "support": 65,
+      "tp": 60,
+      "fp": 12,
+      "fn": 5
+    },
+    "Organization": {
+      "p": 0.7363,
+      "r": 0.7614,
+      "f1": 0.7486,
+      "support": 88,
+      "tp": 67,
+      "fp": 24,
+      "fn": 21
+    },
+    "Person": {
+      "p": 0.8598,
+      "r": 0.7731,
+      "f1": 0.8142,
+      "support": 119,
+      "tp": 92,
+      "fp": 15,
+      "fn": 27
+    },
+    "Time": {
+      "p": 0.85,
+      "r": 0.8876,
+      "f1": 0.8684,
+      "support": 249,
+      "tp": 221,
+      "fp": 39,
+      "fn": 28
+    }
+  },
+  "report": "               precision    recall  f1-score   support\n\nCraftsmanship     0.8417    0.7932    0.8168       295\n     HeriName     0.8155    0.8586    0.8365       587\n     Location     0.8286    0.8682    0.8479       607\n     Material     0.7736    0.7664    0.7700       107\n       Nation     0.8333    0.9231    0.8759        65\n Organization     0.7363    0.7614    0.7486        88\n       Person     0.8598    0.7731    0.8142       119\n         Time     0.8500    0.8876    0.8684       249\n\n     micro-f1     0.8243    0.8441    0.8341      2117\n",
+  "checkpoint": "./checkpoints/seed_123/bert_crf/model.pt",
+  "best_dev": {
+    "f1": -1.0,
+    "step": 0,
+    "dev": null
+  }
+}

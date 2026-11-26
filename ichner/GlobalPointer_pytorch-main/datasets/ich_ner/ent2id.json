@@ -1,0 +1,10 @@
+{
+  "Person": 0,
+  "Nation": 1,
+  "Craftsmanship": 2,
+  "HeriName": 3,
+  "Organization": 4,
+  "Time": 5,
+  "Material": 6,
+  "Location": 7
+}

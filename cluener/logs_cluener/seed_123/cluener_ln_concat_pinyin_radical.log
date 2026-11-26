@@ -1,0 +1,2020 @@
+2026-11-01 23:33:13,959 - INFO - main.py - main - 400 - args: {
+  "variant_file": "variant.json",
+  "data_name": "cluener",
+  "data_dir": "../data/cluener",
+  "bert_dir": "../model_hub/chinese-bert-wwm-ext/",
+  "output_dir": "../checkpoints_cluener/seed_123/",
+  "log_dir": "../logs_cluener/seed_123/",
+  "model_name": "cluener_ln_concat_pinyin_radical",
+  "use_bert": "True",
+  "use_lstm": "False",
+  "use_idcnn": "False",
+  "use_crf": "True",
+  "use_kd": "False",
+  "use_pinyin": "True",
+  "use_radical": "True",
+  "use_gate": "False",
+  "concat_norm": "True",
+  "gate_hidden": 128,
+  "embed_dim": 768,
+  "lstm_hidden": 256,
+  "num_layers": 1,
+  "mid_linear_dims": 256,
+  "pinyin_vocab_size": 0,
+  "pinyin_embed_dim": 64,
+  "radical_vocab_size": 0,
+  "radical_embed_dim": 32,
+  "pinyin_style": "normal",
+  "dropout": 0.3,
+  "bert_dropout": 0.1,
+  "lr": 5e-05,
+  "other_lr": 0.0003,
+  "crf_lr": 0.01,
+  "weight_decay": 0.01,
+  "adam_epsilon": 1e-08,
+  "warmup_proportion": 0.1,
+  "max_grad_norm": 5.0,
+  "seed": 123,
+  "train_batch_size": 16,
+  "eval_batch_size": 32,
+  "max_seq_len": 128,
+  "epoch": 10,
+  "eval_steps": 90,
+  "patience": 0,
+  "num_workers": 0,
+  "gpu_ids": "0",
+  "num_tags": 33,
+  "rebuild_features": "False",
+  "only_eval": "False",
+  "save_predictions": "True",
+  "predict_text": null
+}
+2026-11-01 23:33:13,959 - INFO - preprocess_ich.py - ensure_features - 424 - 复用已有特征（../data/cluener/final_data/feature_meta.json）
+2026-11-01 23:33:17,894 - INFO - trainUtils.py - load_model_and_parallel - 117 - Use single gpu in: ['0']
+2026-11-01 23:33:17,895 - INFO - main.py - main - 434 - model=cluener_ln_concat_pinyin_radical use_bert=True use_lstm=False pinyin=True radical=True gate=False
+2026-11-01 23:33:17,895 - INFO - main.py - main - 437 - 参数量：102.54 M（可训练 102.54 M）
+2026-11-01 23:33:18,128 - INFO - main.py - train - 203 - ***** Running training *****
+2026-11-01 23:33:18,128 - INFO - main.py - train - 204 -   train batches = 605, epochs = 10, total steps = 6050, eval_steps = 90
+2026-11-01 23:33:18,128 - INFO - main.py - train - 206 -   lr=5.00e-05 other_lr=3.00e-04 crf_lr=1.00e-02 warmup=605
+2026-11-01 23:33:18,146 - INFO - main.py - train - 218 - tensorboard 曲线写入 ../logs_cluener/seed_123/tensorboard/cluener_ln_concat_pinyin_radical
+2026-11-01 23:33:24,385 - INFO - main.py - train - 247 - epoch 1 step 10/605 global 10 loss 153.2564
+2026-11-01 23:33:29,006 - INFO - main.py - train - 247 - epoch 1 step 20/605 global 20 loss 143.1397
+2026-11-01 23:33:32,787 - INFO - main.py - train - 247 - epoch 1 step 30/605 global 30 loss 137.0563
+2026-11-01 23:33:38,675 - INFO - main.py - train - 247 - epoch 1 step 40/605 global 40 loss 129.3331
+2026-11-01 23:33:43,946 - INFO - main.py - train - 247 - epoch 1 step 50/605 global 50 loss 116.0144
+2026-11-01 23:33:49,500 - INFO - main.py - train - 247 - epoch 1 step 60/605 global 60 loss 94.0010
+2026-11-01 23:33:55,422 - INFO - main.py - train - 247 - epoch 1 step 70/605 global 70 loss 67.4435
+2026-11-01 23:34:00,722 - INFO - main.py - train - 247 - epoch 1 step 80/605 global 80 loss 53.6170
+2026-11-01 23:34:04,376 - INFO - main.py - train - 247 - epoch 1 step 90/605 global 90 loss 56.9931
+2026-11-01 23:34:09,053 - INFO - main.py - evaluate - 137 - [dev] precision=0.0000 recall=0.0000 micro_f1=0.0000 sent_em=0.0000 (0/1074)
+2026-11-01 23:34:09,053 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.0000    0.0000    0.0000       298
+        book     0.0000    0.0000    0.0000       124
+     company     0.0000    0.0000    0.0000       304
+        game     0.0000    0.0000    0.0000       215
+  government     0.0000    0.0000    0.0000       199
+       movie     0.0000    0.0000    0.0000       134
+        name     0.0000    0.0000    0.0000       365
+organization     0.0000    0.0000    0.0000       299
+    position     0.0000    0.0000    0.0000       326
+       scene     0.0000    0.0000    0.0000       140
+
+    micro-f1     0.0000    0.0000    0.0000      2404
+
+2026-11-01 23:34:09,055 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ../checkpoints_cluener/seed_123/cluener_ln_concat_pinyin_radical (step=90)
+2026-11-01 23:34:14,546 - INFO - main.py - train - 247 - epoch 1 step 100/605 global 100 loss 50.2202
+2026-11-01 23:34:19,808 - INFO - main.py - train - 247 - epoch 1 step 110/605 global 110 loss 41.7215
+2026-11-01 23:34:25,689 - INFO - main.py - train - 247 - epoch 1 step 120/605 global 120 loss 40.7368
+2026-11-01 23:34:31,034 - INFO - main.py - train - 247 - epoch 1 step 130/605 global 130 loss 36.4653
+2026-11-01 23:34:36,268 - INFO - main.py - train - 247 - epoch 1 step 140/605 global 140 loss 36.8554
+2026-11-01 23:34:41,496 - INFO - main.py - train - 247 - epoch 1 step 150/605 global 150 loss 31.4481
+2026-11-01 23:34:46,730 - INFO - main.py - train - 247 - epoch 1 step 160/605 global 160 loss 27.9892
+2026-11-01 23:34:51,959 - INFO - main.py - train - 247 - epoch 1 step 170/605 global 170 loss 27.0251
+2026-11-01 23:34:57,781 - INFO - main.py - train - 247 - epoch 1 step 180/605 global 180 loss 23.5409
+2026-11-01 23:35:03,023 - INFO - main.py - evaluate - 137 - [dev] precision=0.7986 recall=0.2920 micro_f1=0.4277 sent_em=0.1387 (149/1074)
+2026-11-01 23:35:03,023 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6667    0.0067    0.0133       298
+        book     0.0000    0.0000    0.0000       124
+     company     0.7600    0.1875    0.3008       304
+        game     0.6796    0.3256    0.4403       215
+  government     0.0000    0.0000    0.0000       199
+       movie     0.0000    0.0000    0.0000       134
+        name     0.8235    0.8438    0.8336       365
+organization     0.9091    0.6355    0.7480       299
+    position     0.6522    0.2301    0.3401       326
+       scene     0.0000    0.0000    0.0000       140
+
+    micro-f1     0.7986    0.2920    0.4277      2404
+
+2026-11-01 23:35:03,025 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ../checkpoints_cluener/seed_123/cluener_ln_concat_pinyin_radical (step=180)
+2026-11-01 23:35:08,681 - INFO - main.py - train - 247 - epoch 1 step 190/605 global 190 loss 21.4013
+2026-11-01 23:35:13,964 - INFO - main.py - train - 247 - epoch 1 step 200/605 global 200 loss 19.0462
+2026-11-01 23:35:19,689 - INFO - main.py - train - 247 - epoch 1 step 210/605 global 210 loss 16.3230
+2026-11-01 23:35:25,253 - INFO - main.py - train - 247 - epoch 1 step 220/605 global 220 loss 14.8536
+2026-11-01 23:35:30,536 - INFO - main.py - train - 247 - epoch 1 step 230/605 global 230 loss 13.7186
+2026-11-01 23:35:35,782 - INFO - main.py - train - 247 - epoch 1 step 240/605 global 240 loss 12.8004
+2026-11-01 23:35:41,036 - INFO - main.py - train - 247 - epoch 1 step 250/605 global 250 loss 12.9756
+2026-11-01 23:35:46,284 - INFO - main.py - train - 247 - epoch 1 step 260/605 global 260 loss 11.1760
+2026-11-01 23:35:52,203 - INFO - main.py - train - 247 - epoch 1 step 270/605 global 270 loss 11.5471
+2026-11-01 23:35:57,369 - INFO - main.py - evaluate - 137 - [dev] precision=0.7393 recall=0.7017 micro_f1=0.7200 sent_em=0.4432 (476/1074)
+2026-11-01 23:35:57,369 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.5028    0.5973    0.5460       298
+        book     0.9074    0.3952    0.5506       124
+     company     0.6970    0.8322    0.7586       304
+        game     0.7684    0.6791    0.7210       215
+  government     0.7969    0.7688    0.7826       199
+       movie     0.5769    0.6716    0.6207       134
+        name     0.8873    0.8411    0.8636       365
+organization     0.8431    0.7191    0.7762       299
+    position     0.7976    0.8221    0.8097       326
+       scene     0.7778    0.2000    0.3182       140
+
+    micro-f1     0.7393    0.7017    0.7200      2404
+
+2026-11-01 23:35:57,370 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ../checkpoints_cluener/seed_123/cluener_ln_concat_pinyin_radical (step=270)
+2026-11-01 23:36:03,316 - INFO - main.py - train - 247 - epoch 1 step 280/605 global 280 loss 10.4551
+2026-11-01 23:36:08,949 - INFO - main.py - train - 247 - epoch 1 step 290/605 global 290 loss 9.3558
+2026-11-01 23:36:14,630 - INFO - main.py - train - 247 - epoch 1 step 300/605 global 300 loss 9.5172
+2026-11-01 23:36:19,932 - INFO - main.py - train - 247 - epoch 1 step 310/605 global 310 loss 8.8692
+2026-11-01 23:36:25,185 - INFO - main.py - train - 247 - epoch 1 step 320/605 global 320 loss 8.7244
+2026-11-01 23:36:30,452 - INFO - main.py - train - 247 - epoch 1 step 330/605 global 330 loss 8.1978
+2026-11-01 23:36:35,700 - INFO - main.py - train - 247 - epoch 1 step 340/605 global 340 loss 8.4161
+2026-11-01 23:36:40,947 - INFO - main.py - train - 247 - epoch 1 step 350/605 global 350 loss 7.5995
+2026-11-01 23:36:46,976 - INFO - main.py - train - 247 - epoch 1 step 360/605 global 360 loss 8.4528
+2026-11-01 23:36:52,231 - INFO - main.py - evaluate - 137 - [dev] precision=0.7560 recall=0.7683 micro_f1=0.7621 sent_em=0.5158 (554/1074)
+2026-11-01 23:36:52,231 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6049    0.6577    0.6302       298
+        book     0.9178    0.5403    0.6802       124
+     company     0.7461    0.7928    0.7687       304
+        game     0.7411    0.7721    0.7563       215
+  government     0.6730    0.8894    0.7662       199
+       movie     0.7143    0.5970    0.6504       134
+        name     0.8483    0.9041    0.8753       365
+organization     0.8097    0.7826    0.7959       299
+    position     0.8223    0.8374    0.8298       326
+       scene     0.7281    0.5929    0.6535       140
+
+    micro-f1     0.7560    0.7683    0.7621      2404
+
+2026-11-01 23:36:52,232 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ../checkpoints_cluener/seed_123/cluener_ln_concat_pinyin_radical (step=360)
+2026-11-01 23:36:57,881 - INFO - main.py - train - 247 - epoch 1 step 370/605 global 370 loss 8.6981
+2026-11-01 23:37:03,554 - INFO - main.py - train - 247 - epoch 1 step 380/605 global 380 loss 8.5746
+2026-11-01 23:37:09,037 - INFO - main.py - train - 247 - epoch 1 step 390/605 global 390 loss 8.9590
+2026-11-01 23:37:14,301 - INFO - main.py - train - 247 - epoch 1 step 400/605 global 400 loss 7.3926
+2026-11-01 23:37:19,552 - INFO - main.py - train - 247 - epoch 1 step 410/605 global 410 loss 6.8517
+2026-11-01 23:37:24,808 - INFO - main.py - train - 247 - epoch 1 step 420/605 global 420 loss 7.1828
+2026-11-01 23:37:30,057 - INFO - main.py - train - 247 - epoch 1 step 430/605 global 430 loss 7.4306
+2026-11-01 23:37:35,310 - INFO - main.py - train - 247 - epoch 1 step 440/605 global 440 loss 6.4444
+2026-11-01 23:37:41,165 - INFO - main.py - train - 247 - epoch 1 step 450/605 global 450 loss 6.0079
+2026-11-01 23:37:46,336 - INFO - main.py - evaluate - 137 - [dev] precision=0.8134 recall=0.7654 micro_f1=0.7887 sent_em=0.5466 (587/1074)
+2026-11-01 23:37:46,336 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6678    0.6812    0.6744       298
+        book     0.8571    0.7258    0.7860       124
+     company     0.7692    0.7895    0.7792       304
+        game     0.8550    0.7953    0.8241       215
+  government     0.7611    0.8643    0.8094       199
+       movie     0.8108    0.6716    0.7347       134
+        name     0.8629    0.8795    0.8711       365
+organization     0.9191    0.7224    0.8090       299
+    position     0.8601    0.7546    0.8039       326
+       scene     0.8198    0.6500    0.7251       140
+
+    micro-f1     0.8134    0.7654    0.7887      2404
+
+2026-11-01 23:37:46,338 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ../checkpoints_cluener/seed_123/cluener_ln_concat_pinyin_radical (step=450)
+2026-11-01 23:37:51,993 - INFO - main.py - train - 247 - epoch 1 step 460/605 global 460 loss 6.9126
+2026-11-01 23:37:57,632 - INFO - main.py - train - 247 - epoch 1 step 470/605 global 470 loss 6.8999
+2026-11-01 23:38:03,194 - INFO - main.py - train - 247 - epoch 1 step 480/605 global 480 loss 4.7783
+2026-11-01 23:38:08,627 - INFO - main.py - train - 247 - epoch 1 step 490/605 global 490 loss 5.9294
+2026-11-01 23:38:13,907 - INFO - main.py - train - 247 - epoch 1 step 500/605 global 500 loss 6.9833
+2026-11-01 23:38:19,165 - INFO - main.py - train - 247 - epoch 1 step 510/605 global 510 loss 6.5879
+2026-11-01 23:38:24,420 - INFO - main.py - train - 247 - epoch 1 step 520/605 global 520 loss 6.9331
+2026-11-01 23:38:29,695 - INFO - main.py - train - 247 - epoch 1 step 530/605 global 530 loss 5.3619
+2026-11-01 23:38:35,430 - INFO - main.py - train - 247 - epoch 1 step 540/605 global 540 loss 6.1814
+2026-11-01 23:38:40,738 - INFO - main.py - evaluate - 137 - [dev] precision=0.7534 recall=0.7766 micro_f1=0.7649 sent_em=0.5196 (558/1074)
+2026-11-01 23:38:40,738 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6543    0.7114    0.6817       298
+        book     0.7851    0.7661    0.7755       124
+     company     0.8285    0.7467    0.7855       304
+        game     0.8454    0.3814    0.5256       215
+  government     0.8271    0.8894    0.8571       199
+       movie     0.4609    0.8358    0.5942       134
+        name     0.8538    0.9123    0.8821       365
+organization     0.7176    0.8328    0.7709       299
+    position     0.8134    0.8558    0.8341       326
+       scene     0.8080    0.7214    0.7623       140
+
+    micro-f1     0.7534    0.7766    0.7649      2404
+
+2026-11-01 23:38:46,022 - INFO - main.py - train - 247 - epoch 1 step 550/605 global 550 loss 5.9055
+2026-11-01 23:38:51,797 - INFO - main.py - train - 247 - epoch 1 step 560/605 global 560 loss 6.0091
+2026-11-01 23:38:57,393 - INFO - main.py - train - 247 - epoch 1 step 570/605 global 570 loss 4.9977
+2026-11-01 23:39:02,647 - INFO - main.py - train - 247 - epoch 1 step 580/605 global 580 loss 6.3388
+2026-11-01 23:39:08,221 - INFO - main.py - train - 247 - epoch 1 step 590/605 global 590 loss 4.6287
+2026-11-01 23:39:13,527 - INFO - main.py - train - 247 - epoch 1 step 600/605 global 600 loss 4.1723
+2026-11-01 23:39:21,190 - INFO - main.py - evaluate - 137 - [dev] precision=0.7923 recall=0.7808 micro_f1=0.7865 sent_em=0.5596 (601/1074)
+2026-11-01 23:39:21,190 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6846    0.6846    0.6846       298
+        book     0.9286    0.6290    0.7500       124
+     company     0.7827    0.8059    0.7942       304
+        game     0.6418    0.8419    0.7284       215
+  government     0.7733    0.8744    0.8208       199
+       movie     0.7660    0.5373    0.6316       134
+        name     0.8787    0.8932    0.8859       365
+organization     0.8863    0.7559    0.8159       299
+    position     0.8662    0.7945    0.8288       326
+       scene     0.7568    0.8000    0.7778       140
+
+    micro-f1     0.7923    0.7808    0.7865      2404
+
+2026-11-01 23:39:21,191 - INFO - main.py - train - 286 - epoch 1 done, best dev f1=0.7887 @step 450, elapsed 6.1 min
+2026-11-01 23:39:23,835 - INFO - main.py - train - 247 - epoch 2 step 5/605 global 610 loss 2.4808
+2026-11-01 23:39:29,857 - INFO - main.py - train - 247 - epoch 2 step 15/605 global 620 loss 4.7860
+2026-11-01 23:39:35,748 - INFO - main.py - train - 247 - epoch 2 step 25/605 global 630 loss 3.9566
+2026-11-01 23:39:40,859 - INFO - main.py - evaluate - 137 - [dev] precision=0.7650 recall=0.8045 micro_f1=0.7843 sent_em=0.5447 (585/1074)
+2026-11-01 23:39:40,860 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6497    0.6846    0.6667       298
+        book     0.9326    0.6694    0.7793       124
+     company     0.7855    0.7829    0.7842       304
+        game     0.6989    0.8744    0.7769       215
+  government     0.7016    0.9095    0.7921       199
+       movie     0.7830    0.6194    0.6917       134
+        name     0.8760    0.8904    0.8832       365
+organization     0.8256    0.7759    0.8000       299
+    position     0.7513    0.8804    0.8107       326
+       scene     0.7290    0.8071    0.7661       140
+
+    micro-f1     0.7650    0.8045    0.7843      2404
+
+2026-11-01 23:39:46,216 - INFO - main.py - train - 247 - epoch 2 step 35/605 global 640 loss 5.3604
+2026-11-01 23:39:52,023 - INFO - main.py - train - 247 - epoch 2 step 45/605 global 650 loss 4.2281
+2026-11-01 23:39:57,294 - INFO - main.py - train - 247 - epoch 2 step 55/605 global 660 loss 4.5029
+2026-11-01 23:40:02,434 - INFO - main.py - train - 247 - epoch 2 step 65/605 global 670 loss 4.0027
+2026-11-01 23:40:07,894 - INFO - main.py - train - 247 - epoch 2 step 75/605 global 680 loss 3.9819
+2026-11-01 23:40:13,526 - INFO - main.py - train - 247 - epoch 2 step 85/605 global 690 loss 3.8927
+2026-11-01 23:40:18,796 - INFO - main.py - train - 247 - epoch 2 step 95/605 global 700 loss 3.2701
+2026-11-01 23:40:24,036 - INFO - main.py - train - 247 - epoch 2 step 105/605 global 710 loss 3.4818
+2026-11-01 23:40:30,059 - INFO - main.py - train - 247 - epoch 2 step 115/605 global 720 loss 3.6548
+2026-11-01 23:40:35,160 - INFO - main.py - evaluate - 137 - [dev] precision=0.8068 recall=0.7816 micro_f1=0.7940 sent_em=0.5689 (611/1074)
+2026-11-01 23:40:35,160 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6977    0.6040    0.6475       298
+        book     0.8505    0.7339    0.7879       124
+     company     0.8275    0.7730    0.7993       304
+        game     0.6690    0.8837    0.7615       215
+  government     0.8047    0.8693    0.8357       199
+       movie     0.8625    0.5149    0.6449       134
+        name     0.9000    0.8877    0.8938       365
+organization     0.8745    0.7692    0.8185       299
+    position     0.8029    0.8620    0.8314       326
+       scene     0.8281    0.7571    0.7910       140
+
+    micro-f1     0.8068    0.7816    0.7940      2404
+
+2026-11-01 23:40:35,161 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ../checkpoints_cluener/seed_123/cluener_ln_concat_pinyin_radical (step=720)
+2026-11-01 23:40:40,660 - INFO - main.py - train - 247 - epoch 2 step 125/605 global 730 loss 3.2373
+2026-11-01 23:40:46,507 - INFO - main.py - train - 247 - epoch 2 step 135/605 global 740 loss 3.6045
+2026-11-01 23:40:51,948 - INFO - main.py - train - 247 - epoch 2 step 145/605 global 750 loss 3.2810
+2026-11-01 23:40:57,257 - INFO - main.py - train - 247 - epoch 2 step 155/605 global 760 loss 3.3034
+2026-11-01 23:41:02,657 - INFO - main.py - train - 247 - epoch 2 step 165/605 global 770 loss 3.2483
+2026-11-01 23:41:07,919 - INFO - main.py - train - 247 - epoch 2 step 175/605 global 780 loss 3.7346
+2026-11-01 23:41:13,265 - INFO - main.py - train - 247 - epoch 2 step 185/605 global 790 loss 3.1390
+2026-11-01 23:41:18,531 - INFO - main.py - train - 247 - epoch 2 step 195/605 global 800 loss 2.7880
+2026-11-01 23:41:24,470 - INFO - main.py - train - 247 - epoch 2 step 205/605 global 810 loss 3.1956
+2026-11-01 23:41:29,611 - INFO - main.py - evaluate - 137 - [dev] precision=0.7740 recall=0.8049 micro_f1=0.7892 sent_em=0.5624 (604/1074)
+2026-11-01 23:41:29,611 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6433    0.6477    0.6455       298
+        book     0.8624    0.7581    0.8069       124
+     company     0.7677    0.7829    0.7752       304
+        game     0.7854    0.8512    0.8170       215
+  government     0.8155    0.8442    0.8296       199
+       movie     0.7353    0.7463    0.7407       134
+        name     0.8886    0.8959    0.8922       365
+organization     0.7825    0.8060    0.7941       299
+    position     0.7480    0.8650    0.8023       326
+       scene     0.7124    0.7786    0.7440       140
+
+    micro-f1     0.7740    0.8049    0.7892      2404
+
+2026-11-01 23:41:34,842 - INFO - main.py - train - 247 - epoch 2 step 215/605 global 820 loss 2.9482
+2026-11-01 23:41:40,791 - INFO - main.py - train - 247 - epoch 2 step 225/605 global 830 loss 2.9698
+2026-11-01 23:41:46,029 - INFO - main.py - train - 247 - epoch 2 step 235/605 global 840 loss 3.0039
+2026-11-01 23:41:51,341 - INFO - main.py - train - 247 - epoch 2 step 245/605 global 850 loss 2.7906
+2026-11-01 23:41:56,647 - INFO - main.py - train - 247 - epoch 2 step 255/605 global 860 loss 3.6265
+2026-11-01 23:42:01,976 - INFO - main.py - train - 247 - epoch 2 step 265/605 global 870 loss 2.6677
+2026-11-01 23:42:07,299 - INFO - main.py - train - 247 - epoch 2 step 275/605 global 880 loss 2.2480
+2026-11-01 23:42:12,668 - INFO - main.py - train - 247 - epoch 2 step 285/605 global 890 loss 2.2764
+2026-11-01 23:42:18,507 - INFO - main.py - train - 247 - epoch 2 step 295/605 global 900 loss 3.2704
+2026-11-01 23:42:23,624 - INFO - main.py - evaluate - 137 - [dev] precision=0.7674 recall=0.8236 micro_f1=0.7945 sent_em=0.5633 (605/1074)
+2026-11-01 23:42:23,625 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6314    0.7416    0.6821       298
+        book     0.6863    0.8468    0.7581       124
+     company     0.8162    0.7303    0.7708       304
+        game     0.8326    0.8326    0.8326       215
+  government     0.7867    0.8894    0.8349       199
+       movie     0.7254    0.7687    0.7464       134
+        name     0.8549    0.9041    0.8788       365
+organization     0.8686    0.7960    0.8307       299
+    position     0.7050    0.9018    0.7914       326
+       scene     0.7603    0.7929    0.7762       140
+
+    micro-f1     0.7674    0.8236    0.7945      2404
+
+2026-11-01 23:42:23,626 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ../checkpoints_cluener/seed_123/cluener_ln_concat_pinyin_radical (step=900)
+2026-11-01 23:42:29,121 - INFO - main.py - train - 247 - epoch 2 step 305/605 global 910 loss 3.0516
+2026-11-01 23:42:34,897 - INFO - main.py - train - 247 - epoch 2 step 315/605 global 920 loss 2.8899
+2026-11-01 23:42:40,102 - INFO - main.py - train - 247 - epoch 2 step 325/605 global 930 loss 2.8016
+2026-11-01 23:42:45,361 - INFO - main.py - train - 247 - epoch 2 step 335/605 global 940 loss 2.3446
+2026-11-01 23:42:50,799 - INFO - main.py - train - 247 - epoch 2 step 345/605 global 950 loss 3.3162
+2026-11-01 23:42:56,114 - INFO - main.py - train - 247 - epoch 2 step 355/605 global 960 loss 2.3922
+2026-11-01 23:43:01,394 - INFO - main.py - train - 247 - epoch 2 step 365/605 global 970 loss 2.3616
+2026-11-01 23:43:06,744 - INFO - main.py - train - 247 - epoch 2 step 375/605 global 980 loss 3.1534
+2026-11-01 23:43:12,569 - INFO - main.py - train - 247 - epoch 2 step 385/605 global 990 loss 2.7119
+2026-11-01 23:43:17,683 - INFO - main.py - evaluate - 137 - [dev] precision=0.7885 recall=0.8020 micro_f1=0.7952 sent_em=0.5810 (624/1074)
+2026-11-01 23:43:17,683 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6906    0.6141    0.6501       298
+        book     0.8158    0.7500    0.7815       124
+     company     0.7950    0.8289    0.8116       304
+        game     0.7237    0.8651    0.7881       215
+  government     0.7625    0.9196    0.8337       199
+       movie     0.9121    0.6194    0.7378       134
+        name     0.8656    0.8822    0.8738       365
+organization     0.8704    0.7860    0.8260       299
+    position     0.7835    0.8436    0.8124       326
+       scene     0.6905    0.8286    0.7532       140
+
+    micro-f1     0.7885    0.8020    0.7952      2404
+
+2026-11-01 23:43:17,685 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ../checkpoints_cluener/seed_123/cluener_ln_concat_pinyin_radical (step=990)
+2026-11-01 23:43:23,177 - INFO - main.py - train - 247 - epoch 2 step 395/605 global 1000 loss 2.8862
+2026-11-01 23:43:29,114 - INFO - main.py - train - 247 - epoch 2 step 405/605 global 1010 loss 2.8481
+2026-11-01 23:43:34,335 - INFO - main.py - train - 247 - epoch 2 step 415/605 global 1020 loss 2.6857
+2026-11-01 23:43:39,666 - INFO - main.py - train - 247 - epoch 2 step 425/605 global 1030 loss 3.5832
+2026-11-01 23:43:44,993 - INFO - main.py - train - 247 - epoch 2 step 435/605 global 1040 loss 2.6220
+2026-11-01 23:43:50,303 - INFO - main.py - train - 247 - epoch 2 step 445/605 global 1050 loss 2.6579
+2026-11-01 23:43:55,595 - INFO - main.py - train - 247 - epoch 2 step 455/605 global 1060 loss 2.9849
+2026-11-01 23:44:00,852 - INFO - main.py - train - 247 - epoch 2 step 465/605 global 1070 loss 3.0423
+2026-11-01 23:44:06,844 - INFO - main.py - train - 247 - epoch 2 step 475/605 global 1080 loss 3.1098
+2026-11-01 23:44:11,957 - INFO - main.py - evaluate - 137 - [dev] precision=0.7626 recall=0.8032 micro_f1=0.7824 sent_em=0.5624 (604/1074)
+2026-11-01 23:44:11,957 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6929    0.5906    0.6377       298
+        book     0.8403    0.8065    0.8230       124
+     company     0.7631    0.8158    0.7886       304
+        game     0.7266    0.8651    0.7898       215
+  government     0.7229    0.9045    0.8036       199
+       movie     0.7965    0.6716    0.7287       134
+        name     0.8719    0.8767    0.8743       365
+organization     0.8116    0.7926    0.8020       299
+    position     0.7670    0.8282    0.7965       326
+       scene     0.6049    0.8857    0.7188       140
+
+    micro-f1     0.7626    0.8032    0.7824      2404
+
+2026-11-01 23:44:17,223 - INFO - main.py - train - 247 - epoch 2 step 485/605 global 1090 loss 2.2628
+2026-11-01 23:44:23,085 - INFO - main.py - train - 247 - epoch 2 step 495/605 global 1100 loss 2.8777
+2026-11-01 23:44:28,511 - INFO - main.py - train - 247 - epoch 2 step 505/605 global 1110 loss 2.5796
+2026-11-01 23:44:33,745 - INFO - main.py - train - 247 - epoch 2 step 515/605 global 1120 loss 2.1473
+2026-11-01 23:44:38,964 - INFO - main.py - train - 247 - epoch 2 step 525/605 global 1130 loss 2.6097
+2026-11-01 23:44:44,208 - INFO - main.py - train - 247 - epoch 2 step 535/605 global 1140 loss 2.7218
+2026-11-01 23:44:49,450 - INFO - main.py - train - 247 - epoch 2 step 545/605 global 1150 loss 2.2400
+2026-11-01 23:44:54,701 - INFO - main.py - train - 247 - epoch 2 step 555/605 global 1160 loss 2.6511
+2026-11-01 23:45:00,725 - INFO - main.py - train - 247 - epoch 2 step 565/605 global 1170 loss 2.7750
+2026-11-01 23:45:05,893 - INFO - main.py - evaluate - 137 - [dev] precision=0.7849 recall=0.8149 micro_f1=0.7996 sent_em=0.5708 (613/1074)
+2026-11-01 23:45:05,893 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6946    0.6946    0.6946       298
+        book     0.7724    0.7661    0.7692       124
+     company     0.7619    0.8421    0.8000       304
+        game     0.8830    0.7721    0.8238       215
+  government     0.8278    0.8693    0.8480       199
+       movie     0.6566    0.8134    0.7267       134
+        name     0.8777    0.8849    0.8813       365
+organization     0.8271    0.8161    0.8215       299
+    position     0.7520    0.8466    0.7965       326
+       scene     0.7534    0.7857    0.7692       140
+
+    micro-f1     0.7849    0.8149    0.7996      2404
+
+2026-11-01 23:45:05,895 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ../checkpoints_cluener/seed_123/cluener_ln_concat_pinyin_radical (step=1170)
+2026-11-01 23:45:11,549 - INFO - main.py - train - 247 - epoch 2 step 575/605 global 1180 loss 2.5007
+2026-11-01 23:45:17,503 - INFO - main.py - train - 247 - epoch 2 step 585/605 global 1190 loss 2.6697
+2026-11-01 23:45:22,939 - INFO - main.py - train - 247 - epoch 2 step 595/605 global 1200 loss 2.3323
+2026-11-01 23:45:28,124 - INFO - main.py - train - 247 - epoch 2 step 605/605 global 1210 loss 1.9072
+2026-11-01 23:45:33,331 - INFO - main.py - evaluate - 137 - [dev] precision=0.7547 recall=0.7999 micro_f1=0.7767 sent_em=0.5419 (582/1074)
+2026-11-01 23:45:33,331 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6241    0.6074    0.6156       298
+        book     0.8252    0.6855    0.7489       124
+     company     0.7485    0.8224    0.7837       304
+        game     0.6960    0.8837    0.7787       215
+  government     0.8653    0.8392    0.8520       199
+       movie     0.7850    0.6269    0.6971       134
+        name     0.8796    0.8603    0.8698       365
+organization     0.7987    0.8495    0.8233       299
+    position     0.7493    0.8528    0.7977       326
+       scene     0.5941    0.8571    0.7018       140
+
+    micro-f1     0.7547    0.7999    0.7767      2404
+
+2026-11-01 23:45:33,333 - INFO - main.py - train - 286 - epoch 2 done, best dev f1=0.7996 @step 1170, elapsed 12.3 min
+2026-11-01 23:45:38,592 - INFO - main.py - train - 247 - epoch 3 step 10/605 global 1220 loss 1.5180
+2026-11-01 23:45:44,505 - INFO - main.py - train - 247 - epoch 3 step 20/605 global 1230 loss 2.0280
+2026-11-01 23:45:50,059 - INFO - main.py - train - 247 - epoch 3 step 30/605 global 1240 loss 1.5675
+2026-11-01 23:45:55,951 - INFO - main.py - train - 247 - epoch 3 step 40/605 global 1250 loss 1.8471
+2026-11-01 23:46:01,229 - INFO - main.py - train - 247 - epoch 3 step 50/605 global 1260 loss 1.6772
+2026-11-01 23:46:06,379 - INFO - main.py - evaluate - 137 - [dev] precision=0.7642 recall=0.8170 micro_f1=0.7897 sent_em=0.5559 (597/1074)
+2026-11-01 23:46:06,380 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6510    0.6510    0.6510       298
+        book     0.7852    0.8548    0.8185       124
+     company     0.7785    0.7862    0.7823       304
+        game     0.7860    0.8372    0.8108       215
+  government     0.7425    0.8693    0.8009       199
+       movie     0.7674    0.7388    0.7529       134
+        name     0.8639    0.9041    0.8835       365
+organization     0.7681    0.8528    0.8082       299
+    position     0.7988    0.8282    0.8133       326
+       scene     0.6310    0.8429    0.7217       140
+
+    micro-f1     0.7642    0.8170    0.7897      2404
+
+2026-11-01 23:46:11,748 - INFO - main.py - train - 247 - epoch 3 step 60/605 global 1270 loss 1.5222
+2026-11-01 23:46:17,847 - INFO - main.py - train - 247 - epoch 3 step 70/605 global 1280 loss 1.5289
+2026-11-01 23:46:23,660 - INFO - main.py - train - 247 - epoch 3 step 80/605 global 1290 loss 1.5526
+2026-11-01 23:46:28,888 - INFO - main.py - train - 247 - epoch 3 step 90/605 global 1300 loss 1.3485
+2026-11-01 23:46:34,151 - INFO - main.py - train - 247 - epoch 3 step 100/605 global 1310 loss 1.5445
+2026-11-01 23:46:39,411 - INFO - main.py - train - 247 - epoch 3 step 110/605 global 1320 loss 1.3560
+2026-11-01 23:46:44,679 - INFO - main.py - train - 247 - epoch 3 step 120/605 global 1330 loss 1.5765
+2026-11-01 23:46:50,118 - INFO - main.py - train - 247 - epoch 3 step 130/605 global 1340 loss 1.5193
+2026-11-01 23:46:55,937 - INFO - main.py - train - 247 - epoch 3 step 140/605 global 1350 loss 1.5204
+2026-11-01 23:47:01,099 - INFO - main.py - evaluate - 137 - [dev] precision=0.7891 recall=0.8095 micro_f1=0.7992 sent_em=0.5866 (630/1074)
+2026-11-01 23:47:01,100 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6503    0.6678    0.6589       298
+        book     0.7376    0.8387    0.7849       124
+     company     0.7960    0.7829    0.7894       304
+        game     0.8075    0.8000    0.8037       215
+  government     0.7900    0.8693    0.8278       199
+       movie     0.7379    0.7985    0.7670       134
+        name     0.8814    0.8959    0.8886       365
+organization     0.8603    0.7826    0.8196       299
+    position     0.7966    0.8650    0.8294       326
+       scene     0.7534    0.7857    0.7692       140
+
+    micro-f1     0.7891    0.8095    0.7992      2404
+
+2026-11-01 23:47:06,475 - INFO - main.py - train - 247 - epoch 3 step 150/605 global 1360 loss 1.9590
+2026-11-01 23:47:12,563 - INFO - main.py - train - 247 - epoch 3 step 160/605 global 1370 loss 1.8636
+2026-11-01 23:47:17,793 - INFO - main.py - train - 247 - epoch 3 step 170/605 global 1380 loss 1.6871
+2026-11-01 23:47:23,039 - INFO - main.py - train - 247 - epoch 3 step 180/605 global 1390 loss 1.4910
+2026-11-01 23:47:28,273 - INFO - main.py - train - 247 - epoch 3 step 190/605 global 1400 loss 1.8399
+2026-11-01 23:47:33,517 - INFO - main.py - train - 247 - epoch 3 step 200/605 global 1410 loss 1.6603
+2026-11-01 23:47:38,753 - INFO - main.py - train - 247 - epoch 3 step 210/605 global 1420 loss 2.0215
+2026-11-01 23:47:44,192 - INFO - main.py - train - 247 - epoch 3 step 220/605 global 1430 loss 1.5987
+2026-11-01 23:47:50,069 - INFO - main.py - train - 247 - epoch 3 step 230/605 global 1440 loss 1.6102
+2026-11-01 23:47:55,201 - INFO - main.py - evaluate - 137 - [dev] precision=0.7878 recall=0.8107 micro_f1=0.7991 sent_em=0.5764 (619/1074)
+2026-11-01 23:47:55,201 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6820    0.6980    0.6899       298
+        book     0.8443    0.8306    0.8374       124
+     company     0.8110    0.7763    0.7933       304
+        game     0.7718    0.8651    0.8158       215
+  government     0.8090    0.8090    0.8090       199
+       movie     0.8679    0.6866    0.7667       134
+        name     0.9093    0.8795    0.8942       365
+organization     0.7301    0.8595    0.7896       299
+    position     0.7753    0.8466    0.8094       326
+       scene     0.7315    0.7786    0.7543       140
+
+    micro-f1     0.7878    0.8107    0.7991      2404
+
+2026-11-01 23:48:00,494 - INFO - main.py - train - 247 - epoch 3 step 240/605 global 1450 loss 1.5693
+2026-11-01 23:48:06,455 - INFO - main.py - train - 247 - epoch 3 step 250/605 global 1460 loss 1.5988
+2026-11-01 23:48:11,770 - INFO - main.py - train - 247 - epoch 3 step 260/605 global 1470 loss 1.6494
+2026-11-01 23:48:17,004 - INFO - main.py - train - 247 - epoch 3 step 270/605 global 1480 loss 1.7995
+2026-11-01 23:48:22,238 - INFO - main.py - train - 247 - epoch 3 step 280/605 global 1490 loss 2.0021
+2026-11-01 23:48:27,472 - INFO - main.py - train - 247 - epoch 3 step 290/605 global 1500 loss 1.7883
+2026-11-01 23:48:32,696 - INFO - main.py - train - 247 - epoch 3 step 300/605 global 1510 loss 1.3589
+2026-11-01 23:48:38,135 - INFO - main.py - train - 247 - epoch 3 step 310/605 global 1520 loss 1.6376
+2026-11-01 23:48:43,983 - INFO - main.py - train - 247 - epoch 3 step 320/605 global 1530 loss 1.7006
+2026-11-01 23:48:49,180 - INFO - main.py - evaluate - 137 - [dev] precision=0.7782 recall=0.8186 micro_f1=0.7979 sent_em=0.5801 (623/1074)
+2026-11-01 23:48:49,180 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6147    0.7013    0.6552       298
+        book     0.7778    0.7903    0.7840       124
+     company     0.8315    0.7632    0.7959       304
+        game     0.8309    0.8000    0.8152       215
+  government     0.8208    0.8744    0.8467       199
+       movie     0.8000    0.7761    0.7879       134
+        name     0.8139    0.8986    0.8542       365
+organization     0.7778    0.8662    0.8196       299
+    position     0.7814    0.8773    0.8266       326
+       scene     0.7970    0.7571    0.7766       140
+
+    micro-f1     0.7782    0.8186    0.7979      2404
+
+2026-11-01 23:48:54,452 - INFO - main.py - train - 247 - epoch 3 step 330/605 global 1540 loss 1.7335
+2026-11-01 23:49:00,464 - INFO - main.py - train - 247 - epoch 3 step 340/605 global 1550 loss 1.7144
+2026-11-01 23:49:05,705 - INFO - main.py - train - 247 - epoch 3 step 350/605 global 1560 loss 1.4780
+2026-11-01 23:49:10,952 - INFO - main.py - train - 247 - epoch 3 step 360/605 global 1570 loss 1.3320
+2026-11-01 23:49:16,196 - INFO - main.py - train - 247 - epoch 3 step 370/605 global 1580 loss 1.8198
+2026-11-01 23:49:21,446 - INFO - main.py - train - 247 - epoch 3 step 380/605 global 1590 loss 1.7716
+2026-11-01 23:49:26,697 - INFO - main.py - train - 247 - epoch 3 step 390/605 global 1600 loss 1.4513
+2026-11-01 23:49:32,135 - INFO - main.py - train - 247 - epoch 3 step 400/605 global 1610 loss 1.7023
+2026-11-01 23:49:37,961 - INFO - main.py - train - 247 - epoch 3 step 410/605 global 1620 loss 1.7160
+2026-11-01 23:49:43,145 - INFO - main.py - evaluate - 137 - [dev] precision=0.7997 recall=0.8270 micro_f1=0.8131 sent_em=0.5996 (644/1074)
+2026-11-01 23:49:43,145 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6784    0.6443    0.6609       298
+        book     0.8684    0.7984    0.8319       124
+     company     0.7803    0.8059    0.7929       304
+        game     0.8095    0.8698    0.8386       215
+  government     0.8221    0.8593    0.8403       199
+       movie     0.8803    0.7687    0.8207       134
+        name     0.9053    0.8904    0.8978       365
+organization     0.7885    0.8729    0.8286       299
+    position     0.8201    0.8528    0.8361       326
+       scene     0.6684    0.9071    0.7697       140
+
+    micro-f1     0.7997    0.8270    0.8131      2404
+
+2026-11-01 23:49:43,147 - INFO - trainUtils.py - save_model - 84 - Saving model checkpoint to ../checkpoints_cluener/seed_123/cluener_ln_concat_pinyin_radical (step=1620)
+2026-11-01 23:49:48,761 - INFO - main.py - train - 247 - epoch 3 step 420/605 global 1630 loss 1.4663
+2026-11-01 23:49:54,732 - INFO - main.py - train - 247 - epoch 3 step 430/605 global 1640 loss 1.6422
+2026-11-01 23:50:00,042 - INFO - main.py - train - 247 - epoch 3 step 440/605 global 1650 loss 1.4682
+2026-11-01 23:50:05,290 - INFO - main.py - train - 247 - epoch 3 step 450/605 global 1660 loss 1.9225
+2026-11-01 23:50:10,531 - INFO - main.py - train - 247 - epoch 3 step 460/605 global 1670 loss 1.3834
+2026-11-01 23:50:15,777 - INFO - main.py - train - 247 - epoch 3 step 470/605 global 1680 loss 1.6348
+2026-11-01 23:50:21,014 - INFO - main.py - train - 247 - epoch 3 step 480/605 global 1690 loss 2.2143
+2026-11-01 23:50:26,557 - INFO - main.py - train - 247 - epoch 3 step 490/605 global 1700 loss 1.5517
+2026-11-01 23:50:32,324 - INFO - main.py - train - 247 - epoch 3 step 500/605 global 1710 loss 1.2589
+2026-11-01 23:50:37,502 - INFO - main.py - evaluate - 137 - [dev] precision=0.7871 recall=0.8195 micro_f1=0.8029 sent_em=0.5819 (625/1074)
+2026-11-01 23:50:37,502 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6220    0.7013    0.6593       298
+        book     0.7594    0.8145    0.7860       124
+     company     0.8275    0.7730    0.7993       304
+        game     0.8026    0.8512    0.8262       215
+  government     0.8488    0.8744    0.8614       199
+       movie     0.8348    0.7164    0.7711       134
+        name     0.8654    0.8986    0.8817       365
+organization     0.7681    0.8528    0.8082       299
+    position     0.8034    0.8650    0.8331       326
+       scene     0.7643    0.7643    0.7643       140
+
+    micro-f1     0.7871    0.8195    0.8029      2404
+
+2026-11-01 23:50:42,740 - INFO - main.py - train - 247 - epoch 3 step 510/605 global 1720 loss 1.8501
+2026-11-01 23:50:48,601 - INFO - main.py - train - 247 - epoch 3 step 520/605 global 1730 loss 1.4764
+2026-11-01 23:50:53,857 - INFO - main.py - train - 247 - epoch 3 step 530/605 global 1740 loss 1.8054
+2026-11-01 23:50:59,096 - INFO - main.py - train - 247 - epoch 3 step 540/605 global 1750 loss 1.5847
+2026-11-01 23:51:04,444 - INFO - main.py - train - 247 - epoch 3 step 550/605 global 1760 loss 1.6275
+2026-11-01 23:51:09,694 - INFO - main.py - train - 247 - epoch 3 step 560/605 global 1770 loss 1.4079
+2026-11-01 23:51:14,944 - INFO - main.py - train - 247 - epoch 3 step 570/605 global 1780 loss 1.8548
+2026-11-01 23:51:20,502 - INFO - main.py - train - 247 - epoch 3 step 580/605 global 1790 loss 1.8593
+2026-11-01 23:51:26,253 - INFO - main.py - train - 247 - epoch 3 step 590/605 global 1800 loss 1.8207
+2026-11-01 23:51:31,335 - INFO - main.py - evaluate - 137 - [dev] precision=0.7839 recall=0.8120 micro_f1=0.7977 sent_em=0.5708 (613/1074)
+2026-11-01 23:51:31,335 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6400    0.6980    0.6677       298
+        book     0.7626    0.8548    0.8061       124
+     company     0.7462    0.8125    0.7780       304
+        game     0.8178    0.8140    0.8159       215
+  government     0.8290    0.8040    0.8163       199
+       movie     0.8190    0.7090    0.7600       134
+        name     0.8422    0.9068    0.8734       365
+organization     0.8305    0.8194    0.8249       299
+    position     0.8023    0.8466    0.8239       326
+       scene     0.7786    0.7786    0.7786       140
+
+    micro-f1     0.7839    0.8120    0.7977      2404
+
+2026-11-01 23:51:36,545 - INFO - main.py - train - 247 - epoch 3 step 600/605 global 1810 loss 1.8658
+2026-11-01 23:51:45,011 - INFO - main.py - evaluate - 137 - [dev] precision=0.7920 recall=0.8141 micro_f1=0.8029 sent_em=0.5726 (615/1074)
+2026-11-01 23:51:45,012 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6513    0.7584    0.7008       298
+        book     0.8065    0.8065    0.8065       124
+     company     0.7979    0.7664    0.7819       304
+        game     0.8093    0.8093    0.8093       215
+  government     0.8571    0.7839    0.8189       199
+       movie     0.7823    0.7239    0.7519       134
+        name     0.8553    0.9068    0.8803       365
+organization     0.8243    0.8161    0.8202       299
+    position     0.7881    0.8558    0.8206       326
+       scene     0.7800    0.8357    0.8069       140
+
+    micro-f1     0.7920    0.8141    0.8029      2404
+
+2026-11-01 23:51:45,013 - INFO - main.py - train - 286 - epoch 3 done, best dev f1=0.8131 @step 1620, elapsed 18.4 min
+2026-11-01 23:51:47,639 - INFO - main.py - train - 247 - epoch 4 step 5/605 global 1820 loss 0.4928
+2026-11-01 23:51:53,270 - INFO - main.py - train - 247 - epoch 4 step 15/605 global 1830 loss 1.0404
+2026-11-01 23:51:59,022 - INFO - main.py - train - 247 - epoch 4 step 25/605 global 1840 loss 1.0159
+2026-11-01 23:52:04,293 - INFO - main.py - train - 247 - epoch 4 step 35/605 global 1850 loss 0.8414
+2026-11-01 23:52:09,494 - INFO - main.py - train - 247 - epoch 4 step 45/605 global 1860 loss 1.1026
+2026-11-01 23:52:14,834 - INFO - main.py - train - 247 - epoch 4 step 55/605 global 1870 loss 0.9476
+2026-11-01 23:52:20,820 - INFO - main.py - train - 247 - epoch 4 step 65/605 global 1880 loss 1.0555
+2026-11-01 23:52:25,979 - INFO - main.py - train - 247 - epoch 4 step 75/605 global 1890 loss 1.2570
+2026-11-01 23:52:31,550 - INFO - main.py - evaluate - 137 - [dev] precision=0.7935 recall=0.8057 micro_f1=0.7996 sent_em=0.5885 (632/1074)
+2026-11-01 23:52:31,550 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6446    0.6208    0.6325       298
+        book     0.8750    0.7903    0.8305       124
+     company     0.7631    0.8158    0.7886       304
+        game     0.8243    0.8512    0.8375       215
+  government     0.8163    0.8040    0.8101       199
+       movie     0.8095    0.7612    0.7846       134
+        name     0.8777    0.9041    0.8907       365
+organization     0.8718    0.7960    0.8322       299
+    position     0.7718    0.8405    0.8047       326
+       scene     0.7041    0.8500    0.7702       140
+
+    micro-f1     0.7935    0.8057    0.7996      2404
+
+2026-11-01 23:52:37,112 - INFO - main.py - train - 247 - epoch 4 step 85/605 global 1900 loss 1.3075
+2026-11-01 23:52:43,059 - INFO - main.py - train - 247 - epoch 4 step 95/605 global 1910 loss 0.9754
+2026-11-01 23:52:48,342 - INFO - main.py - train - 247 - epoch 4 step 105/605 global 1920 loss 0.7417
+2026-11-01 23:52:53,571 - INFO - main.py - train - 247 - epoch 4 step 115/605 global 1930 loss 0.8755
+2026-11-01 23:52:58,799 - INFO - main.py - train - 247 - epoch 4 step 125/605 global 1940 loss 0.9168
+2026-11-01 23:53:04,027 - INFO - main.py - train - 247 - epoch 4 step 135/605 global 1950 loss 1.1440
+2026-11-01 23:53:09,258 - INFO - main.py - train - 247 - epoch 4 step 145/605 global 1960 loss 1.0611
+2026-11-01 23:53:14,698 - INFO - main.py - train - 247 - epoch 4 step 155/605 global 1970 loss 0.9019
+2026-11-01 23:53:20,546 - INFO - main.py - train - 247 - epoch 4 step 165/605 global 1980 loss 1.0476
+2026-11-01 23:53:25,706 - INFO - main.py - evaluate - 137 - [dev] precision=0.7754 recall=0.8199 micro_f1=0.7970 sent_em=0.5708 (613/1074)
+2026-11-01 23:53:25,706 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6562    0.7047    0.6796       298
+        book     0.7319    0.8145    0.7710       124
+     company     0.7774    0.7928    0.7850       304
+        game     0.7913    0.8465    0.8180       215
+  government     0.7719    0.8844    0.8244       199
+       movie     0.8065    0.7463    0.7752       134
+        name     0.8414    0.9014    0.8704       365
+organization     0.8059    0.8194    0.8126       299
+    position     0.7799    0.8589    0.8175       326
+       scene     0.7754    0.7643    0.7698       140
+
+    micro-f1     0.7754    0.8199    0.7970      2404
+
+2026-11-01 23:53:30,999 - INFO - main.py - train - 247 - epoch 4 step 175/605 global 1990 loss 1.3251
+2026-11-01 23:53:37,013 - INFO - main.py - train - 247 - epoch 4 step 185/605 global 2000 loss 1.1492
+2026-11-01 23:53:42,346 - INFO - main.py - train - 247 - epoch 4 step 195/605 global 2010 loss 0.8830
+2026-11-01 23:53:47,583 - INFO - main.py - train - 247 - epoch 4 step 205/605 global 2020 loss 1.1778
+2026-11-01 23:53:52,822 - INFO - main.py - train - 247 - epoch 4 step 215/605 global 2030 loss 1.2974
+2026-11-01 23:53:58,061 - INFO - main.py - train - 247 - epoch 4 step 225/605 global 2040 loss 1.0082
+2026-11-01 23:54:03,297 - INFO - main.py - train - 247 - epoch 4 step 235/605 global 2050 loss 0.9348
+2026-11-01 23:54:08,769 - INFO - main.py - train - 247 - epoch 4 step 245/605 global 2060 loss 1.2788
+2026-11-01 23:54:14,554 - INFO - main.py - train - 247 - epoch 4 step 255/605 global 2070 loss 0.7934
+2026-11-01 23:54:19,654 - INFO - main.py - evaluate - 137 - [dev] precision=0.7935 recall=0.8186 micro_f1=0.8059 sent_em=0.5959 (640/1074)
+2026-11-01 23:54:19,654 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6480    0.6980    0.6721       298
+        book     0.8016    0.8145    0.8080       124
+     company     0.8201    0.7500    0.7835       304
+        game     0.7940    0.8605    0.8259       215
+  government     0.7919    0.8794    0.8333       199
+       movie     0.8279    0.7537    0.7891       134
+        name     0.8609    0.8986    0.8794       365
+organization     0.8397    0.8060    0.8225       299
+    position     0.7879    0.8773    0.8302       326
+       scene     0.7770    0.8214    0.7986       140
+
+    micro-f1     0.7935    0.8186    0.8059      2404
+
+2026-11-01 23:54:24,920 - INFO - main.py - train - 247 - epoch 4 step 265/605 global 2080 loss 0.7715
+2026-11-01 23:54:30,975 - INFO - main.py - train - 247 - epoch 4 step 275/605 global 2090 loss 1.0207
+2026-11-01 23:54:36,160 - INFO - main.py - train - 247 - epoch 4 step 285/605 global 2100 loss 1.0014
+2026-11-01 23:54:41,380 - INFO - main.py - train - 247 - epoch 4 step 295/605 global 2110 loss 0.9726
+2026-11-01 23:54:46,625 - INFO - main.py - train - 247 - epoch 4 step 305/605 global 2120 loss 1.0019
+2026-11-01 23:54:51,871 - INFO - main.py - train - 247 - epoch 4 step 315/605 global 2130 loss 0.8262
+2026-11-01 23:54:57,112 - INFO - main.py - train - 247 - epoch 4 step 325/605 global 2140 loss 1.3318
+2026-11-01 23:55:02,545 - INFO - main.py - train - 247 - epoch 4 step 335/605 global 2150 loss 1.1115
+2026-11-01 23:55:08,375 - INFO - main.py - train - 247 - epoch 4 step 345/605 global 2160 loss 0.9319
+2026-11-01 23:55:13,538 - INFO - main.py - evaluate - 137 - [dev] precision=0.7915 recall=0.8149 micro_f1=0.8030 sent_em=0.5912 (635/1074)
+2026-11-01 23:55:13,539 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6489    0.6946    0.6710       298
+        book     0.7376    0.8387    0.7849       124
+     company     0.8076    0.7730    0.7899       304
+        game     0.8202    0.8698    0.8442       215
+  government     0.8294    0.8794    0.8537       199
+       movie     0.8182    0.7388    0.7765       134
+        name     0.8684    0.9041    0.8859       365
+organization     0.8427    0.8060    0.8239       299
+    position     0.7822    0.8374    0.8089       326
+       scene     0.7248    0.7714    0.7474       140
+
+    micro-f1     0.7915    0.8149    0.8030      2404
+
+2026-11-01 23:55:18,808 - INFO - main.py - train - 247 - epoch 4 step 355/605 global 2170 loss 1.2632
+2026-11-01 23:55:24,779 - INFO - main.py - train - 247 - epoch 4 step 365/605 global 2180 loss 0.9920
+2026-11-01 23:55:30,088 - INFO - main.py - train - 247 - epoch 4 step 375/605 global 2190 loss 0.9105
+2026-11-01 23:55:35,458 - INFO - main.py - train - 247 - epoch 4 step 385/605 global 2200 loss 0.7690
+2026-11-01 23:55:40,704 - INFO - main.py - train - 247 - epoch 4 step 395/605 global 2210 loss 1.2166
+2026-11-01 23:55:45,953 - INFO - main.py - train - 247 - epoch 4 step 405/605 global 2220 loss 1.1454
+2026-11-01 23:55:51,198 - INFO - main.py - train - 247 - epoch 4 step 415/605 global 2230 loss 0.8732
+2026-11-01 23:55:56,722 - INFO - main.py - train - 247 - epoch 4 step 425/605 global 2240 loss 1.0847
+2026-11-01 23:56:02,538 - INFO - main.py - train - 247 - epoch 4 step 435/605 global 2250 loss 1.0747
+2026-11-01 23:56:07,661 - INFO - main.py - evaluate - 137 - [dev] precision=0.7883 recall=0.8178 micro_f1=0.8028 sent_em=0.5847 (628/1074)
+2026-11-01 23:56:07,661 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6689    0.6779    0.6733       298
+        book     0.7953    0.8145    0.8048       124
+     company     0.8400    0.7599    0.7979       304
+        game     0.7746    0.8791    0.8235       215
+  government     0.7851    0.8995    0.8384       199
+       movie     0.8532    0.6940    0.7654       134
+        name     0.8668    0.9096    0.8877       365
+organization     0.7987    0.8227    0.8105       299
+    position     0.7925    0.8436    0.8172       326
+       scene     0.6901    0.8429    0.7588       140
+
+    micro-f1     0.7883    0.8178    0.8028      2404
+
+2026-11-01 23:56:13,016 - INFO - main.py - train - 247 - epoch 4 step 445/605 global 2260 loss 1.1009
+2026-11-01 23:56:19,058 - INFO - main.py - train - 247 - epoch 4 step 455/605 global 2270 loss 1.1902
+2026-11-01 23:56:24,277 - INFO - main.py - train - 247 - epoch 4 step 465/605 global 2280 loss 0.9989
+2026-11-01 23:56:29,526 - INFO - main.py - train - 247 - epoch 4 step 475/605 global 2290 loss 1.1348
+2026-11-01 23:56:34,775 - INFO - main.py - train - 247 - epoch 4 step 485/605 global 2300 loss 1.1354
+2026-11-01 23:56:40,021 - INFO - main.py - train - 247 - epoch 4 step 495/605 global 2310 loss 0.8812
+2026-11-01 23:56:45,265 - INFO - main.py - train - 247 - epoch 4 step 505/605 global 2320 loss 1.3055
+2026-11-01 23:56:50,789 - INFO - main.py - train - 247 - epoch 4 step 515/605 global 2330 loss 1.0501
+2026-11-01 23:56:56,572 - INFO - main.py - train - 247 - epoch 4 step 525/605 global 2340 loss 0.9307
+2026-11-01 23:57:01,734 - INFO - main.py - evaluate - 137 - [dev] precision=0.7913 recall=0.8028 micro_f1=0.7970 sent_em=0.5903 (634/1074)
+2026-11-01 23:57:01,734 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6629    0.5940    0.6265       298
+        book     0.7840    0.7903    0.7871       124
+     company     0.8229    0.7796    0.8007       304
+        game     0.7863    0.8558    0.8196       215
+  government     0.7895    0.9045    0.8431       199
+       movie     0.7795    0.7388    0.7586       134
+        name     0.8750    0.8822    0.8786       365
+organization     0.8299    0.8161    0.8229       299
+    position     0.7918    0.8282    0.8096       326
+       scene     0.7126    0.8500    0.7752       140
+
+    micro-f1     0.7913    0.8028    0.7970      2404
+
+2026-11-01 23:57:07,028 - INFO - main.py - train - 247 - epoch 4 step 535/605 global 2350 loss 0.8871
+2026-11-01 23:57:13,068 - INFO - main.py - train - 247 - epoch 4 step 545/605 global 2360 loss 1.3504
+2026-11-01 23:57:18,356 - INFO - main.py - train - 247 - epoch 4 step 555/605 global 2370 loss 1.2156
+2026-11-01 23:57:23,605 - INFO - main.py - train - 247 - epoch 4 step 565/605 global 2380 loss 1.0332
+2026-11-01 23:57:28,836 - INFO - main.py - train - 247 - epoch 4 step 575/605 global 2390 loss 1.1909
+2026-11-01 23:57:34,069 - INFO - main.py - train - 247 - epoch 4 step 585/605 global 2400 loss 1.0157
+2026-11-01 23:57:39,302 - INFO - main.py - train - 247 - epoch 4 step 595/605 global 2410 loss 0.9812
+2026-11-01 23:57:44,811 - INFO - main.py - train - 247 - epoch 4 step 605/605 global 2420 loss 1.2173
+2026-11-01 23:57:50,433 - INFO - main.py - evaluate - 137 - [dev] precision=0.7916 recall=0.8045 micro_f1=0.7980 sent_em=0.5875 (631/1074)
+2026-11-01 23:57:50,433 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6472    0.6711    0.6590       298
+        book     0.7319    0.8145    0.7710       124
+     company     0.7934    0.7961    0.7947       304
+        game     0.8009    0.8605    0.8296       215
+  government     0.8513    0.8342    0.8426       199
+       movie     0.8049    0.7388    0.7704       134
+        name     0.8780    0.8877    0.8828       365
+organization     0.8304    0.8027    0.8163       299
+    position     0.7762    0.8405    0.8071       326
+       scene     0.7863    0.7357    0.7601       140
+
+    micro-f1     0.7916    0.8045    0.7980      2404
+
+2026-11-01 23:57:50,434 - INFO - main.py - train - 286 - epoch 4 done, best dev f1=0.8131 @step 1620, elapsed 24.5 min
+2026-11-01 23:57:55,668 - INFO - main.py - train - 247 - epoch 5 step 10/605 global 2430 loss 0.5192
+2026-11-01 23:58:01,269 - INFO - main.py - evaluate - 137 - [dev] precision=0.7985 recall=0.8095 micro_f1=0.8040 sent_em=0.5885 (632/1074)
+2026-11-01 23:58:01,269 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6678    0.6812    0.6744       298
+        book     0.7615    0.7984    0.7795       124
+     company     0.8321    0.7664    0.7979       304
+        game     0.8203    0.8279    0.8241       215
+  government     0.8442    0.8442    0.8442       199
+       movie     0.8095    0.7612    0.7846       134
+        name     0.8623    0.9096    0.8853       365
+organization     0.8170    0.8361    0.8264       299
+    position     0.7849    0.8282    0.8060       326
+       scene     0.7603    0.7929    0.7762       140
+
+    micro-f1     0.7985    0.8095    0.8040      2404
+
+2026-11-01 23:58:06,711 - INFO - main.py - train - 247 - epoch 5 step 20/605 global 2440 loss 0.4507
+2026-11-01 23:58:12,694 - INFO - main.py - train - 247 - epoch 5 step 30/605 global 2450 loss 0.5485
+2026-11-01 23:58:17,999 - INFO - main.py - train - 247 - epoch 5 step 40/605 global 2460 loss 0.5606
+2026-11-01 23:58:23,228 - INFO - main.py - train - 247 - epoch 5 step 50/605 global 2470 loss 0.5372
+2026-11-01 23:58:28,467 - INFO - main.py - train - 247 - epoch 5 step 60/605 global 2480 loss 0.6255
+2026-11-01 23:58:33,882 - INFO - main.py - train - 247 - epoch 5 step 70/605 global 2490 loss 0.6396
+2026-11-01 23:58:39,677 - INFO - main.py - train - 247 - epoch 5 step 80/605 global 2500 loss 0.5182
+2026-11-01 23:58:45,289 - INFO - main.py - train - 247 - epoch 5 step 90/605 global 2510 loss 0.8053
+2026-11-01 23:58:50,826 - INFO - main.py - train - 247 - epoch 5 step 100/605 global 2520 loss 0.7978
+2026-11-01 23:58:56,219 - INFO - main.py - evaluate - 137 - [dev] precision=0.7961 recall=0.8103 micro_f1=0.8031 sent_em=0.5726 (615/1074)
+2026-11-01 23:58:56,219 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6645    0.6913    0.6776       298
+        book     0.7891    0.8145    0.8016       124
+     company     0.8241    0.7862    0.8047       304
+        game     0.8439    0.8047    0.8238       215
+  government     0.8019    0.8543    0.8273       199
+       movie     0.8203    0.7836    0.8015       134
+        name     0.8895    0.9041    0.8967       365
+organization     0.8121    0.8094    0.8107       299
+    position     0.7563    0.8282    0.7906       326
+       scene     0.7568    0.8000    0.7778       140
+
+    micro-f1     0.7961    0.8103    0.8031      2404
+
+2026-11-01 23:59:01,529 - INFO - main.py - train - 247 - epoch 5 step 110/605 global 2530 loss 0.4461
+2026-11-01 23:59:07,470 - INFO - main.py - train - 247 - epoch 5 step 120/605 global 2540 loss 0.5357
+2026-11-01 23:59:12,832 - INFO - main.py - train - 247 - epoch 5 step 130/605 global 2550 loss 0.8722
+2026-11-01 23:59:18,144 - INFO - main.py - train - 247 - epoch 5 step 140/605 global 2560 loss 0.6450
+2026-11-01 23:59:23,375 - INFO - main.py - train - 247 - epoch 5 step 150/605 global 2570 loss 0.6935
+2026-11-01 23:59:28,608 - INFO - main.py - train - 247 - epoch 5 step 160/605 global 2580 loss 0.6895
+2026-11-01 23:59:33,838 - INFO - main.py - train - 247 - epoch 5 step 170/605 global 2590 loss 0.3689
+2026-11-01 23:59:39,308 - INFO - main.py - train - 247 - epoch 5 step 180/605 global 2600 loss 0.9470
+2026-11-01 23:59:45,091 - INFO - main.py - train - 247 - epoch 5 step 190/605 global 2610 loss 0.5499
+2026-11-01 23:59:50,196 - INFO - main.py - evaluate - 137 - [dev] precision=0.7864 recall=0.8103 micro_f1=0.7982 sent_em=0.5847 (628/1074)
+2026-11-01 23:59:50,196 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6582    0.6980    0.6775       298
+        book     0.8145    0.8145    0.8145       124
+     company     0.8322    0.7829    0.8068       304
+        game     0.7360    0.8558    0.7914       215
+  government     0.8125    0.8492    0.8305       199
+       movie     0.7917    0.7090    0.7480       134
+        name     0.8919    0.9041    0.8980       365
+organization     0.7699    0.8395    0.8032       299
+    position     0.7929    0.8221    0.8072       326
+       scene     0.7482    0.7429    0.7455       140
+
+    micro-f1     0.7864    0.8103    0.7982      2404
+
+2026-11-01 23:59:55,462 - INFO - main.py - train - 247 - epoch 5 step 200/605 global 2620 loss 0.6726
+2026-11-02 00:00:01,528 - INFO - main.py - train - 247 - epoch 5 step 210/605 global 2630 loss 0.8224
+2026-11-02 00:00:06,802 - INFO - main.py - train - 247 - epoch 5 step 220/605 global 2640 loss 0.7232
+2026-11-02 00:00:12,098 - INFO - main.py - train - 247 - epoch 5 step 230/605 global 2650 loss 0.6925
+2026-11-02 00:00:17,395 - INFO - main.py - train - 247 - epoch 5 step 240/605 global 2660 loss 0.5363
+2026-11-02 00:00:22,691 - INFO - main.py - train - 247 - epoch 5 step 250/605 global 2670 loss 0.4948
+2026-11-02 00:00:27,988 - INFO - main.py - train - 247 - epoch 5 step 260/605 global 2680 loss 0.5183
+2026-11-02 00:00:33,562 - INFO - main.py - train - 247 - epoch 5 step 270/605 global 2690 loss 0.5025
+2026-11-02 00:00:39,365 - INFO - main.py - train - 247 - epoch 5 step 280/605 global 2700 loss 0.8523
+2026-11-02 00:00:44,503 - INFO - main.py - evaluate - 137 - [dev] precision=0.7910 recall=0.7966 micro_f1=0.7938 sent_em=0.5754 (618/1074)
+2026-11-02 00:00:44,503 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6714    0.6309    0.6505       298
+        book     0.8519    0.7419    0.7931       124
+     company     0.8125    0.7697    0.7905       304
+        game     0.7702    0.8419    0.8044       215
+  government     0.7946    0.8945    0.8416       199
+       movie     0.7857    0.7388    0.7615       134
+        name     0.8808    0.8904    0.8856       365
+organization     0.8536    0.7993    0.8256       299
+    position     0.7389    0.8160    0.7755       326
+       scene     0.7483    0.8071    0.7766       140
+
+    micro-f1     0.7910    0.7966    0.7938      2404
+
+2026-11-02 00:00:49,767 - INFO - main.py - train - 247 - epoch 5 step 290/605 global 2710 loss 0.6174
+2026-11-02 00:00:55,780 - INFO - main.py - train - 247 - epoch 5 step 300/605 global 2720 loss 0.7938
+2026-11-02 00:01:01,087 - INFO - main.py - train - 247 - epoch 5 step 310/605 global 2730 loss 1.0206
+2026-11-02 00:01:06,322 - INFO - main.py - train - 247 - epoch 5 step 320/605 global 2740 loss 0.7111
+2026-11-02 00:01:11,550 - INFO - main.py - train - 247 - epoch 5 step 330/605 global 2750 loss 0.5817
+2026-11-02 00:01:16,782 - INFO - main.py - train - 247 - epoch 5 step 340/605 global 2760 loss 0.5392
+2026-11-02 00:01:22,028 - INFO - main.py - train - 247 - epoch 5 step 350/605 global 2770 loss 0.7520
+2026-11-02 00:01:27,544 - INFO - main.py - train - 247 - epoch 5 step 360/605 global 2780 loss 0.5879
+2026-11-02 00:01:33,327 - INFO - main.py - train - 247 - epoch 5 step 370/605 global 2790 loss 0.6752
+2026-11-02 00:01:38,416 - INFO - main.py - evaluate - 137 - [dev] precision=0.7956 recall=0.8032 micro_f1=0.7994 sent_em=0.5754 (618/1074)
+2026-11-02 00:01:38,416 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6879    0.6879    0.6879       298
+        book     0.7966    0.7581    0.7769       124
+     company     0.8070    0.7566    0.7810       304
+        game     0.7605    0.8419    0.7991       215
+  government     0.8000    0.8643    0.8309       199
+       movie     0.7652    0.7537    0.7594       134
+        name     0.8986    0.8986    0.8986       365
+organization     0.8598    0.7793    0.8175       299
+    position     0.7836    0.8221    0.8024       326
+       scene     0.7301    0.8500    0.7855       140
+
+    micro-f1     0.7956    0.8032    0.7994      2404
+
+2026-11-02 00:01:43,672 - INFO - main.py - train - 247 - epoch 5 step 380/605 global 2800 loss 0.7832
+2026-11-02 00:01:49,704 - INFO - main.py - train - 247 - epoch 5 step 390/605 global 2810 loss 0.5988
+2026-11-02 00:01:54,888 - INFO - main.py - train - 247 - epoch 5 step 400/605 global 2820 loss 0.6022
+2026-11-02 00:02:00,133 - INFO - main.py - train - 247 - epoch 5 step 410/605 global 2830 loss 0.7185
+2026-11-02 00:02:05,386 - INFO - main.py - train - 247 - epoch 5 step 420/605 global 2840 loss 0.8277
+2026-11-02 00:02:10,627 - INFO - main.py - train - 247 - epoch 5 step 430/605 global 2850 loss 0.6768
+2026-11-02 00:02:15,874 - INFO - main.py - train - 247 - epoch 5 step 440/605 global 2860 loss 0.7093
+2026-11-02 00:02:21,312 - INFO - main.py - train - 247 - epoch 5 step 450/605 global 2870 loss 0.4125
+2026-11-02 00:02:27,196 - INFO - main.py - train - 247 - epoch 5 step 460/605 global 2880 loss 0.7077
+2026-11-02 00:02:32,362 - INFO - main.py - evaluate - 137 - [dev] precision=0.7748 recall=0.8099 micro_f1=0.7919 sent_em=0.5708 (613/1074)
+2026-11-02 00:02:32,362 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6296    0.7416    0.6810       298
+        book     0.8305    0.7903    0.8099       124
+     company     0.8161    0.8026    0.8093       304
+        game     0.8089    0.8465    0.8273       215
+  government     0.7642    0.8141    0.7883       199
+       movie     0.7500    0.7836    0.7664       134
+        name     0.9081    0.8932    0.9006       365
+organization     0.7883    0.8094    0.7987       299
+    position     0.7227    0.7914    0.7555       326
+       scene     0.7517    0.7786    0.7649       140
+
+    micro-f1     0.7748    0.8099    0.7919      2404
+
+2026-11-02 00:02:37,644 - INFO - main.py - train - 247 - epoch 5 step 470/605 global 2890 loss 0.6668
+2026-11-02 00:02:43,518 - INFO - main.py - train - 247 - epoch 5 step 480/605 global 2900 loss 0.5954
+2026-11-02 00:02:48,836 - INFO - main.py - train - 247 - epoch 5 step 490/605 global 2910 loss 0.6919
+2026-11-02 00:02:54,086 - INFO - main.py - train - 247 - epoch 5 step 500/605 global 2920 loss 0.7087
+2026-11-02 00:02:59,321 - INFO - main.py - train - 247 - epoch 5 step 510/605 global 2930 loss 0.5386
+2026-11-02 00:03:04,552 - INFO - main.py - train - 247 - epoch 5 step 520/605 global 2940 loss 0.5497
+2026-11-02 00:03:09,788 - INFO - main.py - train - 247 - epoch 5 step 530/605 global 2950 loss 0.6142
+2026-11-02 00:03:15,231 - INFO - main.py - train - 247 - epoch 5 step 540/605 global 2960 loss 0.6981
+2026-11-02 00:03:21,010 - INFO - main.py - train - 247 - epoch 5 step 550/605 global 2970 loss 0.8625
+2026-11-02 00:03:26,188 - INFO - main.py - evaluate - 137 - [dev] precision=0.7966 recall=0.8066 micro_f1=0.8016 sent_em=0.5819 (625/1074)
+2026-11-02 00:03:26,188 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6700    0.6678    0.6689       298
+        book     0.8240    0.8306    0.8273       124
+     company     0.8114    0.7928    0.8020       304
+        game     0.7982    0.8279    0.8128       215
+  government     0.8182    0.8141    0.8161       199
+       movie     0.8065    0.7463    0.7752       134
+        name     0.8920    0.8822    0.8871       365
+organization     0.8071    0.8395    0.8230       299
+    position     0.7816    0.8344    0.8071       326
+       scene     0.7400    0.7929    0.7655       140
+
+    micro-f1     0.7966    0.8066    0.8016      2404
+
+2026-11-02 00:03:31,413 - INFO - main.py - train - 247 - epoch 5 step 560/605 global 2980 loss 0.6611
+2026-11-02 00:03:37,388 - INFO - main.py - train - 247 - epoch 5 step 570/605 global 2990 loss 0.4987
+2026-11-02 00:03:42,713 - INFO - main.py - train - 247 - epoch 5 step 580/605 global 3000 loss 0.7672
+2026-11-02 00:03:47,887 - INFO - main.py - train - 247 - epoch 5 step 590/605 global 3010 loss 0.5707
+2026-11-02 00:03:53,214 - INFO - main.py - train - 247 - epoch 5 step 600/605 global 3020 loss 0.9027
+2026-11-02 00:04:00,984 - INFO - main.py - evaluate - 137 - [dev] precision=0.7876 recall=0.8111 micro_f1=0.7992 sent_em=0.5773 (620/1074)
+2026-11-02 00:04:00,984 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6768    0.6745    0.6756       298
+        book     0.8145    0.8145    0.8145       124
+     company     0.8067    0.7961    0.8013       304
+        game     0.7911    0.8279    0.8091       215
+  government     0.7812    0.8794    0.8274       199
+       movie     0.8319    0.7015    0.7611       134
+        name     0.8697    0.8959    0.8826       365
+organization     0.7744    0.8495    0.8102       299
+    position     0.7718    0.8405    0.8047       326
+       scene     0.7761    0.7429    0.7591       140
+
+    micro-f1     0.7876    0.8111    0.7992      2404
+
+2026-11-02 00:04:00,986 - INFO - main.py - train - 286 - epoch 5 done, best dev f1=0.8131 @step 1620, elapsed 30.7 min
+2026-11-02 00:04:03,586 - INFO - main.py - train - 247 - epoch 6 step 5/605 global 3030 loss 0.1803
+2026-11-02 00:04:09,054 - INFO - main.py - train - 247 - epoch 6 step 15/605 global 3040 loss 0.3189
+2026-11-02 00:04:15,559 - INFO - main.py - train - 247 - epoch 6 step 25/605 global 3050 loss 0.4600
+2026-11-02 00:04:20,958 - INFO - main.py - train - 247 - epoch 6 step 35/605 global 3060 loss 0.4029
+2026-11-02 00:04:26,159 - INFO - main.py - evaluate - 137 - [dev] precision=0.7898 recall=0.8145 micro_f1=0.8020 sent_em=0.5773 (620/1074)
+2026-11-02 00:04:26,159 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6849    0.6711    0.6780       298
+        book     0.8264    0.8065    0.8163       124
+     company     0.8110    0.7763    0.7933       304
+        game     0.7937    0.8233    0.8082       215
+  government     0.7919    0.8794    0.8333       199
+       movie     0.8000    0.7463    0.7722       134
+        name     0.8797    0.9014    0.8904       365
+organization     0.7688    0.8562    0.8101       299
+    position     0.7682    0.8436    0.8041       326
+       scene     0.7801    0.7857    0.7829       140
+
+    micro-f1     0.7898    0.8145    0.8020      2404
+
+2026-11-02 00:04:31,414 - INFO - main.py - train - 247 - epoch 6 step 45/605 global 3070 loss 0.4850
+2026-11-02 00:04:37,457 - INFO - main.py - train - 247 - epoch 6 step 55/605 global 3080 loss 0.5129
+2026-11-02 00:04:42,743 - INFO - main.py - train - 247 - epoch 6 step 65/605 global 3090 loss 0.3992
+2026-11-02 00:04:48,477 - INFO - main.py - train - 247 - epoch 6 step 75/605 global 3100 loss 0.3705
+2026-11-02 00:04:53,987 - INFO - main.py - train - 247 - epoch 6 step 85/605 global 3110 loss 0.4902
+2026-11-02 00:04:59,205 - INFO - main.py - train - 247 - epoch 6 step 95/605 global 3120 loss 0.5024
+2026-11-02 00:05:04,457 - INFO - main.py - train - 247 - epoch 6 step 105/605 global 3130 loss 0.5780
+2026-11-02 00:05:10,262 - INFO - main.py - train - 247 - epoch 6 step 115/605 global 3140 loss 0.4773
+2026-11-02 00:05:15,913 - INFO - main.py - train - 247 - epoch 6 step 125/605 global 3150 loss 0.3622
+2026-11-02 00:05:20,986 - INFO - main.py - evaluate - 137 - [dev] precision=0.7922 recall=0.7978 micro_f1=0.7950 sent_em=0.5661 (608/1074)
+2026-11-02 00:05:20,986 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6852    0.7013    0.6932       298
+        book     0.8661    0.7823    0.8220       124
+     company     0.8262    0.7664    0.7952       304
+        game     0.7904    0.8419    0.8153       215
+  government     0.8020    0.8141    0.8080       199
+       movie     0.7537    0.7537    0.7537       134
+        name     0.8737    0.8904    0.8820       365
+organization     0.7778    0.7960    0.7868       299
+    position     0.7768    0.8006    0.7885       326
+       scene     0.7762    0.7929    0.7845       140
+
+    micro-f1     0.7922    0.7978    0.7950      2404
+
+2026-11-02 00:05:26,342 - INFO - main.py - train - 247 - epoch 6 step 135/605 global 3160 loss 0.4438
+2026-11-02 00:05:32,357 - INFO - main.py - train - 247 - epoch 6 step 145/605 global 3170 loss 0.3113
+2026-11-02 00:05:37,642 - INFO - main.py - train - 247 - epoch 6 step 155/605 global 3180 loss 0.3579
+2026-11-02 00:05:42,873 - INFO - main.py - train - 247 - epoch 6 step 165/605 global 3190 loss 0.2027
+2026-11-02 00:05:48,109 - INFO - main.py - train - 247 - epoch 6 step 175/605 global 3200 loss 0.4257
+2026-11-02 00:05:53,342 - INFO - main.py - train - 247 - epoch 6 step 185/605 global 3210 loss 0.3719
+2026-11-02 00:05:58,579 - INFO - main.py - train - 247 - epoch 6 step 195/605 global 3220 loss 0.4296
+2026-11-02 00:06:04,125 - INFO - main.py - train - 247 - epoch 6 step 205/605 global 3230 loss 0.4892
+2026-11-02 00:06:09,880 - INFO - main.py - train - 247 - epoch 6 step 215/605 global 3240 loss 0.4044
+2026-11-02 00:06:15,079 - INFO - main.py - evaluate - 137 - [dev] precision=0.7972 recall=0.8078 micro_f1=0.8025 sent_em=0.5801 (623/1074)
+2026-11-02 00:06:15,079 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6733    0.6846    0.6789       298
+        book     0.8130    0.8065    0.8097       124
+     company     0.8172    0.7796    0.7980       304
+        game     0.8208    0.8093    0.8150       215
+  government     0.7972    0.8693    0.8317       199
+       movie     0.7891    0.7537    0.7710       134
+        name     0.8883    0.8932    0.8907       365
+organization     0.7934    0.8094    0.8013       299
+    position     0.8047    0.8344    0.8193       326
+       scene     0.7386    0.8071    0.7713       140
+
+    micro-f1     0.7972    0.8078    0.8025      2404
+
+2026-11-02 00:06:20,367 - INFO - main.py - train - 247 - epoch 6 step 225/605 global 3250 loss 0.5207
+2026-11-02 00:06:26,338 - INFO - main.py - train - 247 - epoch 6 step 235/605 global 3260 loss 0.2989
+2026-11-02 00:06:31,625 - INFO - main.py - train - 247 - epoch 6 step 245/605 global 3270 loss 0.4044
+2026-11-02 00:06:36,810 - INFO - main.py - train - 247 - epoch 6 step 255/605 global 3280 loss 0.5514
+2026-11-02 00:06:42,048 - INFO - main.py - train - 247 - epoch 6 step 265/605 global 3290 loss 0.3507
+2026-11-02 00:06:47,289 - INFO - main.py - train - 247 - epoch 6 step 275/605 global 3300 loss 0.2890
+2026-11-02 00:06:52,526 - INFO - main.py - train - 247 - epoch 6 step 285/605 global 3310 loss 0.3611
+2026-11-02 00:06:58,049 - INFO - main.py - train - 247 - epoch 6 step 295/605 global 3320 loss 0.3650
+2026-11-02 00:07:03,832 - INFO - main.py - train - 247 - epoch 6 step 305/605 global 3330 loss 0.3503
+2026-11-02 00:07:08,936 - INFO - main.py - evaluate - 137 - [dev] precision=0.7800 recall=0.8037 micro_f1=0.7916 sent_em=0.5633 (605/1074)
+2026-11-02 00:07:08,936 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6476    0.6846    0.6656       298
+        book     0.8083    0.7823    0.7951       124
+     company     0.7979    0.7664    0.7819       304
+        game     0.7832    0.8233    0.8027       215
+  government     0.7824    0.8492    0.8145       199
+       movie     0.7556    0.7612    0.7584       134
+        name     0.8560    0.8959    0.8755       365
+organization     0.8006    0.8462    0.8228       299
+    position     0.7717    0.8190    0.7946       326
+       scene     0.7984    0.7357    0.7658       140
+
+    micro-f1     0.7800    0.8037    0.7916      2404
+
+2026-11-02 00:07:14,198 - INFO - main.py - train - 247 - epoch 6 step 315/605 global 3340 loss 0.3290
+2026-11-02 00:07:20,285 - INFO - main.py - train - 247 - epoch 6 step 325/605 global 3350 loss 0.4136
+2026-11-02 00:07:25,521 - INFO - main.py - train - 247 - epoch 6 step 335/605 global 3360 loss 0.3933
+2026-11-02 00:07:30,759 - INFO - main.py - train - 247 - epoch 6 step 345/605 global 3370 loss 0.5047
+2026-11-02 00:07:36,004 - INFO - main.py - train - 247 - epoch 6 step 355/605 global 3380 loss 0.4199
+2026-11-02 00:07:41,247 - INFO - main.py - train - 247 - epoch 6 step 365/605 global 3390 loss 0.6297
+2026-11-02 00:07:46,486 - INFO - main.py - train - 247 - epoch 6 step 375/605 global 3400 loss 0.3561
+2026-11-02 00:07:52,003 - INFO - main.py - train - 247 - epoch 6 step 385/605 global 3410 loss 0.3854
+2026-11-02 00:07:57,773 - INFO - main.py - train - 247 - epoch 6 step 395/605 global 3420 loss 0.4666
+2026-11-02 00:08:02,894 - INFO - main.py - evaluate - 137 - [dev] precision=0.7795 recall=0.8116 micro_f1=0.7952 sent_em=0.5680 (610/1074)
+2026-11-02 00:08:02,894 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6735    0.6644    0.6689       298
+        book     0.7394    0.8468    0.7895       124
+     company     0.8166    0.7763    0.7960       304
+        game     0.7540    0.8698    0.8078       215
+  government     0.7733    0.8744    0.8208       199
+       movie     0.7833    0.7015    0.7402       134
+        name     0.8895    0.8822    0.8858       365
+organization     0.7900    0.8428    0.8155       299
+    position     0.7712    0.8374    0.8029       326
+       scene     0.7333    0.7857    0.7586       140
+
+    micro-f1     0.7795    0.8116    0.7952      2404
+
+2026-11-02 00:08:08,152 - INFO - main.py - train - 247 - epoch 6 step 405/605 global 3430 loss 0.6142
+2026-11-02 00:08:14,263 - INFO - main.py - train - 247 - epoch 6 step 415/605 global 3440 loss 0.3684
+2026-11-02 00:08:19,567 - INFO - main.py - train - 247 - epoch 6 step 425/605 global 3450 loss 0.5349
+2026-11-02 00:08:24,867 - INFO - main.py - train - 247 - epoch 6 step 435/605 global 3460 loss 0.4697
+2026-11-02 00:08:30,128 - INFO - main.py - train - 247 - epoch 6 step 445/605 global 3470 loss 0.3876
+2026-11-02 00:08:35,378 - INFO - main.py - train - 247 - epoch 6 step 455/605 global 3480 loss 0.5713
+2026-11-02 00:08:40,635 - INFO - main.py - train - 247 - epoch 6 step 465/605 global 3490 loss 0.3980
+2026-11-02 00:08:46,166 - INFO - main.py - train - 247 - epoch 6 step 475/605 global 3500 loss 0.6603
+2026-11-02 00:08:51,890 - INFO - main.py - train - 247 - epoch 6 step 485/605 global 3510 loss 0.3853
+2026-11-02 00:08:57,087 - INFO - main.py - evaluate - 137 - [dev] precision=0.7877 recall=0.8103 micro_f1=0.7989 sent_em=0.5764 (619/1074)
+2026-11-02 00:08:57,087 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6722    0.6812    0.6767       298
+        book     0.8462    0.7984    0.8216       124
+     company     0.7538    0.8059    0.7790       304
+        game     0.8091    0.8279    0.8184       215
+  government     0.7981    0.8543    0.8252       199
+       movie     0.7761    0.7761    0.7761       134
+        name     0.8962    0.8986    0.8974       365
+organization     0.8000    0.8161    0.8079       299
+    position     0.7686    0.8252    0.7959       326
+       scene     0.7660    0.7714    0.7687       140
+
+    micro-f1     0.7877    0.8103    0.7989      2404
+
+2026-11-02 00:09:02,355 - INFO - main.py - train - 247 - epoch 6 step 495/605 global 3520 loss 0.5619
+2026-11-02 00:09:08,341 - INFO - main.py - train - 247 - epoch 6 step 505/605 global 3530 loss 0.4332
+2026-11-02 00:09:13,634 - INFO - main.py - train - 247 - epoch 6 step 515/605 global 3540 loss 0.4419
+2026-11-02 00:09:18,878 - INFO - main.py - train - 247 - epoch 6 step 525/605 global 3550 loss 0.3262
+2026-11-02 00:09:24,121 - INFO - main.py - train - 247 - epoch 6 step 535/605 global 3560 loss 0.5203
+2026-11-02 00:09:29,351 - INFO - main.py - train - 247 - epoch 6 step 545/605 global 3570 loss 0.4871
+2026-11-02 00:09:34,585 - INFO - main.py - train - 247 - epoch 6 step 555/605 global 3580 loss 0.2453
+2026-11-02 00:09:40,126 - INFO - main.py - train - 247 - epoch 6 step 565/605 global 3590 loss 0.6190
+2026-11-02 00:09:45,866 - INFO - main.py - train - 247 - epoch 6 step 575/605 global 3600 loss 0.5481
+2026-11-02 00:09:51,068 - INFO - main.py - evaluate - 137 - [dev] precision=0.7840 recall=0.8170 micro_f1=0.8002 sent_em=0.5885 (632/1074)
+2026-11-02 00:09:51,068 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6746    0.6678    0.6712       298
+        book     0.7920    0.7984    0.7952       124
+     company     0.7896    0.8026    0.7961       304
+        game     0.7806    0.8605    0.8186       215
+  government     0.8204    0.8492    0.8346       199
+       movie     0.7734    0.7388    0.7557       134
+        name     0.8978    0.8904    0.8941       365
+organization     0.7822    0.8528    0.8160       299
+    position     0.7688    0.8466    0.8058       326
+       scene     0.7152    0.8071    0.7584       140
+
+    micro-f1     0.7840    0.8170    0.8002      2404
+
+2026-11-02 00:09:56,329 - INFO - main.py - train - 247 - epoch 6 step 585/605 global 3610 loss 0.3370
+2026-11-02 00:10:02,435 - INFO - main.py - train - 247 - epoch 6 step 595/605 global 3620 loss 0.3640
+2026-11-02 00:10:07,740 - INFO - main.py - train - 247 - epoch 6 step 605/605 global 3630 loss 0.6620
+2026-11-02 00:10:12,873 - INFO - main.py - evaluate - 137 - [dev] precision=0.7903 recall=0.7962 micro_f1=0.7932 sent_em=0.5717 (614/1074)
+2026-11-02 00:10:12,873 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6392    0.6779    0.6580       298
+        book     0.8000    0.8065    0.8032       124
+     company     0.8262    0.7664    0.7952       304
+        game     0.8125    0.8465    0.8292       215
+  government     0.7773    0.8593    0.8162       199
+       movie     0.7907    0.7612    0.7757       134
+        name     0.8625    0.8767    0.8696       365
+organization     0.8587    0.7926    0.8243       299
+    position     0.7611    0.8405    0.7988       326
+       scene     0.7815    0.6643    0.7181       140
+
+    micro-f1     0.7903    0.7962    0.7932      2404
+
+2026-11-02 00:10:12,875 - INFO - main.py - train - 286 - epoch 6 done, best dev f1=0.8131 @step 1620, elapsed 36.9 min
+2026-11-02 00:10:18,261 - INFO - main.py - train - 247 - epoch 7 step 10/605 global 3640 loss 0.2345
+2026-11-02 00:10:24,253 - INFO - main.py - train - 247 - epoch 7 step 20/605 global 3650 loss 0.2602
+2026-11-02 00:10:29,556 - INFO - main.py - train - 247 - epoch 7 step 30/605 global 3660 loss 0.3035
+2026-11-02 00:10:34,998 - INFO - main.py - train - 247 - epoch 7 step 40/605 global 3670 loss 0.3278
+2026-11-02 00:10:40,867 - INFO - main.py - train - 247 - epoch 7 step 50/605 global 3680 loss 0.1908
+2026-11-02 00:10:46,109 - INFO - main.py - train - 247 - epoch 7 step 60/605 global 3690 loss 0.3609
+2026-11-02 00:10:51,290 - INFO - main.py - evaluate - 137 - [dev] precision=0.7946 recall=0.8045 micro_f1=0.7995 sent_em=0.5782 (621/1074)
+2026-11-02 00:10:51,290 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6796    0.6477    0.6632       298
+        book     0.8130    0.8065    0.8097       124
+     company     0.8370    0.7434    0.7875       304
+        game     0.7991    0.8512    0.8243       215
+  government     0.8300    0.8342    0.8321       199
+       movie     0.7953    0.7537    0.7739       134
+        name     0.8901    0.9096    0.8997       365
+organization     0.7806    0.8328    0.8058       299
+    position     0.7597    0.8436    0.7994       326
+       scene     0.7415    0.7786    0.7596       140
+
+    micro-f1     0.7946    0.8045    0.7995      2404
+
+2026-11-02 00:10:56,737 - INFO - main.py - train - 247 - epoch 7 step 70/605 global 3700 loss 0.2963
+2026-11-02 00:11:03,322 - INFO - main.py - train - 247 - epoch 7 step 80/605 global 3710 loss 0.2251
+2026-11-02 00:11:08,687 - INFO - main.py - train - 247 - epoch 7 step 90/605 global 3720 loss 0.3145
+2026-11-02 00:11:13,952 - INFO - main.py - train - 247 - epoch 7 step 100/605 global 3730 loss 0.3047
+2026-11-02 00:11:19,333 - INFO - main.py - train - 247 - epoch 7 step 110/605 global 3740 loss 0.3285
+2026-11-02 00:11:24,563 - INFO - main.py - train - 247 - epoch 7 step 120/605 global 3750 loss 0.1876
+2026-11-02 00:11:29,891 - INFO - main.py - train - 247 - epoch 7 step 130/605 global 3760 loss 0.2227
+2026-11-02 00:11:35,667 - INFO - main.py - train - 247 - epoch 7 step 140/605 global 3770 loss 0.3907
+2026-11-02 00:11:41,228 - INFO - main.py - train - 247 - epoch 7 step 150/605 global 3780 loss 0.1805
+2026-11-02 00:11:46,312 - INFO - main.py - evaluate - 137 - [dev] precision=0.7877 recall=0.8120 micro_f1=0.7997 sent_em=0.5782 (621/1074)
+2026-11-02 00:11:46,313 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6581    0.6846    0.6711       298
+        book     0.8226    0.8226    0.8226       124
+     company     0.8276    0.7895    0.8081       304
+        game     0.7863    0.8558    0.8196       215
+  government     0.7161    0.8492    0.7770       199
+       movie     0.8083    0.7239    0.7638       134
+        name     0.9038    0.9014    0.9026       365
+organization     0.8133    0.8161    0.8147       299
+    position     0.7746    0.8436    0.8076       326
+       scene     0.7448    0.7714    0.7579       140
+
+    micro-f1     0.7877    0.8120    0.7997      2404
+
+2026-11-02 00:11:51,705 - INFO - main.py - train - 247 - epoch 7 step 160/605 global 3790 loss 0.2959
+2026-11-02 00:11:57,681 - INFO - main.py - train - 247 - epoch 7 step 170/605 global 3800 loss 0.1956
+2026-11-02 00:12:02,936 - INFO - main.py - train - 247 - epoch 7 step 180/605 global 3810 loss 0.1721
+2026-11-02 00:12:08,225 - INFO - main.py - train - 247 - epoch 7 step 190/605 global 3820 loss 0.3422
+2026-11-02 00:12:13,512 - INFO - main.py - train - 247 - epoch 7 step 200/605 global 3830 loss 0.3053
+2026-11-02 00:12:18,797 - INFO - main.py - train - 247 - epoch 7 step 210/605 global 3840 loss 0.3338
+2026-11-02 00:12:24,085 - INFO - main.py - train - 247 - epoch 7 step 220/605 global 3850 loss 0.1791
+2026-11-02 00:12:29,949 - INFO - main.py - train - 247 - epoch 7 step 230/605 global 3860 loss 0.2649
+2026-11-02 00:12:35,480 - INFO - main.py - train - 247 - epoch 7 step 240/605 global 3870 loss 0.3109
+2026-11-02 00:12:40,651 - INFO - main.py - evaluate - 137 - [dev] precision=0.7868 recall=0.8120 micro_f1=0.7992 sent_em=0.5736 (616/1074)
+2026-11-02 00:12:40,651 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6713    0.6510    0.6610       298
+        book     0.7874    0.8065    0.7968       124
+     company     0.8123    0.7829    0.7973       304
+        game     0.7895    0.8372    0.8126       215
+  government     0.8259    0.8342    0.8300       199
+       movie     0.7556    0.7612    0.7584       134
+        name     0.8790    0.8959    0.8874       365
+organization     0.7853    0.8562    0.8192       299
+    position     0.7869    0.8497    0.8171       326
+       scene     0.7089    0.8000    0.7517       140
+
+    micro-f1     0.7868    0.8120    0.7992      2404
+
+2026-11-02 00:12:46,082 - INFO - main.py - train - 247 - epoch 7 step 250/605 global 3880 loss 0.1766
+2026-11-02 00:12:51,984 - INFO - main.py - train - 247 - epoch 7 step 260/605 global 3890 loss 0.1493
+2026-11-02 00:12:57,361 - INFO - main.py - train - 247 - epoch 7 step 270/605 global 3900 loss 0.1937
+2026-11-02 00:13:02,689 - INFO - main.py - train - 247 - epoch 7 step 280/605 global 3910 loss 0.2225
+2026-11-02 00:13:07,930 - INFO - main.py - train - 247 - epoch 7 step 290/605 global 3920 loss 0.3931
+2026-11-02 00:13:13,174 - INFO - main.py - train - 247 - epoch 7 step 300/605 global 3930 loss 0.4594
+2026-11-02 00:13:18,413 - INFO - main.py - train - 247 - epoch 7 step 310/605 global 3940 loss 0.2466
+2026-11-02 00:13:24,279 - INFO - main.py - train - 247 - epoch 7 step 320/605 global 3950 loss 0.2096
+2026-11-02 00:13:29,768 - INFO - main.py - train - 247 - epoch 7 step 330/605 global 3960 loss 0.2773
+2026-11-02 00:13:34,933 - INFO - main.py - evaluate - 137 - [dev] precision=0.7947 recall=0.7953 micro_f1=0.7950 sent_em=0.5642 (606/1074)
+2026-11-02 00:13:34,933 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6744    0.6812    0.6778       298
+        book     0.8250    0.7984    0.8115       124
+     company     0.8179    0.7829    0.8000       304
+        game     0.8018    0.8465    0.8235       215
+  government     0.8010    0.7889    0.7949       199
+       movie     0.7652    0.7537    0.7594       134
+        name     0.8590    0.9014    0.8797       365
+organization     0.8241    0.7993    0.8115       299
+    position     0.8000    0.7975    0.7988       326
+       scene     0.7376    0.7429    0.7402       140
+
+    micro-f1     0.7947    0.7953    0.7950      2404
+
+2026-11-02 00:13:40,519 - INFO - main.py - train - 247 - epoch 7 step 340/605 global 3970 loss 0.3988
+2026-11-02 00:13:46,338 - INFO - main.py - train - 247 - epoch 7 step 350/605 global 3980 loss 0.1479
+2026-11-02 00:13:51,736 - INFO - main.py - train - 247 - epoch 7 step 360/605 global 3990 loss 0.4023
+2026-11-02 00:13:56,992 - INFO - main.py - train - 247 - epoch 7 step 370/605 global 4000 loss 0.4998
+2026-11-02 00:14:02,238 - INFO - main.py - train - 247 - epoch 7 step 380/605 global 4010 loss 0.2517
+2026-11-02 00:14:07,491 - INFO - main.py - train - 247 - epoch 7 step 390/605 global 4020 loss 0.3162
+2026-11-02 00:14:12,734 - INFO - main.py - train - 247 - epoch 7 step 400/605 global 4030 loss 0.3478
+2026-11-02 00:14:18,632 - INFO - main.py - train - 247 - epoch 7 step 410/605 global 4040 loss 0.2677
+2026-11-02 00:14:24,076 - INFO - main.py - train - 247 - epoch 7 step 420/605 global 4050 loss 0.2855
+2026-11-02 00:14:29,202 - INFO - main.py - evaluate - 137 - [dev] precision=0.7896 recall=0.8041 micro_f1=0.7968 sent_em=0.5782 (621/1074)
+2026-11-02 00:14:29,202 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6602    0.6846    0.6722       298
+        book     0.8525    0.8387    0.8455       124
+     company     0.8357    0.7697    0.8014       304
+        game     0.8082    0.8233    0.8157       215
+  government     0.7923    0.8241    0.8079       199
+       movie     0.8130    0.7463    0.7782       134
+        name     0.8803    0.9068    0.8934       365
+organization     0.7553    0.8361    0.7937       299
+    position     0.7607    0.8190    0.7888       326
+       scene     0.7846    0.7286    0.7556       140
+
+    micro-f1     0.7896    0.8041    0.7968      2404
+
+2026-11-02 00:14:34,749 - INFO - main.py - train - 247 - epoch 7 step 430/605 global 4060 loss 0.3693
+2026-11-02 00:14:40,519 - INFO - main.py - train - 247 - epoch 7 step 440/605 global 4070 loss 0.1558
+2026-11-02 00:14:45,824 - INFO - main.py - train - 247 - epoch 7 step 450/605 global 4080 loss 0.2984
+2026-11-02 00:14:51,065 - INFO - main.py - train - 247 - epoch 7 step 460/605 global 4090 loss 0.2259
+2026-11-02 00:14:56,301 - INFO - main.py - train - 247 - epoch 7 step 470/605 global 4100 loss 0.3820
+2026-11-02 00:15:01,541 - INFO - main.py - train - 247 - epoch 7 step 480/605 global 4110 loss 0.2095
+2026-11-02 00:15:06,772 - INFO - main.py - train - 247 - epoch 7 step 490/605 global 4120 loss 0.2098
+2026-11-02 00:15:12,742 - INFO - main.py - train - 247 - epoch 7 step 500/605 global 4130 loss 0.1625
+2026-11-02 00:15:18,034 - INFO - main.py - train - 247 - epoch 7 step 510/605 global 4140 loss 0.3491
+2026-11-02 00:15:23,232 - INFO - main.py - evaluate - 137 - [dev] precision=0.7902 recall=0.8161 micro_f1=0.8029 sent_em=0.5829 (626/1074)
+2026-11-02 00:15:23,232 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6645    0.6711    0.6678       298
+        book     0.8583    0.8306    0.8443       124
+     company     0.8007    0.8059    0.8033       304
+        game     0.8063    0.8326    0.8192       215
+  government     0.7767    0.8392    0.8068       199
+       movie     0.8254    0.7761    0.8000       134
+        name     0.8838    0.8959    0.8898       365
+organization     0.7975    0.8428    0.8195       299
+    position     0.7813    0.8221    0.8012       326
+       scene     0.7134    0.8357    0.7697       140
+
+    micro-f1     0.7902    0.8161    0.8029      2404
+
+2026-11-02 00:15:28,802 - INFO - main.py - train - 247 - epoch 7 step 520/605 global 4150 loss 0.2407
+2026-11-02 00:15:34,485 - INFO - main.py - train - 247 - epoch 7 step 530/605 global 4160 loss 0.2801
+2026-11-02 00:15:39,815 - INFO - main.py - train - 247 - epoch 7 step 540/605 global 4170 loss 0.1621
+2026-11-02 00:15:45,057 - INFO - main.py - train - 247 - epoch 7 step 550/605 global 4180 loss 0.3558
+2026-11-02 00:15:50,298 - INFO - main.py - train - 247 - epoch 7 step 560/605 global 4190 loss 0.3351
+2026-11-02 00:15:55,529 - INFO - main.py - train - 247 - epoch 7 step 570/605 global 4200 loss 0.2000
+2026-11-02 00:16:00,755 - INFO - main.py - train - 247 - epoch 7 step 580/605 global 4210 loss 0.2124
+2026-11-02 00:16:06,708 - INFO - main.py - train - 247 - epoch 7 step 590/605 global 4220 loss 0.1695
+2026-11-02 00:16:12,017 - INFO - main.py - train - 247 - epoch 7 step 600/605 global 4230 loss 0.4262
+2026-11-02 00:16:17,242 - INFO - main.py - evaluate - 137 - [dev] precision=0.7816 recall=0.8099 micro_f1=0.7955 sent_em=0.5708 (613/1074)
+2026-11-02 00:16:17,242 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6525    0.6678    0.6600       298
+        book     0.8673    0.7903    0.8270       124
+     company     0.7685    0.8191    0.7930       304
+        game     0.8100    0.8326    0.8211       215
+  government     0.8250    0.8291    0.8271       199
+       movie     0.8083    0.7239    0.7638       134
+        name     0.8616    0.9041    0.8824       365
+organization     0.7644    0.8462    0.8032       299
+    position     0.7686    0.8252    0.7959       326
+       scene     0.7500    0.7714    0.7606       140
+
+    micro-f1     0.7816    0.8099    0.7955      2404
+
+2026-11-02 00:16:25,680 - INFO - main.py - evaluate - 137 - [dev] precision=0.7822 recall=0.8066 micro_f1=0.7942 sent_em=0.5698 (612/1074)
+2026-11-02 00:16:25,681 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6433    0.6779    0.6601       298
+        book     0.8661    0.7823    0.8220       124
+     company     0.7640    0.8092    0.7859       304
+        game     0.8145    0.8372    0.8257       215
+  government     0.8291    0.8291    0.8291       199
+       movie     0.8167    0.7313    0.7717       134
+        name     0.8549    0.9041    0.8788       365
+organization     0.7799    0.8294    0.8039       299
+    position     0.7686    0.8252    0.7959       326
+       scene     0.7591    0.7429    0.7509       140
+
+    micro-f1     0.7822    0.8066    0.7942      2404
+
+2026-11-02 00:16:25,682 - INFO - main.py - train - 286 - epoch 7 done, best dev f1=0.8131 @step 1620, elapsed 43.1 min
+2026-11-02 00:16:28,493 - INFO - main.py - train - 247 - epoch 8 step 5/605 global 4240 loss 0.0399
+2026-11-02 00:16:34,456 - INFO - main.py - train - 247 - epoch 8 step 15/605 global 4250 loss 0.1174
+2026-11-02 00:16:39,752 - INFO - main.py - train - 247 - epoch 8 step 25/605 global 4260 loss 0.3215
+2026-11-02 00:16:44,989 - INFO - main.py - train - 247 - epoch 8 step 35/605 global 4270 loss 0.1513
+2026-11-02 00:16:50,224 - INFO - main.py - train - 247 - epoch 8 step 45/605 global 4280 loss 0.0868
+2026-11-02 00:16:55,458 - INFO - main.py - train - 247 - epoch 8 step 55/605 global 4290 loss 0.2003
+2026-11-02 00:17:01,287 - INFO - main.py - train - 247 - epoch 8 step 65/605 global 4300 loss 0.1395
+2026-11-02 00:17:07,015 - INFO - main.py - train - 247 - epoch 8 step 75/605 global 4310 loss 0.0805
+2026-11-02 00:17:12,827 - INFO - main.py - train - 247 - epoch 8 step 85/605 global 4320 loss 0.1448
+2026-11-02 00:17:17,990 - INFO - main.py - evaluate - 137 - [dev] precision=0.7876 recall=0.8082 micro_f1=0.7978 sent_em=0.5764 (619/1074)
+2026-11-02 00:17:17,990 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6747    0.6544    0.6644       298
+        book     0.7951    0.7823    0.7886       124
+     company     0.8116    0.7796    0.7953       304
+        game     0.7946    0.8279    0.8109       215
+  government     0.8125    0.8492    0.8305       199
+       movie     0.7852    0.7910    0.7881       134
+        name     0.8862    0.8959    0.8910       365
+organization     0.7911    0.8361    0.8130       299
+    position     0.7618    0.8436    0.8006       326
+       scene     0.7219    0.7786    0.7491       140
+
+    micro-f1     0.7876    0.8082    0.7978      2404
+
+2026-11-02 00:17:23,777 - INFO - main.py - train - 247 - epoch 8 step 95/605 global 4330 loss 0.1736
+2026-11-02 00:17:29,477 - INFO - main.py - train - 247 - epoch 8 step 105/605 global 4340 loss 0.1510
+2026-11-02 00:17:34,695 - INFO - main.py - train - 247 - epoch 8 step 115/605 global 4350 loss 0.1110
+2026-11-02 00:17:39,925 - INFO - main.py - train - 247 - epoch 8 step 125/605 global 4360 loss 0.1216
+2026-11-02 00:17:45,185 - INFO - main.py - train - 247 - epoch 8 step 135/605 global 4370 loss 0.0759
+2026-11-02 00:17:50,438 - INFO - main.py - train - 247 - epoch 8 step 145/605 global 4380 loss 0.1686
+2026-11-02 00:17:55,683 - INFO - main.py - train - 247 - epoch 8 step 155/605 global 4390 loss 0.1260
+2026-11-02 00:18:01,796 - INFO - main.py - train - 247 - epoch 8 step 165/605 global 4400 loss 0.1271
+2026-11-02 00:18:07,112 - INFO - main.py - train - 247 - epoch 8 step 175/605 global 4410 loss 0.1530
+2026-11-02 00:18:12,254 - INFO - main.py - evaluate - 137 - [dev] precision=0.7951 recall=0.8024 micro_f1=0.7988 sent_em=0.5726 (615/1074)
+2026-11-02 00:18:12,254 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6614    0.7081    0.6840       298
+        book     0.8203    0.8468    0.8333       124
+     company     0.8201    0.7796    0.7993       304
+        game     0.7957    0.8512    0.8225       215
+  government     0.8325    0.8241    0.8283       199
+       movie     0.8333    0.7090    0.7661       134
+        name     0.8904    0.8904    0.8904       365
+organization     0.7843    0.8027    0.7934       299
+    position     0.7746    0.8221    0.7976       326
+       scene     0.7652    0.7214    0.7426       140
+
+    micro-f1     0.7951    0.8024    0.7988      2404
+
+2026-11-02 00:18:18,020 - INFO - main.py - train - 247 - epoch 8 step 185/605 global 4420 loss 0.2785
+2026-11-02 00:18:23,546 - INFO - main.py - train - 247 - epoch 8 step 195/605 global 4430 loss 0.1380
+2026-11-02 00:18:28,835 - INFO - main.py - train - 247 - epoch 8 step 205/605 global 4440 loss 0.1757
+2026-11-02 00:18:34,118 - INFO - main.py - train - 247 - epoch 8 step 215/605 global 4450 loss 0.2558
+2026-11-02 00:18:39,406 - INFO - main.py - train - 247 - epoch 8 step 225/605 global 4460 loss 0.1759
+2026-11-02 00:18:44,696 - INFO - main.py - train - 247 - epoch 8 step 235/605 global 4470 loss 0.2226
+2026-11-02 00:18:49,986 - INFO - main.py - train - 247 - epoch 8 step 245/605 global 4480 loss 0.2185
+2026-11-02 00:18:56,061 - INFO - main.py - train - 247 - epoch 8 step 255/605 global 4490 loss 0.1973
+2026-11-02 00:19:01,463 - INFO - main.py - train - 247 - epoch 8 step 265/605 global 4500 loss 0.2048
+2026-11-02 00:19:06,622 - INFO - main.py - evaluate - 137 - [dev] precision=0.7811 recall=0.8062 micro_f1=0.7934 sent_em=0.5698 (612/1074)
+2026-11-02 00:19:06,622 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6250    0.6711    0.6472       298
+        book     0.7939    0.8387    0.8157       124
+     company     0.8321    0.7664    0.7979       304
+        game     0.7879    0.8465    0.8161       215
+  government     0.7941    0.8141    0.8040       199
+       movie     0.7937    0.7463    0.7692       134
+        name     0.8940    0.9014    0.8977       365
+organization     0.7812    0.8361    0.8078       299
+    position     0.7723    0.8221    0.7964       326
+       scene     0.7143    0.7857    0.7483       140
+
+    micro-f1     0.7811    0.8062    0.7934      2404
+
+2026-11-02 00:19:12,502 - INFO - main.py - train - 247 - epoch 8 step 275/605 global 4510 loss 0.1858
+2026-11-02 00:19:18,019 - INFO - main.py - train - 247 - epoch 8 step 285/605 global 4520 loss 0.2306
+2026-11-02 00:19:23,250 - INFO - main.py - train - 247 - epoch 8 step 295/605 global 4530 loss 0.1785
+2026-11-02 00:19:28,509 - INFO - main.py - train - 247 - epoch 8 step 305/605 global 4540 loss 0.1232
+2026-11-02 00:19:33,761 - INFO - main.py - train - 247 - epoch 8 step 315/605 global 4550 loss 0.2343
+2026-11-02 00:19:39,021 - INFO - main.py - train - 247 - epoch 8 step 325/605 global 4560 loss 0.0815
+2026-11-02 00:19:44,285 - INFO - main.py - train - 247 - epoch 8 step 335/605 global 4570 loss 0.1734
+2026-11-02 00:19:50,336 - INFO - main.py - train - 247 - epoch 8 step 345/605 global 4580 loss 0.1868
+2026-11-02 00:19:55,641 - INFO - main.py - train - 247 - epoch 8 step 355/605 global 4590 loss 0.1024
+2026-11-02 00:20:00,802 - INFO - main.py - evaluate - 137 - [dev] precision=0.7957 recall=0.8020 micro_f1=0.7988 sent_em=0.5736 (616/1074)
+2026-11-02 00:20:00,802 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6458    0.6913    0.6677       298
+        book     0.8684    0.7984    0.8319       124
+     company     0.8068    0.7829    0.7947       304
+        game     0.8203    0.8279    0.8241       215
+  government     0.7990    0.8392    0.8186       199
+       movie     0.8095    0.7612    0.7846       134
+        name     0.8975    0.8877    0.8926       365
+organization     0.8007    0.8194    0.8099       299
+    position     0.7788    0.8098    0.7940       326
+       scene     0.7664    0.7500    0.7581       140
+
+    micro-f1     0.7957    0.8020    0.7988      2404
+
+2026-11-02 00:20:06,483 - INFO - main.py - train - 247 - epoch 8 step 365/605 global 4600 loss 0.0867
+2026-11-02 00:20:12,006 - INFO - main.py - train - 247 - epoch 8 step 375/605 global 4610 loss 0.1828
+2026-11-02 00:20:17,242 - INFO - main.py - train - 247 - epoch 8 step 385/605 global 4620 loss 0.1263
+2026-11-02 00:20:22,476 - INFO - main.py - train - 247 - epoch 8 step 395/605 global 4630 loss 0.1707
+2026-11-02 00:20:27,712 - INFO - main.py - train - 247 - epoch 8 step 405/605 global 4640 loss 0.0850
+2026-11-02 00:20:32,948 - INFO - main.py - train - 247 - epoch 8 step 415/605 global 4650 loss 0.1423
+2026-11-02 00:20:38,176 - INFO - main.py - train - 247 - epoch 8 step 425/605 global 4660 loss 0.1535
+2026-11-02 00:20:44,176 - INFO - main.py - train - 247 - epoch 8 step 435/605 global 4670 loss 0.1406
+2026-11-02 00:20:49,475 - INFO - main.py - train - 247 - epoch 8 step 445/605 global 4680 loss 0.0829
+2026-11-02 00:20:54,654 - INFO - main.py - evaluate - 137 - [dev] precision=0.7886 recall=0.8082 micro_f1=0.7983 sent_em=0.5745 (617/1074)
+2026-11-02 00:20:54,654 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6469    0.6946    0.6699       298
+        book     0.7939    0.8387    0.8157       124
+     company     0.8304    0.7730    0.8007       304
+        game     0.8027    0.8326    0.8174       215
+  government     0.7798    0.8543    0.8153       199
+       movie     0.8203    0.7836    0.8015       134
+        name     0.8874    0.8849    0.8861       365
+organization     0.7905    0.8328    0.8111       299
+    position     0.7679    0.8221    0.7941       326
+       scene     0.7744    0.7357    0.7546       140
+
+    micro-f1     0.7886    0.8082    0.7983      2404
+
+2026-11-02 00:21:00,341 - INFO - main.py - train - 247 - epoch 8 step 455/605 global 4690 loss 0.1125
+2026-11-02 00:21:05,946 - INFO - main.py - train - 247 - epoch 8 step 465/605 global 4700 loss 0.0700
+2026-11-02 00:21:11,226 - INFO - main.py - train - 247 - epoch 8 step 475/605 global 4710 loss 0.1185
+2026-11-02 00:21:16,483 - INFO - main.py - train - 247 - epoch 8 step 485/605 global 4720 loss 0.1588
+2026-11-02 00:21:21,743 - INFO - main.py - train - 247 - epoch 8 step 495/605 global 4730 loss 0.3278
+2026-11-02 00:21:26,999 - INFO - main.py - train - 247 - epoch 8 step 505/605 global 4740 loss 0.1914
+2026-11-02 00:21:32,258 - INFO - main.py - train - 247 - epoch 8 step 515/605 global 4750 loss 0.1841
+2026-11-02 00:21:38,275 - INFO - main.py - train - 247 - epoch 8 step 525/605 global 4760 loss 0.1545
+2026-11-02 00:21:43,620 - INFO - main.py - train - 247 - epoch 8 step 535/605 global 4770 loss 0.1956
+2026-11-02 00:21:48,757 - INFO - main.py - evaluate - 137 - [dev] precision=0.7974 recall=0.8024 micro_f1=0.7999 sent_em=0.5847 (628/1074)
+2026-11-02 00:21:48,757 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6783    0.6510    0.6644       298
+        book     0.8015    0.8468    0.8235       124
+     company     0.8160    0.7730    0.7939       304
+        game     0.8072    0.8372    0.8219       215
+  government     0.8000    0.8442    0.8215       199
+       movie     0.8487    0.7537    0.7984       134
+        name     0.8883    0.8932    0.8907       365
+organization     0.7875    0.8428    0.8142       299
+    position     0.7719    0.8098    0.7904       326
+       scene     0.7820    0.7429    0.7619       140
+
+    micro-f1     0.7974    0.8024    0.7999      2404
+
+2026-11-02 00:21:54,472 - INFO - main.py - train - 247 - epoch 8 step 545/605 global 4780 loss 0.2132
+2026-11-02 00:22:00,140 - INFO - main.py - train - 247 - epoch 8 step 555/605 global 4790 loss 0.1456
+2026-11-02 00:22:05,391 - INFO - main.py - train - 247 - epoch 8 step 565/605 global 4800 loss 0.2257
+2026-11-02 00:22:10,629 - INFO - main.py - train - 247 - epoch 8 step 575/605 global 4810 loss 0.3609
+2026-11-02 00:22:15,867 - INFO - main.py - train - 247 - epoch 8 step 585/605 global 4820 loss 0.1661
+2026-11-02 00:22:21,103 - INFO - main.py - train - 247 - epoch 8 step 595/605 global 4830 loss 0.4292
+2026-11-02 00:22:26,298 - INFO - main.py - train - 247 - epoch 8 step 605/605 global 4840 loss 0.2201
+2026-11-02 00:22:31,968 - INFO - main.py - evaluate - 137 - [dev] precision=0.7918 recall=0.8099 micro_f1=0.8007 sent_em=0.5847 (628/1074)
+2026-11-02 00:22:31,968 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6744    0.6812    0.6778       298
+        book     0.8655    0.8306    0.8477       124
+     company     0.8239    0.7697    0.7959       304
+        game     0.7807    0.8279    0.8036       215
+  government     0.8019    0.8342    0.8177       199
+       movie     0.7937    0.7463    0.7692       134
+        name     0.8794    0.8986    0.8889       365
+organization     0.8019    0.8528    0.8266       299
+    position     0.7606    0.8282    0.7930       326
+       scene     0.7432    0.7857    0.7639       140
+
+    micro-f1     0.7918    0.8099    0.8007      2404
+
+2026-11-02 00:22:31,970 - INFO - main.py - train - 286 - epoch 8 done, best dev f1=0.8131 @step 1620, elapsed 49.2 min
+2026-11-02 00:22:37,659 - INFO - main.py - train - 247 - epoch 9 step 10/605 global 4850 loss 0.0314
+2026-11-02 00:22:43,315 - INFO - main.py - train - 247 - epoch 9 step 20/605 global 4860 loss 0.0485
+2026-11-02 00:22:48,493 - INFO - main.py - evaluate - 137 - [dev] precision=0.7917 recall=0.8128 micro_f1=0.8021 sent_em=0.5857 (629/1074)
+2026-11-02 00:22:48,493 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6688    0.6980    0.6831       298
+        book     0.8583    0.8306    0.8443       124
+     company     0.8067    0.7961    0.8013       304
+        game     0.7946    0.8279    0.8109       215
+  government     0.8359    0.8191    0.8274       199
+       movie     0.7874    0.7463    0.7663       134
+        name     0.8777    0.9041    0.8907       365
+organization     0.7895    0.8528    0.8199       299
+    position     0.7634    0.8313    0.7959       326
+       scene     0.7591    0.7429    0.7509       140
+
+    micro-f1     0.7917    0.8128    0.8021      2404
+
+2026-11-02 00:22:54,195 - INFO - main.py - train - 247 - epoch 9 step 30/605 global 4870 loss 0.1703
+2026-11-02 00:22:59,793 - INFO - main.py - train - 247 - epoch 9 step 40/605 global 4880 loss 0.1045
+2026-11-02 00:23:05,011 - INFO - main.py - train - 247 - epoch 9 step 50/605 global 4890 loss 0.0673
+2026-11-02 00:23:10,249 - INFO - main.py - train - 247 - epoch 9 step 60/605 global 4900 loss 0.1763
+2026-11-02 00:23:16,127 - INFO - main.py - train - 247 - epoch 9 step 70/605 global 4910 loss 0.1119
+2026-11-02 00:23:21,497 - INFO - main.py - train - 247 - epoch 9 step 80/605 global 4920 loss 0.1925
+2026-11-02 00:23:26,782 - INFO - main.py - train - 247 - epoch 9 step 90/605 global 4930 loss 0.0295
+2026-11-02 00:23:32,831 - INFO - main.py - train - 247 - epoch 9 step 100/605 global 4940 loss 0.1226
+2026-11-02 00:23:38,090 - INFO - main.py - train - 247 - epoch 9 step 110/605 global 4950 loss 0.1240
+2026-11-02 00:23:43,246 - INFO - main.py - evaluate - 137 - [dev] precision=0.7947 recall=0.8099 micro_f1=0.8022 sent_em=0.5866 (630/1074)
+2026-11-02 00:23:43,246 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6700    0.6812    0.6755       298
+        book     0.8374    0.8306    0.8340       124
+     company     0.8081    0.7895    0.7987       304
+        game     0.8157    0.8233    0.8194       215
+  government     0.7925    0.8442    0.8175       199
+       movie     0.7652    0.7537    0.7594       134
+        name     0.8978    0.8904    0.8941       365
+organization     0.7981    0.8462    0.8214       299
+    position     0.7762    0.8405    0.8071       326
+       scene     0.7687    0.7357    0.7518       140
+
+    micro-f1     0.7947    0.8099    0.8022      2404
+
+2026-11-02 00:23:49,129 - INFO - main.py - train - 247 - epoch 9 step 120/605 global 4960 loss 0.0510
+2026-11-02 00:23:54,721 - INFO - main.py - train - 247 - epoch 9 step 130/605 global 4970 loss 0.0712
+2026-11-02 00:23:59,977 - INFO - main.py - train - 247 - epoch 9 step 140/605 global 4980 loss 0.1383
+2026-11-02 00:24:05,211 - INFO - main.py - train - 247 - epoch 9 step 150/605 global 4990 loss 0.0973
+2026-11-02 00:24:10,441 - INFO - main.py - train - 247 - epoch 9 step 160/605 global 5000 loss 0.0849
+2026-11-02 00:24:15,671 - INFO - main.py - train - 247 - epoch 9 step 170/605 global 5010 loss 0.0821
+2026-11-02 00:24:20,912 - INFO - main.py - train - 247 - epoch 9 step 180/605 global 5020 loss 0.1034
+2026-11-02 00:24:26,900 - INFO - main.py - train - 247 - epoch 9 step 190/605 global 5030 loss 0.1009
+2026-11-02 00:24:32,215 - INFO - main.py - train - 247 - epoch 9 step 200/605 global 5040 loss 0.0829
+2026-11-02 00:24:37,373 - INFO - main.py - evaluate - 137 - [dev] precision=0.7977 recall=0.8070 micro_f1=0.8023 sent_em=0.5810 (624/1074)
+2026-11-02 00:24:37,373 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6592    0.6946    0.6765       298
+        book     0.8475    0.8065    0.8264       124
+     company     0.7896    0.8026    0.7961       304
+        game     0.8054    0.8279    0.8165       215
+  government     0.8300    0.8342    0.8321       199
+       movie     0.7874    0.7463    0.7663       134
+        name     0.9045    0.8822    0.8932       365
+organization     0.8053    0.8161    0.8106       299
+    position     0.7919    0.8405    0.8155       326
+       scene     0.7609    0.7500    0.7554       140
+
+    micro-f1     0.7977    0.8070    0.8023      2404
+
+2026-11-02 00:24:43,357 - INFO - main.py - train - 247 - epoch 9 step 210/605 global 5050 loss 0.1517
+2026-11-02 00:24:48,711 - INFO - main.py - train - 247 - epoch 9 step 220/605 global 5060 loss 0.1114
+2026-11-02 00:24:53,971 - INFO - main.py - train - 247 - epoch 9 step 230/605 global 5070 loss 0.1101
+2026-11-02 00:24:59,277 - INFO - main.py - train - 247 - epoch 9 step 240/605 global 5080 loss 0.0511
+2026-11-02 00:25:04,599 - INFO - main.py - train - 247 - epoch 9 step 250/605 global 5090 loss 0.2408
+2026-11-02 00:25:09,899 - INFO - main.py - train - 247 - epoch 9 step 260/605 global 5100 loss 0.0899
+2026-11-02 00:25:15,151 - INFO - main.py - train - 247 - epoch 9 step 270/605 global 5110 loss 0.0944
+2026-11-02 00:25:21,163 - INFO - main.py - train - 247 - epoch 9 step 280/605 global 5120 loss 0.2648
+2026-11-02 00:25:26,443 - INFO - main.py - train - 247 - epoch 9 step 290/605 global 5130 loss 0.0403
+2026-11-02 00:25:31,525 - INFO - main.py - evaluate - 137 - [dev] precision=0.7941 recall=0.8087 micro_f1=0.8013 sent_em=0.5894 (633/1074)
+2026-11-02 00:25:31,525 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6613    0.6879    0.6743       298
+        book     0.8293    0.8226    0.8259       124
+     company     0.8129    0.7862    0.7993       304
+        game     0.8009    0.8419    0.8209       215
+  government     0.8058    0.8342    0.8198       199
+       movie     0.8033    0.7313    0.7656       134
+        name     0.8986    0.8986    0.8986       365
+organization     0.7930    0.8328    0.8124       299
+    position     0.7669    0.8374    0.8006       326
+       scene     0.7803    0.7357    0.7574       140
+
+    micro-f1     0.7941    0.8087    0.8013      2404
+
+2026-11-02 00:25:37,404 - INFO - main.py - train - 247 - epoch 9 step 300/605 global 5140 loss 0.1303
+2026-11-02 00:25:42,909 - INFO - main.py - train - 247 - epoch 9 step 310/605 global 5150 loss 0.1086
+2026-11-02 00:25:48,179 - INFO - main.py - train - 247 - epoch 9 step 320/605 global 5160 loss 0.1123
+2026-11-02 00:25:53,441 - INFO - main.py - train - 247 - epoch 9 step 330/605 global 5170 loss 0.0807
+2026-11-02 00:25:58,668 - INFO - main.py - train - 247 - epoch 9 step 340/605 global 5180 loss 0.0680
+2026-11-02 00:26:03,916 - INFO - main.py - train - 247 - epoch 9 step 350/605 global 5190 loss 0.0494
+2026-11-02 00:26:09,164 - INFO - main.py - train - 247 - epoch 9 step 360/605 global 5200 loss 0.1105
+2026-11-02 00:26:15,182 - INFO - main.py - train - 247 - epoch 9 step 370/605 global 5210 loss 0.0839
+2026-11-02 00:26:20,496 - INFO - main.py - train - 247 - epoch 9 step 380/605 global 5220 loss 0.0434
+2026-11-02 00:26:25,660 - INFO - main.py - evaluate - 137 - [dev] precision=0.7944 recall=0.8099 micro_f1=0.8021 sent_em=0.5857 (629/1074)
+2026-11-02 00:26:25,660 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6526    0.6745    0.6634       298
+        book     0.8226    0.8226    0.8226       124
+     company     0.8270    0.7862    0.8061       304
+        game     0.8161    0.8465    0.8311       215
+  government     0.8077    0.8442    0.8256       199
+       movie     0.8016    0.7537    0.7769       134
+        name     0.8937    0.8986    0.8962       365
+organization     0.7929    0.8194    0.8059       299
+    position     0.7669    0.8374    0.8006       326
+       scene     0.7660    0.7714    0.7687       140
+
+    micro-f1     0.7944    0.8099    0.8021      2404
+
+2026-11-02 00:26:31,425 - INFO - main.py - train - 247 - epoch 9 step 390/605 global 5230 loss 0.1445
+2026-11-02 00:26:36,986 - INFO - main.py - train - 247 - epoch 9 step 400/605 global 5240 loss 0.1129
+2026-11-02 00:26:42,224 - INFO - main.py - train - 247 - epoch 9 step 410/605 global 5250 loss 0.0653
+2026-11-02 00:26:47,468 - INFO - main.py - train - 247 - epoch 9 step 420/605 global 5260 loss 0.2787
+2026-11-02 00:26:52,711 - INFO - main.py - train - 247 - epoch 9 step 430/605 global 5270 loss 0.0978
+2026-11-02 00:26:57,945 - INFO - main.py - train - 247 - epoch 9 step 440/605 global 5280 loss 0.1344
+2026-11-02 00:27:03,183 - INFO - main.py - train - 247 - epoch 9 step 450/605 global 5290 loss 0.0447
+2026-11-02 00:27:09,253 - INFO - main.py - train - 247 - epoch 9 step 460/605 global 5300 loss 0.0904
+2026-11-02 00:27:14,536 - INFO - main.py - train - 247 - epoch 9 step 470/605 global 5310 loss 0.0768
+2026-11-02 00:27:19,703 - INFO - main.py - evaluate - 137 - [dev] precision=0.7966 recall=0.8082 micro_f1=0.8024 sent_em=0.5866 (630/1074)
+2026-11-02 00:27:19,703 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6860    0.6745    0.6802       298
+        book     0.8226    0.8226    0.8226       124
+     company     0.8114    0.7928    0.8020       304
+        game     0.7913    0.8465    0.8180       215
+  government     0.8038    0.8442    0.8235       199
+       movie     0.8130    0.7463    0.7782       134
+        name     0.8904    0.8904    0.8904       365
+organization     0.8026    0.8161    0.8093       299
+    position     0.7762    0.8190    0.7970       326
+       scene     0.7533    0.8071    0.7793       140
+
+    micro-f1     0.7966    0.8082    0.8024      2404
+
+2026-11-02 00:27:25,570 - INFO - main.py - train - 247 - epoch 9 step 480/605 global 5320 loss 0.1474
+2026-11-02 00:27:30,979 - INFO - main.py - train - 247 - epoch 9 step 490/605 global 5330 loss 0.1225
+2026-11-02 00:27:36,262 - INFO - main.py - train - 247 - epoch 9 step 500/605 global 5340 loss 0.1584
+2026-11-02 00:27:41,548 - INFO - main.py - train - 247 - epoch 9 step 510/605 global 5350 loss 0.0381
+2026-11-02 00:27:46,832 - INFO - main.py - train - 247 - epoch 9 step 520/605 global 5360 loss 0.0241
+2026-11-02 00:27:52,115 - INFO - main.py - train - 247 - epoch 9 step 530/605 global 5370 loss 0.0834
+2026-11-02 00:27:57,398 - INFO - main.py - train - 247 - epoch 9 step 540/605 global 5380 loss 0.0668
+2026-11-02 00:28:03,418 - INFO - main.py - train - 247 - epoch 9 step 550/605 global 5390 loss 0.1279
+2026-11-02 00:28:08,612 - INFO - main.py - train - 247 - epoch 9 step 560/605 global 5400 loss 0.0805
+2026-11-02 00:28:13,732 - INFO - main.py - evaluate - 137 - [dev] precision=0.7980 recall=0.8070 micro_f1=0.8025 sent_em=0.5810 (624/1074)
+2026-11-02 00:28:13,732 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6781    0.6644    0.6712       298
+        book     0.8264    0.8065    0.8163       124
+     company     0.8375    0.7632    0.7986       304
+        game     0.8117    0.8419    0.8265       215
+  government     0.8186    0.8392    0.8288       199
+       movie     0.7891    0.7537    0.7710       134
+        name     0.8757    0.9068    0.8910       365
+organization     0.7893    0.8395    0.8136       299
+    position     0.7784    0.8190    0.7982       326
+       scene     0.7619    0.8000    0.7805       140
+
+    micro-f1     0.7980    0.8070    0.8025      2404
+
+2026-11-02 00:28:19,569 - INFO - main.py - train - 247 - epoch 9 step 570/605 global 5410 loss 0.0556
+2026-11-02 00:28:25,078 - INFO - main.py - train - 247 - epoch 9 step 580/605 global 5420 loss 0.0548
+2026-11-02 00:28:30,311 - INFO - main.py - train - 247 - epoch 9 step 590/605 global 5430 loss 0.0948
+2026-11-02 00:28:35,550 - INFO - main.py - train - 247 - epoch 9 step 600/605 global 5440 loss 0.0766
+2026-11-02 00:28:43,341 - INFO - main.py - evaluate - 137 - [dev] precision=0.7900 recall=0.8182 micro_f1=0.8038 sent_em=0.5847 (628/1074)
+2026-11-02 00:28:43,341 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6955    0.6745    0.6848       298
+        book     0.8031    0.8226    0.8127       124
+     company     0.8246    0.7730    0.7980       304
+        game     0.8044    0.8419    0.8227       215
+  government     0.8113    0.8643    0.8370       199
+       movie     0.7879    0.7761    0.7820       134
+        name     0.8740    0.9123    0.8928       365
+organization     0.7791    0.8495    0.8128       299
+    position     0.7598    0.8344    0.7953       326
+       scene     0.7290    0.8071    0.7661       140
+
+    micro-f1     0.7900    0.8182    0.8038      2404
+
+2026-11-02 00:28:43,343 - INFO - main.py - train - 286 - epoch 9 done, best dev f1=0.8131 @step 1620, elapsed 55.4 min
+2026-11-02 00:28:46,017 - INFO - main.py - train - 247 - epoch 10 step 5/605 global 5450 loss 0.0268
+2026-11-02 00:28:51,915 - INFO - main.py - train - 247 - epoch 10 step 15/605 global 5460 loss 0.0487
+2026-11-02 00:28:57,922 - INFO - main.py - train - 247 - epoch 10 step 25/605 global 5470 loss 0.0788
+2026-11-02 00:29:03,228 - INFO - main.py - train - 247 - epoch 10 step 35/605 global 5480 loss 0.0332
+2026-11-02 00:29:08,476 - INFO - main.py - train - 247 - epoch 10 step 45/605 global 5490 loss 0.0180
+2026-11-02 00:29:13,617 - INFO - main.py - evaluate - 137 - [dev] precision=0.7914 recall=0.8095 micro_f1=0.8003 sent_em=0.5819 (625/1074)
+2026-11-02 00:29:13,617 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6689    0.6577    0.6633       298
+        book     0.8361    0.8226    0.8293       124
+     company     0.8252    0.7763    0.8000       304
+        game     0.7982    0.8465    0.8217       215
+  government     0.8173    0.8543    0.8354       199
+       movie     0.8080    0.7537    0.7799       134
+        name     0.8827    0.9068    0.8946       365
+organization     0.7676    0.8395    0.8019       299
+    position     0.7642    0.8252    0.7935       326
+       scene     0.7552    0.7714    0.7633       140
+
+    micro-f1     0.7914    0.8095    0.8003      2404
+
+2026-11-02 00:29:19,266 - INFO - main.py - train - 247 - epoch 10 step 55/605 global 5500 loss 0.0913
+2026-11-02 00:29:25,040 - INFO - main.py - train - 247 - epoch 10 step 65/605 global 5510 loss 0.0349
+2026-11-02 00:29:30,708 - INFO - main.py - train - 247 - epoch 10 step 75/605 global 5520 loss 0.0845
+2026-11-02 00:29:35,985 - INFO - main.py - train - 247 - epoch 10 step 85/605 global 5530 loss 0.0489
+2026-11-02 00:29:41,272 - INFO - main.py - train - 247 - epoch 10 step 95/605 global 5540 loss 0.0084
+2026-11-02 00:29:46,557 - INFO - main.py - train - 247 - epoch 10 step 105/605 global 5550 loss 0.0415
+2026-11-02 00:29:51,842 - INFO - main.py - train - 247 - epoch 10 step 115/605 global 5560 loss 0.0651
+2026-11-02 00:29:57,871 - INFO - main.py - train - 247 - epoch 10 step 125/605 global 5570 loss 0.0336
+2026-11-02 00:30:03,110 - INFO - main.py - train - 247 - epoch 10 step 135/605 global 5580 loss 0.0763
+2026-11-02 00:30:08,233 - INFO - main.py - evaluate - 137 - [dev] precision=0.7968 recall=0.8074 micro_f1=0.8021 sent_em=0.5819 (625/1074)
+2026-11-02 00:30:08,233 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6678    0.6611    0.6644       298
+        book     0.8279    0.8145    0.8211       124
+     company     0.8316    0.7796    0.8048       304
+        game     0.7879    0.8465    0.8161       215
+  government     0.8177    0.8342    0.8259       199
+       movie     0.8049    0.7388    0.7704       134
+        name     0.8940    0.9014    0.8977       365
+organization     0.7918    0.8395    0.8149       299
+    position     0.7746    0.8221    0.7976       326
+       scene     0.7603    0.7929    0.7762       140
+
+    micro-f1     0.7968    0.8074    0.8021      2404
+
+2026-11-02 00:30:13,961 - INFO - main.py - train - 247 - epoch 10 step 145/605 global 5590 loss 0.0292
+2026-11-02 00:30:19,617 - INFO - main.py - train - 247 - epoch 10 step 155/605 global 5600 loss 0.1300
+2026-11-02 00:30:24,886 - INFO - main.py - train - 247 - epoch 10 step 165/605 global 5610 loss 0.0431
+2026-11-02 00:30:30,109 - INFO - main.py - train - 247 - epoch 10 step 175/605 global 5620 loss 0.0308
+2026-11-02 00:30:35,363 - INFO - main.py - train - 247 - epoch 10 step 185/605 global 5630 loss 0.0608
+2026-11-02 00:30:40,617 - INFO - main.py - train - 247 - epoch 10 step 195/605 global 5640 loss 0.0433
+2026-11-02 00:30:45,866 - INFO - main.py - train - 247 - epoch 10 step 205/605 global 5650 loss 0.0227
+2026-11-02 00:30:51,921 - INFO - main.py - train - 247 - epoch 10 step 215/605 global 5660 loss 0.0890
+2026-11-02 00:30:57,187 - INFO - main.py - train - 247 - epoch 10 step 225/605 global 5670 loss 0.0540
+2026-11-02 00:31:02,263 - INFO - main.py - evaluate - 137 - [dev] precision=0.7942 recall=0.8107 micro_f1=0.8024 sent_em=0.5829 (626/1074)
+2026-11-02 00:31:02,263 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6722    0.6745    0.6734       298
+        book     0.8226    0.8226    0.8226       124
+     company     0.8316    0.7796    0.8048       304
+        game     0.8089    0.8465    0.8273       215
+  government     0.8086    0.8492    0.8284       199
+       movie     0.7891    0.7537    0.7710       134
+        name     0.8844    0.9014    0.8928       365
+organization     0.7868    0.8395    0.8123       299
+    position     0.7679    0.8221    0.7941       326
+       scene     0.7569    0.7786    0.7676       140
+
+    micro-f1     0.7942    0.8107    0.8024      2404
+
+2026-11-02 00:31:08,092 - INFO - main.py - train - 247 - epoch 10 step 235/605 global 5680 loss 0.0320
+2026-11-02 00:31:13,578 - INFO - main.py - train - 247 - epoch 10 step 245/605 global 5690 loss 0.0791
+2026-11-02 00:31:18,857 - INFO - main.py - train - 247 - epoch 10 step 255/605 global 5700 loss 0.0268
+2026-11-02 00:31:24,144 - INFO - main.py - train - 247 - epoch 10 step 265/605 global 5710 loss 0.0212
+2026-11-02 00:31:29,429 - INFO - main.py - train - 247 - epoch 10 step 275/605 global 5720 loss 0.0494
+2026-11-02 00:31:34,717 - INFO - main.py - train - 247 - epoch 10 step 285/605 global 5730 loss 0.0334
+2026-11-02 00:31:40,001 - INFO - main.py - train - 247 - epoch 10 step 295/605 global 5740 loss 0.0212
+2026-11-02 00:31:46,019 - INFO - main.py - train - 247 - epoch 10 step 305/605 global 5750 loss 0.0446
+2026-11-02 00:31:51,304 - INFO - main.py - train - 247 - epoch 10 step 315/605 global 5760 loss 0.0168
+2026-11-02 00:31:56,459 - INFO - main.py - evaluate - 137 - [dev] precision=0.7941 recall=0.8120 micro_f1=0.8030 sent_em=0.5847 (628/1074)
+2026-11-02 00:31:56,460 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6744    0.6812    0.6778       298
+        book     0.8293    0.8226    0.8259       124
+     company     0.8258    0.7796    0.8020       304
+        game     0.8161    0.8465    0.8311       215
+  government     0.7990    0.8392    0.8186       199
+       movie     0.7829    0.7537    0.7681       134
+        name     0.8833    0.9123    0.8976       365
+organization     0.7918    0.8395    0.8149       299
+    position     0.7664    0.8252    0.7947       326
+       scene     0.7589    0.7643    0.7616       140
+
+    micro-f1     0.7941    0.8120    0.8030      2404
+
+2026-11-02 00:32:02,296 - INFO - main.py - train - 247 - epoch 10 step 325/605 global 5770 loss 0.0650
+2026-11-02 00:32:07,866 - INFO - main.py - train - 247 - epoch 10 step 335/605 global 5780 loss 0.0131
+2026-11-02 00:32:13,116 - INFO - main.py - train - 247 - epoch 10 step 345/605 global 5790 loss 0.0584
+2026-11-02 00:32:18,370 - INFO - main.py - train - 247 - epoch 10 step 355/605 global 5800 loss 0.0693
+2026-11-02 00:32:23,625 - INFO - main.py - train - 247 - epoch 10 step 365/605 global 5810 loss 0.0601
+2026-11-02 00:32:28,888 - INFO - main.py - train - 247 - epoch 10 step 375/605 global 5820 loss 0.0673
+2026-11-02 00:32:34,137 - INFO - main.py - train - 247 - epoch 10 step 385/605 global 5830 loss 0.0576
+2026-11-02 00:32:40,139 - INFO - main.py - train - 247 - epoch 10 step 395/605 global 5840 loss 0.0628
+2026-11-02 00:32:45,463 - INFO - main.py - train - 247 - epoch 10 step 405/605 global 5850 loss 0.0131
+2026-11-02 00:32:50,632 - INFO - main.py - evaluate - 137 - [dev] precision=0.7904 recall=0.8111 micro_f1=0.8007 sent_em=0.5791 (622/1074)
+2026-11-02 00:32:50,632 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6612    0.6812    0.6711       298
+        book     0.8226    0.8226    0.8226       124
+     company     0.8281    0.7763    0.8014       304
+        game     0.8097    0.8512    0.8299       215
+  government     0.8068    0.8392    0.8227       199
+       movie     0.7829    0.7537    0.7681       134
+        name     0.8868    0.9014    0.8940       365
+organization     0.7826    0.8428    0.8116       299
+    position     0.7620    0.8252    0.7923       326
+       scene     0.7552    0.7714    0.7633       140
+
+    micro-f1     0.7904    0.8111    0.8007      2404
+
+2026-11-02 00:32:56,327 - INFO - main.py - train - 247 - epoch 10 step 415/605 global 5860 loss 0.0963
+2026-11-02 00:33:01,917 - INFO - main.py - train - 247 - epoch 10 step 425/605 global 5870 loss 0.0539
+2026-11-02 00:33:07,173 - INFO - main.py - train - 247 - epoch 10 step 435/605 global 5880 loss 0.0798
+2026-11-02 00:33:12,426 - INFO - main.py - train - 247 - epoch 10 step 445/605 global 5890 loss 0.0219
+2026-11-02 00:33:17,674 - INFO - main.py - train - 247 - epoch 10 step 455/605 global 5900 loss 0.0486
+2026-11-02 00:33:22,928 - INFO - main.py - train - 247 - epoch 10 step 465/605 global 5910 loss 0.0808
+2026-11-02 00:33:28,177 - INFO - main.py - train - 247 - epoch 10 step 475/605 global 5920 loss 0.0205
+2026-11-02 00:33:34,187 - INFO - main.py - train - 247 - epoch 10 step 485/605 global 5930 loss 0.0285
+2026-11-02 00:33:39,544 - INFO - main.py - train - 247 - epoch 10 step 495/605 global 5940 loss 0.0988
+2026-11-02 00:33:44,674 - INFO - main.py - evaluate - 137 - [dev] precision=0.7931 recall=0.8070 micro_f1=0.8000 sent_em=0.5791 (622/1074)
+2026-11-02 00:33:44,674 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6667    0.6779    0.6722       298
+        book     0.8417    0.8145    0.8279       124
+     company     0.8217    0.7730    0.7966       304
+        game     0.8125    0.8465    0.8292       215
+  government     0.8010    0.8291    0.8148       199
+       movie     0.7891    0.7537    0.7710       134
+        name     0.8868    0.9014    0.8940       365
+organization     0.7862    0.8361    0.8104       299
+    position     0.7679    0.8221    0.7941       326
+       scene     0.7589    0.7643    0.7616       140
+
+    micro-f1     0.7931    0.8070    0.8000      2404
+
+2026-11-02 00:33:50,378 - INFO - main.py - train - 247 - epoch 10 step 505/605 global 5950 loss 0.0211
+2026-11-02 00:33:55,963 - INFO - main.py - train - 247 - epoch 10 step 515/605 global 5960 loss 0.0444
+2026-11-02 00:34:01,169 - INFO - main.py - train - 247 - epoch 10 step 525/605 global 5970 loss 0.0922
+2026-11-02 00:34:06,406 - INFO - main.py - train - 247 - epoch 10 step 535/605 global 5980 loss 0.0333
+2026-11-02 00:34:11,648 - INFO - main.py - train - 247 - epoch 10 step 545/605 global 5990 loss 0.0498
+2026-11-02 00:34:16,881 - INFO - main.py - train - 247 - epoch 10 step 555/605 global 6000 loss 0.0547
+2026-11-02 00:34:22,116 - INFO - main.py - train - 247 - epoch 10 step 565/605 global 6010 loss 0.0605
+2026-11-02 00:34:28,140 - INFO - main.py - train - 247 - epoch 10 step 575/605 global 6020 loss 0.0739
+2026-11-02 00:34:33,435 - INFO - main.py - train - 247 - epoch 10 step 585/605 global 6030 loss 0.0847
+2026-11-02 00:34:38,605 - INFO - main.py - evaluate - 137 - [dev] precision=0.7946 recall=0.8078 micro_f1=0.8012 sent_em=0.5810 (624/1074)
+2026-11-02 00:34:38,605 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6744    0.6812    0.6778       298
+        book     0.8417    0.8145    0.8279       124
+     company     0.8194    0.7763    0.7973       304
+        game     0.8125    0.8465    0.8292       215
+  government     0.8010    0.8291    0.8148       199
+       movie     0.7953    0.7537    0.7739       134
+        name     0.8868    0.9014    0.8940       365
+organization     0.7886    0.8361    0.8117       299
+    position     0.7679    0.8221    0.7941       326
+       scene     0.7589    0.7643    0.7616       140
+
+    micro-f1     0.7946    0.8078    0.8012      2404
+
+2026-11-02 00:34:44,298 - INFO - main.py - train - 247 - epoch 10 step 595/605 global 6040 loss 0.1305
+2026-11-02 00:34:49,883 - INFO - main.py - train - 247 - epoch 10 step 605/605 global 6050 loss 0.0516
+2026-11-02 00:34:55,051 - INFO - main.py - evaluate - 137 - [dev] precision=0.7946 recall=0.8078 micro_f1=0.8012 sent_em=0.5810 (624/1074)
+2026-11-02 00:34:55,051 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6744    0.6812    0.6778       298
+        book     0.8417    0.8145    0.8279       124
+     company     0.8194    0.7763    0.7973       304
+        game     0.8125    0.8465    0.8292       215
+  government     0.8010    0.8291    0.8148       199
+       movie     0.7953    0.7537    0.7739       134
+        name     0.8868    0.9014    0.8940       365
+organization     0.7886    0.8361    0.8117       299
+    position     0.7679    0.8221    0.7941       326
+       scene     0.7589    0.7643    0.7616       140
+
+    micro-f1     0.7946    0.8078    0.8012      2404
+
+2026-11-02 00:34:55,052 - INFO - main.py - train - 286 - epoch 10 done, best dev f1=0.8131 @step 1620, elapsed 61.6 min
+2026-11-02 00:34:55,063 - INFO - main.py - train - 298 - 训练结束：best dev f1=0.8131 @step 1620
+2026-11-02 00:35:02,353 - INFO - main.py - evaluate - 137 - [test] precision=0.7798 recall=0.8092 micro_f1=0.7942 sent_em=0.5585 (750/1343)
+2026-11-02 00:35:02,353 - INFO - main.py - evaluate - 139 - 
+              precision    recall  f1-score   support
+
+     address     0.6104    0.6005    0.6054       373
+        book     0.8440    0.7727    0.8068       154
+     company     0.7891    0.8413    0.8143       378
+        game     0.7994    0.8644    0.8306       295
+  government     0.7901    0.8381    0.8134       247
+       movie     0.8939    0.7815    0.8339       151
+        name     0.8637    0.8860    0.8747       465
+organization     0.7611    0.8420    0.7995       367
+    position     0.8337    0.8222    0.8279       433
+       scene     0.6614    0.8038    0.7257       209
+
+    micro-f1     0.7798    0.8092    0.7942      3072
+
+2026-11-02 00:35:02,397 - INFO - main.py - main - 470 - ===== TEST RESULT (cluener_ln_concat_pinyin_radical) =====
+2026-11-02 00:35:02,397 - INFO - main.py - main - 471 - P=0.7798 R=0.8092 F1=0.7942 sent_em=0.5585
+2026-11-02 00:35:02,413 - INFO - preprocess_ich.py - convert_bert_example - 240 - *** predict-example-0 ***
+2026-11-02 00:35:02,413 - INFO - preprocess_ich.py - convert_bert_example - 241 - text: 景德镇手工制瓷技艺是国家级非物质文化遗产
+2026-11-02 00:35:02,413 - INFO - preprocess_ich.py - convert_bert_example - 242 - token_ids: [101, 3250, 2548, 7252, 2797, 2339, 1169, 4487, 2825, 5686, 3221, 1744, 2157, 5277, 7478, 4289, 6574, 3152, 1265, 6890, 772, 102, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+2026-11-02 00:35:02,413 - INFO - preprocess_ich.py - convert_bert_example - 244 - pinyin_ids: [2, 135, 63, 381, 292, 99, 383, 50, 128, 356, 291, 108, 129, 128, 84, 336, 383, 333, 121, 356, 35, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+2026-11-02 00:35:02,413 - INFO - preprocess_ich.py - convert_bert_example - 246 - radical_ids: [2, 76, 64, 170, 68, 52, 22, 101, 68, 143, 76, 35, 44, 123, 178, 96, 157, 71, 25, 165, 12, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+2026-11-02 00:35:02,413 - INFO - preprocess_ich.py - convert_bert_example - 247 - labels: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+2026-11-02 00:35:02,463 - INFO - main.py - predict - 354 - predict: 景德镇手工制瓷技艺是国家级非物质文化遗产 -> {"address": [["景德镇", 0]]}

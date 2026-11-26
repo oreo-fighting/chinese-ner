@@ -1,0 +1,9 @@
+{
+  "name": "bert_bilstm_crf",
+  "use_bert": true,
+  "use_lstm": true,
+  "use_crf": true,
+  "use_pinyin": false,
+  "use_radical": false,
+  "use_gate": false
+}

@@ -1,0 +1,3373 @@
+args: {
+  "variant_file": "variant.json",
+  "data_name": "ich_ner",
+  "data_dir": "./data/ich_ner",
+  "bert_dir": "../model_hub/chinese-bert-wwm-ext/",
+  "output_dir": "_ablation/checkpoints/seed_789",
+  "log_dir": "_ablation/logs/seed_789",
+  "model_name": "bert_ln_concat_crf",
+  "use_bert": "True",
+  "use_lstm": "False",
+  "use_idcnn": "False",
+  "use_crf": "True",
+  "use_kd": "False",
+  "use_pinyin": "True",
+  "use_radical": "True",
+  "use_gate": "False",
+  "concat_norm": "True",
+  "gate_hidden": 128,
+  "embed_dim": 768,
+  "lstm_hidden": 256,
+  "num_layers": 1,
+  "mid_linear_dims": 256,
+  "pinyin_vocab_size": 0,
+  "pinyin_embed_dim": 64,
+  "radical_vocab_size": 0,
+  "radical_embed_dim": 32,
+  "pinyin_style": "normal",
+  "dropout": 0.3,
+  "bert_dropout": 0.1,
+  "lr": 5e-05,
+  "other_lr": 0.0003,
+  "crf_lr": 0.01,
+  "weight_decay": 0.01,
+  "adam_epsilon": 1e-08,
+  "warmup_proportion": 0.1,
+  "max_grad_norm": 5.0,
+  "seed": 789,
+  "train_batch_size": 16,
+  "eval_batch_size": 32,
+  "max_seq_len": 128,
+  "epoch": 20,
+  "eval_steps": 90,
+  "patience": 0,
+  "num_workers": 0,
+  "gpu_ids": "0",
+  "num_tags": 33,
+  "rebuild_features": "False",
+  "only_eval": "False",
+  "save_predictions": "True",
+  "predict_text": null
+}
+复用已有特征（./data/ich_ner/final_data/feature_meta.json）
+Some weights of the model checkpoint at ../model_hub/chinese-bert-wwm-ext/ were not used when initializing BertModel: ['cls.seq_relationship.weight', 'cls.predictions.transform.LayerNorm.bias', 'cls.predictions.bias', 'cls.predictions.transform.LayerNorm.weight', 'cls.predictions.transform.dense.weight', 'cls.predictions.decoder.weight', 'cls.seq_relationship.bias', 'cls.predictions.transform.dense.bias']
+- This IS expected if you are initializing BertModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing BertModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Use single gpu in: ['0']
+model=bert_ln_concat_crf use_bert=True use_lstm=False pinyin=True radical=True gate=False
+参数量：102.53 M（可训练 102.53 M）
+/opt/miniconda3/lib/python3.8/site-packages/transformers/optimization.py:407: FutureWarning: This implementation of AdamW is deprecated and will be removed in a future version. Use the PyTorch implementation torch.optim.AdamW instead, or set `no_deprecation_warning=True` to disable this warning
+  warnings.warn(
+***** Running training *****
+  train batches = 375, epochs = 20, total steps = 7500, eval_steps = 90
+  lr=5.00e-05 other_lr=3.00e-04 crf_lr=1.00e-02 warmup=750
+tensorboard 曲线写入 _ablation/logs/seed_789/tensorboard/bert_ln_concat_crf
+[train] bert_ln_concat_crf epoch 1/20 start (best_dev_f1=-1.0000)
+/opt/miniconda3/lib/python3.8/site-packages/torchcrf/__init__.py:249: UserWarning: where received a uint8 condition tensor. This behavior is deprecated and will be removed in a future version of PyTorch. Use a boolean condition instead. (Triggered internally at ../aten/src/ATen/native/TensorCompare.cpp:519.)
+  score = torch.where(mask[i].unsqueeze(1), next_score, score)
+epoch 1 step 10/375 global 10 loss 173.7342
+[train] bert_ln_concat_crf epoch 1/20 step 10/375 global 10/7500 loss 173.7342
+epoch 1 step 20/375 global 20 loss 178.8140
+[train] bert_ln_concat_crf epoch 1/20 step 20/375 global 20/7500 loss 178.8140
+epoch 1 step 30/375 global 30 loss 155.5660
+[train] bert_ln_concat_crf epoch 1/20 step 30/375 global 30/7500 loss 155.5660
+epoch 1 step 40/375 global 40 loss 157.6242
+[train] bert_ln_concat_crf epoch 1/20 step 40/375 global 40/7500 loss 157.6242
+epoch 1 step 50/375 global 50 loss 125.6170
+[train] bert_ln_concat_crf epoch 1/20 step 50/375 global 50/7500 loss 125.6170
+epoch 1 step 60/375 global 60 loss 105.8132
+[train] bert_ln_concat_crf epoch 1/20 step 60/375 global 60/7500 loss 105.8132
+epoch 1 step 70/375 global 70 loss 72.7586
+[train] bert_ln_concat_crf epoch 1/20 step 70/375 global 70/7500 loss 72.7586
+epoch 1 step 80/375 global 80 loss 57.1540
+[train] bert_ln_concat_crf epoch 1/20 step 80/375 global 80/7500 loss 57.1540
+epoch 1 step 90/375 global 90 loss 45.9053
+[train] bert_ln_concat_crf epoch 1/20 step 90/375 global 90/7500 loss 45.9053
+[dev] precision=0.0000 recall=0.0000 micro_f1=0.0000 sent_em=0.1107 (83/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.0000    0.0000    0.0000       102
+     Location     0.0000    0.0000    0.0000       666
+ Organization     0.0000    0.0000    0.0000       105
+     HeriName     0.0000    0.0000    0.0000       610
+       Person     0.0000    0.0000    0.0000       107
+Craftsmanship     0.0000    0.0000    0.0000       249
+         Time     0.0000    0.0000    0.0000       256
+     Material     0.0000    0.0000    0.0000       134
+
+     micro-f1     0.0000    0.0000    0.0000      2229
+
+[dev] bert_ln_concat_crf P=0.0000 R=0.0000 F1=0.0000 sent_em=0.1107 (83/750)
+[best] bert_ln_concat_crf epoch 1/20 global 90/7500 dev_f1=0.0000 best_dev_f1=0.0000 *
+Saving model checkpoint to _ablation/checkpoints/seed_789/bert_ln_concat_crf (step=90)
+epoch 1 step 100/375 global 100 loss 43.5546
+[train] bert_ln_concat_crf epoch 1/20 step 100/375 global 100/7500 loss 43.5546
+epoch 1 step 110/375 global 110 loss 34.3757
+[train] bert_ln_concat_crf epoch 1/20 step 110/375 global 110/7500 loss 34.3757
+epoch 1 step 120/375 global 120 loss 33.2768
+[train] bert_ln_concat_crf epoch 1/20 step 120/375 global 120/7500 loss 33.2768
+epoch 1 step 130/375 global 130 loss 30.7567
+[train] bert_ln_concat_crf epoch 1/20 step 130/375 global 130/7500 loss 30.7567
+epoch 1 step 140/375 global 140 loss 26.6792
+[train] bert_ln_concat_crf epoch 1/20 step 140/375 global 140/7500 loss 26.6792
+epoch 1 step 150/375 global 150 loss 27.6195
+[train] bert_ln_concat_crf epoch 1/20 step 150/375 global 150/7500 loss 27.6195
+epoch 1 step 160/375 global 160 loss 24.3484
+[train] bert_ln_concat_crf epoch 1/20 step 160/375 global 160/7500 loss 24.3484
+epoch 1 step 170/375 global 170 loss 19.7502
+[train] bert_ln_concat_crf epoch 1/20 step 170/375 global 170/7500 loss 19.7502
+epoch 1 step 180/375 global 180 loss 18.6385
+[train] bert_ln_concat_crf epoch 1/20 step 180/375 global 180/7500 loss 18.6385
+[dev] precision=0.6723 recall=0.4289 micro_f1=0.5237 sent_em=0.3573 (268/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.0000    0.0000    0.0000       102
+     Location     0.6427    0.7643    0.6982       666
+ Organization     0.0000    0.0000    0.0000       105
+     HeriName     0.6741    0.5459    0.6033       610
+       Person     0.0000    0.0000    0.0000       107
+Craftsmanship     1.0000    0.0040    0.0080       249
+         Time     0.8370    0.4414    0.5780       256
+     Material     0.0000    0.0000    0.0000       134
+
+     micro-f1     0.6723    0.4289    0.5237      2229
+
+[dev] bert_ln_concat_crf P=0.6723 R=0.4289 F1=0.5237 sent_em=0.3573 (268/750)
+[best] bert_ln_concat_crf epoch 1/20 global 180/7500 dev_f1=0.5237 best_dev_f1=0.5237 *
+Saving model checkpoint to _ablation/checkpoints/seed_789/bert_ln_concat_crf (step=180)
+epoch 1 step 190/375 global 190 loss 17.6362
+[train] bert_ln_concat_crf epoch 1/20 step 190/375 global 190/7500 loss 17.6362
+epoch 1 step 200/375 global 200 loss 17.1670
+[train] bert_ln_concat_crf epoch 1/20 step 200/375 global 200/7500 loss 17.1670
+epoch 1 step 210/375 global 210 loss 16.5723
+[train] bert_ln_concat_crf epoch 1/20 step 210/375 global 210/7500 loss 16.5723
+epoch 1 step 220/375 global 220 loss 15.1990
+[train] bert_ln_concat_crf epoch 1/20 step 220/375 global 220/7500 loss 15.1990
+epoch 1 step 230/375 global 230 loss 15.0143
+[train] bert_ln_concat_crf epoch 1/20 step 230/375 global 230/7500 loss 15.0143
+epoch 1 step 240/375 global 240 loss 15.0255
+[train] bert_ln_concat_crf epoch 1/20 step 240/375 global 240/7500 loss 15.0255
+epoch 1 step 250/375 global 250 loss 13.0373
+[train] bert_ln_concat_crf epoch 1/20 step 250/375 global 250/7500 loss 13.0373
+epoch 1 step 260/375 global 260 loss 12.4070
+[train] bert_ln_concat_crf epoch 1/20 step 260/375 global 260/7500 loss 12.4070
+epoch 1 step 270/375 global 270 loss 12.4317
+[train] bert_ln_concat_crf epoch 1/20 step 270/375 global 270/7500 loss 12.4317
+[dev] precision=0.7321 recall=0.6411 micro_f1=0.6836 sent_em=0.4573 (343/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9231    0.3529    0.5106       102
+     Location     0.8225    0.8003    0.8113       666
+ Organization     0.7500    0.0286    0.0550       105
+     HeriName     0.6676    0.7639    0.7125       610
+       Person     0.9318    0.7664    0.8410       107
+Craftsmanship     0.4781    0.4378    0.4570       249
+         Time     0.8097    0.7812    0.7952       256
+     Material     0.0000    0.0000    0.0000       134
+
+     micro-f1     0.7321    0.6411    0.6836      2229
+
+[dev] bert_ln_concat_crf P=0.7321 R=0.6411 F1=0.6836 sent_em=0.4573 (343/750)
+[best] bert_ln_concat_crf epoch 1/20 global 270/7500 dev_f1=0.6836 best_dev_f1=0.6836 *
+Saving model checkpoint to _ablation/checkpoints/seed_789/bert_ln_concat_crf (step=270)
+epoch 1 step 280/375 global 280 loss 9.8695
+[train] bert_ln_concat_crf epoch 1/20 step 280/375 global 280/7500 loss 9.8695
+epoch 1 step 290/375 global 290 loss 11.1286
+[train] bert_ln_concat_crf epoch 1/20 step 290/375 global 290/7500 loss 11.1286
+epoch 1 step 300/375 global 300 loss 8.5440
+[train] bert_ln_concat_crf epoch 1/20 step 300/375 global 300/7500 loss 8.5440
+epoch 1 step 310/375 global 310 loss 10.1114
+[train] bert_ln_concat_crf epoch 1/20 step 310/375 global 310/7500 loss 10.1114
+epoch 1 step 320/375 global 320 loss 8.1129
+[train] bert_ln_concat_crf epoch 1/20 step 320/375 global 320/7500 loss 8.1129
+epoch 1 step 330/375 global 330 loss 10.3091
+[train] bert_ln_concat_crf epoch 1/20 step 330/375 global 330/7500 loss 10.3091
+epoch 1 step 340/375 global 340 loss 7.7328
+[train] bert_ln_concat_crf epoch 1/20 step 340/375 global 340/7500 loss 7.7328
+epoch 1 step 350/375 global 350 loss 8.9169
+[train] bert_ln_concat_crf epoch 1/20 step 350/375 global 350/7500 loss 8.9169
+epoch 1 step 360/375 global 360 loss 6.9098
+[train] bert_ln_concat_crf epoch 1/20 step 360/375 global 360/7500 loss 6.9098
+[dev] precision=0.7707 recall=0.7313 micro_f1=0.7505 sent_em=0.5013 (376/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8767    0.6275    0.7314       102
+     Location     0.8414    0.8048    0.8227       666
+ Organization     0.8000    0.4952    0.6118       105
+     HeriName     0.7596    0.7770    0.7682       610
+       Person     0.8673    0.7944    0.8293       107
+Craftsmanship     0.6169    0.6466    0.6314       249
+         Time     0.7619    0.8125    0.7864       256
+     Material     0.5952    0.3731    0.4587       134
+
+     micro-f1     0.7707    0.7313    0.7505      2229
+
+[dev] bert_ln_concat_crf P=0.7707 R=0.7313 F1=0.7505 sent_em=0.5013 (376/750)
+[best] bert_ln_concat_crf epoch 1/20 global 360/7500 dev_f1=0.7505 best_dev_f1=0.7505 *
+Saving model checkpoint to _ablation/checkpoints/seed_789/bert_ln_concat_crf (step=360)
+epoch 1 step 370/375 global 370 loss 7.3138
+[train] bert_ln_concat_crf epoch 1/20 step 370/375 global 370/7500 loss 7.3138
+[dev] precision=0.8109 recall=0.6810 micro_f1=0.7403 sent_em=0.5147 (386/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9800    0.4804    0.6447       102
+     Location     0.8110    0.7733    0.7917       666
+ Organization     0.8750    0.4000    0.5490       105
+     HeriName     0.8175    0.7344    0.7737       610
+       Person     0.9457    0.8131    0.8744       107
+Craftsmanship     0.6494    0.6024    0.6250       249
+         Time     0.8608    0.7969    0.8276       256
+     Material     0.7419    0.1716    0.2788       134
+
+     micro-f1     0.8109    0.6810    0.7403      2229
+
+[dev] bert_ln_concat_crf P=0.8109 R=0.6810 F1=0.7403 sent_em=0.5147 (386/750)
+[best] bert_ln_concat_crf epoch 1/20 global 375/7500 dev_f1=0.7403 best_dev_f1=0.7505
+epoch 1 done, best dev f1=0.7505 @step 360, elapsed 1.5 min
+[epoch] bert_ln_concat_crf epoch 1/20 done best_dev_f1=0.7505 @global 360 elapsed 1.5 min
+[train] bert_ln_concat_crf epoch 2/20 start (best_dev_f1=0.7505)
+epoch 2 step 5/375 global 380 loss 2.7849
+[train] bert_ln_concat_crf epoch 2/20 step 5/375 global 380/7500 loss 2.7849
+epoch 2 step 15/375 global 390 loss 7.1652
+[train] bert_ln_concat_crf epoch 2/20 step 15/375 global 390/7500 loss 7.1652
+epoch 2 step 25/375 global 400 loss 6.2128
+[train] bert_ln_concat_crf epoch 2/20 step 25/375 global 400/7500 loss 6.2128
+epoch 2 step 35/375 global 410 loss 6.1391
+[train] bert_ln_concat_crf epoch 2/20 step 35/375 global 410/7500 loss 6.1391
+epoch 2 step 45/375 global 420 loss 5.8943
+[train] bert_ln_concat_crf epoch 2/20 step 45/375 global 420/7500 loss 5.8943
+epoch 2 step 55/375 global 430 loss 5.9360
+[train] bert_ln_concat_crf epoch 2/20 step 55/375 global 430/7500 loss 5.9360
+epoch 2 step 65/375 global 440 loss 3.9799
+[train] bert_ln_concat_crf epoch 2/20 step 65/375 global 440/7500 loss 3.9799
+epoch 2 step 75/375 global 450 loss 4.8889
+[train] bert_ln_concat_crf epoch 2/20 step 75/375 global 450/7500 loss 4.8889
+[dev] precision=0.8086 recall=0.7524 micro_f1=0.7795 sent_em=0.5387 (404/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9077    0.5784    0.7066       102
+     Location     0.8528    0.8093    0.8305       666
+ Organization     0.7363    0.6381    0.6837       105
+     HeriName     0.8447    0.7311    0.7838       610
+       Person     0.9381    0.8505    0.8922       107
+Craftsmanship     0.6172    0.7189    0.6642       249
+         Time     0.8730    0.8594    0.8661       256
+     Material     0.6387    0.5672    0.6008       134
+
+     micro-f1     0.8086    0.7524    0.7795      2229
+
+[dev] bert_ln_concat_crf P=0.8086 R=0.7524 F1=0.7795 sent_em=0.5387 (404/750)
+[best] bert_ln_concat_crf epoch 2/20 global 450/7500 dev_f1=0.7795 best_dev_f1=0.7795 *
+Saving model checkpoint to _ablation/checkpoints/seed_789/bert_ln_concat_crf (step=450)
+epoch 2 step 85/375 global 460 loss 5.9981
+[train] bert_ln_concat_crf epoch 2/20 step 85/375 global 460/7500 loss 5.9981
+epoch 2 step 95/375 global 470 loss 5.6459
+[train] bert_ln_concat_crf epoch 2/20 step 95/375 global 470/7500 loss 5.6459
+epoch 2 step 105/375 global 480 loss 6.1907
+[train] bert_ln_concat_crf epoch 2/20 step 105/375 global 480/7500 loss 6.1907
+epoch 2 step 115/375 global 490 loss 5.3486
+[train] bert_ln_concat_crf epoch 2/20 step 115/375 global 490/7500 loss 5.3486
+epoch 2 step 125/375 global 500 loss 5.5653
+[train] bert_ln_concat_crf epoch 2/20 step 125/375 global 500/7500 loss 5.5653
+epoch 2 step 135/375 global 510 loss 5.3621
+[train] bert_ln_concat_crf epoch 2/20 step 135/375 global 510/7500 loss 5.3621
+epoch 2 step 145/375 global 520 loss 5.3824
+[train] bert_ln_concat_crf epoch 2/20 step 145/375 global 520/7500 loss 5.3824
+epoch 2 step 155/375 global 530 loss 5.4277
+[train] bert_ln_concat_crf epoch 2/20 step 155/375 global 530/7500 loss 5.4277
+epoch 2 step 165/375 global 540 loss 4.0049
+[train] bert_ln_concat_crf epoch 2/20 step 165/375 global 540/7500 loss 4.0049
+[dev] precision=0.8065 recall=0.7627 micro_f1=0.7840 sent_em=0.5307 (398/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8696    0.5882    0.7018       102
+     Location     0.8488    0.8258    0.8371       666
+ Organization     0.8276    0.6857    0.7500       105
+     HeriName     0.7730    0.7984    0.7855       610
+       Person     0.8679    0.8598    0.8638       107
+Craftsmanship     0.7440    0.7470    0.7455       249
+         Time     0.8108    0.8203    0.8155       256
+     Material     0.7288    0.3209    0.4456       134
+
+     micro-f1     0.8065    0.7627    0.7840      2229
+
+[dev] bert_ln_concat_crf P=0.8065 R=0.7627 F1=0.7840 sent_em=0.5307 (398/750)
+[best] bert_ln_concat_crf epoch 2/20 global 540/7500 dev_f1=0.7840 best_dev_f1=0.7840 *
+Saving model checkpoint to _ablation/checkpoints/seed_789/bert_ln_concat_crf (step=540)
+epoch 2 step 175/375 global 550 loss 5.0461
+[train] bert_ln_concat_crf epoch 2/20 step 175/375 global 550/7500 loss 5.0461
+epoch 2 step 185/375 global 560 loss 5.2373
+[train] bert_ln_concat_crf epoch 2/20 step 185/375 global 560/7500 loss 5.2373
+epoch 2 step 195/375 global 570 loss 3.9785
+[train] bert_ln_concat_crf epoch 2/20 step 195/375 global 570/7500 loss 3.9785
+epoch 2 step 205/375 global 580 loss 4.9069
+[train] bert_ln_concat_crf epoch 2/20 step 205/375 global 580/7500 loss 4.9069
+epoch 2 step 215/375 global 590 loss 4.7823
+[train] bert_ln_concat_crf epoch 2/20 step 215/375 global 590/7500 loss 4.7823
+epoch 2 step 225/375 global 600 loss 4.5248
+[train] bert_ln_concat_crf epoch 2/20 step 225/375 global 600/7500 loss 4.5248
+epoch 2 step 235/375 global 610 loss 5.1221
+[train] bert_ln_concat_crf epoch 2/20 step 235/375 global 610/7500 loss 5.1221
+epoch 2 step 245/375 global 620 loss 4.3282
+[train] bert_ln_concat_crf epoch 2/20 step 245/375 global 620/7500 loss 4.3282
+epoch 2 step 255/375 global 630 loss 4.4335
+[train] bert_ln_concat_crf epoch 2/20 step 255/375 global 630/7500 loss 4.4335
+[dev] precision=0.8359 recall=0.7586 micro_f1=0.7954 sent_em=0.5507 (413/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9516    0.5784    0.7195       102
+     Location     0.8671    0.7838    0.8233       666
+ Organization     0.8191    0.7333    0.7739       105
+     HeriName     0.8218    0.8016    0.8116       610
+       Person     0.9863    0.6729    0.8000       107
+Craftsmanship     0.7138    0.7912    0.7505       249
+         Time     0.8961    0.8086    0.8501       256
+     Material     0.7556    0.5075    0.6071       134
+
+     micro-f1     0.8359    0.7586    0.7954      2229
+
+[dev] bert_ln_concat_crf P=0.8359 R=0.7586 F1=0.7954 sent_em=0.5507 (413/750)
+[best] bert_ln_concat_crf epoch 2/20 global 630/7500 dev_f1=0.7954 best_dev_f1=0.7954 *
+Saving model checkpoint to _ablation/checkpoints/seed_789/bert_ln_concat_crf (step=630)
+epoch 2 step 265/375 global 640 loss 4.7794
+[train] bert_ln_concat_crf epoch 2/20 step 265/375 global 640/7500 loss 4.7794
+epoch 2 step 275/375 global 650 loss 3.4547
+[train] bert_ln_concat_crf epoch 2/20 step 275/375 global 650/7500 loss 3.4547
+epoch 2 step 285/375 global 660 loss 5.1996
+[train] bert_ln_concat_crf epoch 2/20 step 285/375 global 660/7500 loss 5.1996
+epoch 2 step 295/375 global 670 loss 4.7758
+[train] bert_ln_concat_crf epoch 2/20 step 295/375 global 670/7500 loss 4.7758
+epoch 2 step 305/375 global 680 loss 4.2782
+[train] bert_ln_concat_crf epoch 2/20 step 305/375 global 680/7500 loss 4.2782
+epoch 2 step 315/375 global 690 loss 4.9251
+[train] bert_ln_concat_crf epoch 2/20 step 315/375 global 690/7500 loss 4.9251
+epoch 2 step 325/375 global 700 loss 4.1004
+[train] bert_ln_concat_crf epoch 2/20 step 325/375 global 700/7500 loss 4.1004
+epoch 2 step 335/375 global 710 loss 3.7493
+[train] bert_ln_concat_crf epoch 2/20 step 335/375 global 710/7500 loss 3.7493
+epoch 2 step 345/375 global 720 loss 4.4778
+[train] bert_ln_concat_crf epoch 2/20 step 345/375 global 720/7500 loss 4.4778
+[dev] precision=0.7872 recall=0.8098 micro_f1=0.7983 sent_em=0.5440 (408/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9130    0.6176    0.7368       102
+     Location     0.8368    0.8393    0.8381       666
+ Organization     0.8523    0.7143    0.7772       105
+     HeriName     0.7291    0.8426    0.7817       610
+       Person     0.8505    0.8505    0.8505       107
+Craftsmanship     0.7336    0.7631    0.7480       249
+         Time     0.8370    0.8828    0.8593       256
+     Material     0.6850    0.6493    0.6667       134
+
+     micro-f1     0.7872    0.8098    0.7983      2229
+
+[dev] bert_ln_concat_crf P=0.7872 R=0.8098 F1=0.7983 sent_em=0.5440 (408/750)
+[best] bert_ln_concat_crf epoch 2/20 global 720/7500 dev_f1=0.7983 best_dev_f1=0.7983 *
+Saving model checkpoint to _ablation/checkpoints/seed_789/bert_ln_concat_crf (step=720)
+epoch 2 step 355/375 global 730 loss 5.2058
+[train] bert_ln_concat_crf epoch 2/20 step 355/375 global 730/7500 loss 5.2058
+epoch 2 step 365/375 global 740 loss 4.3984
+[train] bert_ln_concat_crf epoch 2/20 step 365/375 global 740/7500 loss 4.3984
+epoch 2 step 375/375 global 750 loss 3.9913
+[train] bert_ln_concat_crf epoch 2/20 step 375/375 global 750/7500 loss 3.9913
+[dev] precision=0.7779 recall=0.7887 micro_f1=0.7832 sent_em=0.5400 (405/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8235    0.6863    0.7487       102
+     Location     0.8445    0.8153    0.8296       666
+ Organization     0.8529    0.5524    0.6705       105
+     HeriName     0.8450    0.7689    0.8052       610
+       Person     0.8614    0.8131    0.8365       107
+Craftsmanship     0.5493    0.8273    0.6603       249
+         Time     0.8511    0.8711    0.8610       256
+     Material     0.5965    0.7612    0.6689       134
+
+     micro-f1     0.7779    0.7887    0.7832      2229
+
+[dev] bert_ln_concat_crf P=0.7779 R=0.7887 F1=0.7832 sent_em=0.5400 (405/750)
+[best] bert_ln_concat_crf epoch 2/20 global 750/7500 dev_f1=0.7832 best_dev_f1=0.7983
+epoch 2 done, best dev f1=0.7983 @step 720, elapsed 3.0 min
+[epoch] bert_ln_concat_crf epoch 2/20 done best_dev_f1=0.7983 @global 720 elapsed 3.0 min
+[train] bert_ln_concat_crf epoch 3/20 start (best_dev_f1=0.7983)
+epoch 3 step 10/375 global 760 loss 2.8839
+[train] bert_ln_concat_crf epoch 3/20 step 10/375 global 760/7500 loss 2.8839
+epoch 3 step 20/375 global 770 loss 3.3436
+[train] bert_ln_concat_crf epoch 3/20 step 20/375 global 770/7500 loss 3.3436
+epoch 3 step 30/375 global 780 loss 2.6163
+[train] bert_ln_concat_crf epoch 3/20 step 30/375 global 780/7500 loss 2.6163
+epoch 3 step 40/375 global 790 loss 3.6749
+[train] bert_ln_concat_crf epoch 3/20 step 40/375 global 790/7500 loss 3.6749
+epoch 3 step 50/375 global 800 loss 2.8597
+[train] bert_ln_concat_crf epoch 3/20 step 50/375 global 800/7500 loss 2.8597
+epoch 3 step 60/375 global 810 loss 3.1753
+[train] bert_ln_concat_crf epoch 3/20 step 60/375 global 810/7500 loss 3.1753
+[dev] precision=0.7966 recall=0.8080 micro_f1=0.8022 sent_em=0.5440 (408/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8214    0.6765    0.7419       102
+     Location     0.8468    0.8468    0.8468       666
+ Organization     0.8706    0.7048    0.7789       105
+     HeriName     0.7519    0.8295    0.7888       610
+       Person     0.8738    0.8411    0.8571       107
+Craftsmanship     0.6982    0.7992    0.7453       249
+         Time     0.8447    0.8711    0.8577       256
+     Material     0.7525    0.5672    0.6468       134
+
+     micro-f1     0.7966    0.8080    0.8022      2229
+
+[dev] bert_ln_concat_crf P=0.7966 R=0.8080 F1=0.8022 sent_em=0.5440 (408/750)
+[best] bert_ln_concat_crf epoch 3/20 global 810/7500 dev_f1=0.8022 best_dev_f1=0.8022 *
+Saving model checkpoint to _ablation/checkpoints/seed_789/bert_ln_concat_crf (step=810)
+epoch 3 step 70/375 global 820 loss 2.4426
+[train] bert_ln_concat_crf epoch 3/20 step 70/375 global 820/7500 loss 2.4426
+epoch 3 step 80/375 global 830 loss 2.6833
+[train] bert_ln_concat_crf epoch 3/20 step 80/375 global 830/7500 loss 2.6833
+epoch 3 step 90/375 global 840 loss 2.9593
+[train] bert_ln_concat_crf epoch 3/20 step 90/375 global 840/7500 loss 2.9593
+epoch 3 step 100/375 global 850 loss 3.2946
+[train] bert_ln_concat_crf epoch 3/20 step 100/375 global 850/7500 loss 3.2946
+epoch 3 step 110/375 global 860 loss 3.1724
+[train] bert_ln_concat_crf epoch 3/20 step 110/375 global 860/7500 loss 3.1724
+epoch 3 step 120/375 global 870 loss 2.4459
+[train] bert_ln_concat_crf epoch 3/20 step 120/375 global 870/7500 loss 2.4459
+epoch 3 step 130/375 global 880 loss 3.1131
+[train] bert_ln_concat_crf epoch 3/20 step 130/375 global 880/7500 loss 3.1131
+epoch 3 step 140/375 global 890 loss 2.8269
+[train] bert_ln_concat_crf epoch 3/20 step 140/375 global 890/7500 loss 2.8269
+epoch 3 step 150/375 global 900 loss 2.0607
+[train] bert_ln_concat_crf epoch 3/20 step 150/375 global 900/7500 loss 2.0607
+[dev] precision=0.7740 recall=0.7927 micro_f1=0.7832 sent_em=0.5200 (390/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9524    0.5882    0.7273       102
+     Location     0.8205    0.8303    0.8254       666
+ Organization     0.8611    0.5905    0.7006       105
+     HeriName     0.6723    0.8508    0.7511       610
+       Person     0.9381    0.8505    0.8922       107
+Craftsmanship     0.7839    0.7430    0.7629       249
+         Time     0.8453    0.8750    0.8599       256
+     Material     0.7019    0.5448    0.6134       134
+
+     micro-f1     0.7740    0.7927    0.7832      2229
+
+[dev] bert_ln_concat_crf P=0.7740 R=0.7927 F1=0.7832 sent_em=0.5200 (390/750)
+[best] bert_ln_concat_crf epoch 3/20 global 900/7500 dev_f1=0.7832 best_dev_f1=0.8022
+epoch 3 step 160/375 global 910 loss 2.6682
+[train] bert_ln_concat_crf epoch 3/20 step 160/375 global 910/7500 loss 2.6682
+epoch 3 step 170/375 global 920 loss 3.1697
+[train] bert_ln_concat_crf epoch 3/20 step 170/375 global 920/7500 loss 3.1697
+epoch 3 step 180/375 global 930 loss 2.2278
+[train] bert_ln_concat_crf epoch 3/20 step 180/375 global 930/7500 loss 2.2278
+epoch 3 step 190/375 global 940 loss 2.4299
+[train] bert_ln_concat_crf epoch 3/20 step 190/375 global 940/7500 loss 2.4299
+epoch 3 step 200/375 global 950 loss 2.0592
+[train] bert_ln_concat_crf epoch 3/20 step 200/375 global 950/7500 loss 2.0592
+epoch 3 step 210/375 global 960 loss 2.9237
+[train] bert_ln_concat_crf epoch 3/20 step 210/375 global 960/7500 loss 2.9237
+epoch 3 step 220/375 global 970 loss 2.4735
+[train] bert_ln_concat_crf epoch 3/20 step 220/375 global 970/7500 loss 2.4735
+epoch 3 step 230/375 global 980 loss 2.4869
+[train] bert_ln_concat_crf epoch 3/20 step 230/375 global 980/7500 loss 2.4869
+epoch 3 step 240/375 global 990 loss 2.0899
+[train] bert_ln_concat_crf epoch 3/20 step 240/375 global 990/7500 loss 2.0899
+[dev] precision=0.8242 recall=0.8013 micro_f1=0.8126 sent_em=0.5693 (427/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8764    0.7647    0.8168       102
+     Location     0.8571    0.8108    0.8333       666
+ Organization     0.8132    0.7048    0.7551       105
+     HeriName     0.8142    0.8262    0.8202       610
+       Person     0.8942    0.8692    0.8815       107
+Craftsmanship     0.7471    0.7711    0.7589       249
+         Time     0.8538    0.8672    0.8605       256
+     Material     0.7094    0.6194    0.6614       134
+
+     micro-f1     0.8242    0.8013    0.8126      2229
+
+[dev] bert_ln_concat_crf P=0.8242 R=0.8013 F1=0.8126 sent_em=0.5693 (427/750)
+[best] bert_ln_concat_crf epoch 3/20 global 990/7500 dev_f1=0.8126 best_dev_f1=0.8126 *
+Saving model checkpoint to _ablation/checkpoints/seed_789/bert_ln_concat_crf (step=990)
+epoch 3 step 250/375 global 1000 loss 2.3405
+[train] bert_ln_concat_crf epoch 3/20 step 250/375 global 1000/7500 loss 2.3405
+epoch 3 step 260/375 global 1010 loss 2.0552
+[train] bert_ln_concat_crf epoch 3/20 step 260/375 global 1010/7500 loss 2.0552
+epoch 3 step 270/375 global 1020 loss 2.5994
+[train] bert_ln_concat_crf epoch 3/20 step 270/375 global 1020/7500 loss 2.5994
+epoch 3 step 280/375 global 1030 loss 2.9886
+[train] bert_ln_concat_crf epoch 3/20 step 280/375 global 1030/7500 loss 2.9886
+epoch 3 step 290/375 global 1040 loss 2.7652
+[train] bert_ln_concat_crf epoch 3/20 step 290/375 global 1040/7500 loss 2.7652
+epoch 3 step 300/375 global 1050 loss 1.7794
+[train] bert_ln_concat_crf epoch 3/20 step 300/375 global 1050/7500 loss 1.7794
+epoch 3 step 310/375 global 1060 loss 2.2464
+[train] bert_ln_concat_crf epoch 3/20 step 310/375 global 1060/7500 loss 2.2464
+epoch 3 step 320/375 global 1070 loss 1.9221
+[train] bert_ln_concat_crf epoch 3/20 step 320/375 global 1070/7500 loss 1.9221
+epoch 3 step 330/375 global 1080 loss 2.4419
+[train] bert_ln_concat_crf epoch 3/20 step 330/375 global 1080/7500 loss 2.4419
+[dev] precision=0.8162 recall=0.8008 micro_f1=0.8084 sent_em=0.5587 (419/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8913    0.8039    0.8454       102
+     Location     0.8510    0.8318    0.8413       666
+ Organization     0.7453    0.7524    0.7488       105
+     HeriName     0.7759    0.8230    0.7987       610
+       Person     0.9184    0.8411    0.8780       107
+Craftsmanship     0.7656    0.7871    0.7762       249
+         Time     0.8429    0.8594    0.8511       256
+     Material     0.8158    0.4627    0.5905       134
+
+     micro-f1     0.8162    0.8008    0.8084      2229
+
+[dev] bert_ln_concat_crf P=0.8162 R=0.8008 F1=0.8084 sent_em=0.5587 (419/750)
+[best] bert_ln_concat_crf epoch 3/20 global 1080/7500 dev_f1=0.8084 best_dev_f1=0.8126
+epoch 3 step 340/375 global 1090 loss 2.5855
+[train] bert_ln_concat_crf epoch 3/20 step 340/375 global 1090/7500 loss 2.5855
+epoch 3 step 350/375 global 1100 loss 2.9976
+[train] bert_ln_concat_crf epoch 3/20 step 350/375 global 1100/7500 loss 2.9976
+epoch 3 step 360/375 global 1110 loss 2.9547
+[train] bert_ln_concat_crf epoch 3/20 step 360/375 global 1110/7500 loss 2.9547
+epoch 3 step 370/375 global 1120 loss 2.1843
+[train] bert_ln_concat_crf epoch 3/20 step 370/375 global 1120/7500 loss 2.1843
+[dev] precision=0.8187 recall=0.8044 micro_f1=0.8115 sent_em=0.5733 (430/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9146    0.7353    0.8152       102
+     Location     0.8509    0.8483    0.8496       666
+ Organization     0.8118    0.6571    0.7263       105
+     HeriName     0.8174    0.8148    0.8161       610
+       Person     0.9208    0.8692    0.8942       107
+Craftsmanship     0.7133    0.7992    0.7538       249
+         Time     0.8113    0.8398    0.8253       256
+     Material     0.7547    0.5970    0.6667       134
+
+     micro-f1     0.8187    0.8044    0.8115      2229
+
+[dev] bert_ln_concat_crf P=0.8187 R=0.8044 F1=0.8115 sent_em=0.5733 (430/750)
+[best] bert_ln_concat_crf epoch 3/20 global 1125/7500 dev_f1=0.8115 best_dev_f1=0.8126
+epoch 3 done, best dev f1=0.8126 @step 990, elapsed 4.4 min
+[epoch] bert_ln_concat_crf epoch 3/20 done best_dev_f1=0.8126 @global 990 elapsed 4.4 min
+[train] bert_ln_concat_crf epoch 4/20 start (best_dev_f1=0.8126)
+epoch 4 step 5/375 global 1130 loss 0.8765
+[train] bert_ln_concat_crf epoch 4/20 step 5/375 global 1130/7500 loss 0.8765
+epoch 4 step 15/375 global 1140 loss 1.0269
+[train] bert_ln_concat_crf epoch 4/20 step 15/375 global 1140/7500 loss 1.0269
+epoch 4 step 25/375 global 1150 loss 1.8336
+[train] bert_ln_concat_crf epoch 4/20 step 25/375 global 1150/7500 loss 1.8336
+epoch 4 step 35/375 global 1160 loss 1.3927
+[train] bert_ln_concat_crf epoch 4/20 step 35/375 global 1160/7500 loss 1.3927
+epoch 4 step 45/375 global 1170 loss 1.1497
+[train] bert_ln_concat_crf epoch 4/20 step 45/375 global 1170/7500 loss 1.1497
+[dev] precision=0.8237 recall=0.8026 micro_f1=0.8130 sent_em=0.5480 (411/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9359    0.7157    0.8111       102
+     Location     0.8666    0.8288    0.8473       666
+ Organization     0.8119    0.7810    0.7961       105
+     HeriName     0.8149    0.8230    0.8189       610
+       Person     0.9118    0.8692    0.8900       107
+Craftsmanship     0.6837    0.8072    0.7403       249
+         Time     0.8340    0.8438    0.8388       256
+     Material     0.8235    0.5224    0.6393       134
+
+     micro-f1     0.8237    0.8026    0.8130      2229
+
+[dev] bert_ln_concat_crf P=0.8237 R=0.8026 F1=0.8130 sent_em=0.5480 (411/750)
+[best] bert_ln_concat_crf epoch 4/20 global 1170/7500 dev_f1=0.8130 best_dev_f1=0.8130 *
+Saving model checkpoint to _ablation/checkpoints/seed_789/bert_ln_concat_crf (step=1170)
+epoch 4 step 55/375 global 1180 loss 1.2482
+[train] bert_ln_concat_crf epoch 4/20 step 55/375 global 1180/7500 loss 1.2482
+epoch 4 step 65/375 global 1190 loss 1.9661
+[train] bert_ln_concat_crf epoch 4/20 step 65/375 global 1190/7500 loss 1.9661
+epoch 4 step 75/375 global 1200 loss 1.1704
+[train] bert_ln_concat_crf epoch 4/20 step 75/375 global 1200/7500 loss 1.1704
+epoch 4 step 85/375 global 1210 loss 1.1702
+[train] bert_ln_concat_crf epoch 4/20 step 85/375 global 1210/7500 loss 1.1702
+epoch 4 step 95/375 global 1220 loss 1.9423
+[train] bert_ln_concat_crf epoch 4/20 step 95/375 global 1220/7500 loss 1.9423
+epoch 4 step 105/375 global 1230 loss 1.9557
+[train] bert_ln_concat_crf epoch 4/20 step 105/375 global 1230/7500 loss 1.9557
+epoch 4 step 115/375 global 1240 loss 1.3935
+[train] bert_ln_concat_crf epoch 4/20 step 115/375 global 1240/7500 loss 1.3935
+epoch 4 step 125/375 global 1250 loss 1.6478
+[train] bert_ln_concat_crf epoch 4/20 step 125/375 global 1250/7500 loss 1.6478
+epoch 4 step 135/375 global 1260 loss 1.5277
+[train] bert_ln_concat_crf epoch 4/20 step 135/375 global 1260/7500 loss 1.5277
+[dev] precision=0.8230 recall=0.7882 micro_f1=0.8052 sent_em=0.5547 (416/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8776    0.8431    0.8600       102
+     Location     0.8604    0.8048    0.8317       666
+ Organization     0.7368    0.6667    0.7000       105
+     HeriName     0.7804    0.8098    0.7949       610
+       Person     0.9444    0.7944    0.8629       107
+Craftsmanship     0.8067    0.7711    0.7885       249
+         Time     0.8364    0.8789    0.8571       256
+     Material     0.7753    0.5149    0.6188       134
+
+     micro-f1     0.8230    0.7882    0.8052      2229
+
+[dev] bert_ln_concat_crf P=0.8230 R=0.7882 F1=0.8052 sent_em=0.5547 (416/750)
+[best] bert_ln_concat_crf epoch 4/20 global 1260/7500 dev_f1=0.8052 best_dev_f1=0.8130
+epoch 4 step 145/375 global 1270 loss 1.8712
+[train] bert_ln_concat_crf epoch 4/20 step 145/375 global 1270/7500 loss 1.8712
+epoch 4 step 155/375 global 1280 loss 1.9247
+[train] bert_ln_concat_crf epoch 4/20 step 155/375 global 1280/7500 loss 1.9247
+epoch 4 step 165/375 global 1290 loss 1.5299
+[train] bert_ln_concat_crf epoch 4/20 step 165/375 global 1290/7500 loss 1.5299
+epoch 4 step 175/375 global 1300 loss 1.6163
+[train] bert_ln_concat_crf epoch 4/20 step 175/375 global 1300/7500 loss 1.6163
+epoch 4 step 185/375 global 1310 loss 1.3724
+[train] bert_ln_concat_crf epoch 4/20 step 185/375 global 1310/7500 loss 1.3724
+epoch 4 step 195/375 global 1320 loss 2.0991
+[train] bert_ln_concat_crf epoch 4/20 step 195/375 global 1320/7500 loss 2.0991
+epoch 4 step 205/375 global 1330 loss 1.3513
+[train] bert_ln_concat_crf epoch 4/20 step 205/375 global 1330/7500 loss 1.3513
+epoch 4 step 215/375 global 1340 loss 1.9466
+[train] bert_ln_concat_crf epoch 4/20 step 215/375 global 1340/7500 loss 1.9466
+epoch 4 step 225/375 global 1350 loss 1.3945
+[train] bert_ln_concat_crf epoch 4/20 step 225/375 global 1350/7500 loss 1.3945
+[dev] precision=0.8089 recall=0.7995 micro_f1=0.8042 sent_em=0.5413 (406/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8710    0.7941    0.8308       102
+     Location     0.8540    0.8078    0.8302       666
+ Organization     0.8611    0.5905    0.7006       105
+     HeriName     0.8092    0.8344    0.8216       610
+       Person     0.9688    0.8692    0.9163       107
+Craftsmanship     0.6500    0.8353    0.7311       249
+         Time     0.8106    0.8359    0.8231       256
+     Material     0.7778    0.5746    0.6609       134
+
+     micro-f1     0.8089    0.7995    0.8042      2229
+
+[dev] bert_ln_concat_crf P=0.8089 R=0.7995 F1=0.8042 sent_em=0.5413 (406/750)
+[best] bert_ln_concat_crf epoch 4/20 global 1350/7500 dev_f1=0.8042 best_dev_f1=0.8130
+epoch 4 step 235/375 global 1360 loss 1.9468
+[train] bert_ln_concat_crf epoch 4/20 step 235/375 global 1360/7500 loss 1.9468
+epoch 4 step 245/375 global 1370 loss 1.8123
+[train] bert_ln_concat_crf epoch 4/20 step 245/375 global 1370/7500 loss 1.8123
+epoch 4 step 255/375 global 1380 loss 1.4123
+[train] bert_ln_concat_crf epoch 4/20 step 255/375 global 1380/7500 loss 1.4123
+epoch 4 step 265/375 global 1390 loss 1.4302
+[train] bert_ln_concat_crf epoch 4/20 step 265/375 global 1390/7500 loss 1.4302
+epoch 4 step 275/375 global 1400 loss 1.4032
+[train] bert_ln_concat_crf epoch 4/20 step 275/375 global 1400/7500 loss 1.4032
+epoch 4 step 285/375 global 1410 loss 0.8428
+[train] bert_ln_concat_crf epoch 4/20 step 285/375 global 1410/7500 loss 0.8428
+epoch 4 step 295/375 global 1420 loss 1.4852
+[train] bert_ln_concat_crf epoch 4/20 step 295/375 global 1420/7500 loss 1.4852
+epoch 4 step 305/375 global 1430 loss 1.8962
+[train] bert_ln_concat_crf epoch 4/20 step 305/375 global 1430/7500 loss 1.8962
+epoch 4 step 315/375 global 1440 loss 1.1368
+[train] bert_ln_concat_crf epoch 4/20 step 315/375 global 1440/7500 loss 1.1368
+[dev] precision=0.8147 recall=0.8147 micro_f1=0.8147 sent_em=0.5627 (422/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9398    0.7647    0.8432       102
+     Location     0.8530    0.8453    0.8492       666
+ Organization     0.7826    0.6857    0.7310       105
+     HeriName     0.7746    0.8393    0.8057       610
+       Person     0.9485    0.8598    0.9020       107
+Craftsmanship     0.7828    0.7671    0.7748       249
+         Time     0.8417    0.8516    0.8466       256
+     Material     0.6767    0.6716    0.6742       134
+
+     micro-f1     0.8147    0.8147    0.8147      2229
+
+[dev] bert_ln_concat_crf P=0.8147 R=0.8147 F1=0.8147 sent_em=0.5627 (422/750)
+[best] bert_ln_concat_crf epoch 4/20 global 1440/7500 dev_f1=0.8147 best_dev_f1=0.8147 *
+Saving model checkpoint to _ablation/checkpoints/seed_789/bert_ln_concat_crf (step=1440)
+epoch 4 step 325/375 global 1450 loss 1.4979
+[train] bert_ln_concat_crf epoch 4/20 step 325/375 global 1450/7500 loss 1.4979
+epoch 4 step 335/375 global 1460 loss 1.7736
+[train] bert_ln_concat_crf epoch 4/20 step 335/375 global 1460/7500 loss 1.7736
+epoch 4 step 345/375 global 1470 loss 2.2064
+[train] bert_ln_concat_crf epoch 4/20 step 345/375 global 1470/7500 loss 2.2064
+epoch 4 step 355/375 global 1480 loss 1.4548
+[train] bert_ln_concat_crf epoch 4/20 step 355/375 global 1480/7500 loss 1.4548
+epoch 4 step 365/375 global 1490 loss 1.0887
+[train] bert_ln_concat_crf epoch 4/20 step 365/375 global 1490/7500 loss 1.0887
+epoch 4 step 375/375 global 1500 loss 1.2342
+[train] bert_ln_concat_crf epoch 4/20 step 375/375 global 1500/7500 loss 1.2342
+[dev] precision=0.8218 recall=0.8134 micro_f1=0.8176 sent_em=0.5840 (438/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9518    0.7745    0.8541       102
+     Location     0.8441    0.8453    0.8447       666
+ Organization     0.7327    0.7048    0.7184       105
+     HeriName     0.8123    0.8230    0.8176       610
+       Person     0.9495    0.8785    0.9126       107
+Craftsmanship     0.7480    0.7631    0.7555       249
+         Time     0.8485    0.8750    0.8615       256
+     Material     0.7250    0.6493    0.6850       134
+
+     micro-f1     0.8218    0.8134    0.8176      2229
+
+[dev] bert_ln_concat_crf P=0.8218 R=0.8134 F1=0.8176 sent_em=0.5840 (438/750)
+[best] bert_ln_concat_crf epoch 4/20 global 1500/7500 dev_f1=0.8176 best_dev_f1=0.8176 *
+Saving model checkpoint to _ablation/checkpoints/seed_789/bert_ln_concat_crf (step=1500)
+epoch 4 done, best dev f1=0.8176 @step 1500, elapsed 5.9 min
+[epoch] bert_ln_concat_crf epoch 4/20 done best_dev_f1=0.8176 @global 1500 elapsed 5.9 min
+[train] bert_ln_concat_crf epoch 5/20 start (best_dev_f1=0.8176)
+epoch 5 step 10/375 global 1510 loss 1.0248
+[train] bert_ln_concat_crf epoch 5/20 step 10/375 global 1510/7500 loss 1.0248
+epoch 5 step 20/375 global 1520 loss 0.9286
+[train] bert_ln_concat_crf epoch 5/20 step 20/375 global 1520/7500 loss 0.9286
+epoch 5 step 30/375 global 1530 loss 0.7695
+[train] bert_ln_concat_crf epoch 5/20 step 30/375 global 1530/7500 loss 0.7695
+[dev] precision=0.8192 recall=0.8048 micro_f1=0.8119 sent_em=0.5760 (432/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9286    0.7647    0.8387       102
+     Location     0.8381    0.8318    0.8350       666
+ Organization     0.8592    0.5810    0.6932       105
+     HeriName     0.8294    0.8131    0.8212       610
+       Person     0.8482    0.8879    0.8676       107
+Craftsmanship     0.6849    0.8032    0.7394       249
+         Time     0.8464    0.8828    0.8642       256
+     Material     0.8000    0.6269    0.7029       134
+
+     micro-f1     0.8192    0.8048    0.8119      2229
+
+[dev] bert_ln_concat_crf P=0.8192 R=0.8048 F1=0.8119 sent_em=0.5760 (432/750)
+[best] bert_ln_concat_crf epoch 5/20 global 1530/7500 dev_f1=0.8119 best_dev_f1=0.8176
+epoch 5 step 40/375 global 1540 loss 0.7708
+[train] bert_ln_concat_crf epoch 5/20 step 40/375 global 1540/7500 loss 0.7708
+epoch 5 step 50/375 global 1550 loss 0.9681
+[train] bert_ln_concat_crf epoch 5/20 step 50/375 global 1550/7500 loss 0.9681
+epoch 5 step 60/375 global 1560 loss 0.9248
+[train] bert_ln_concat_crf epoch 5/20 step 60/375 global 1560/7500 loss 0.9248
+epoch 5 step 70/375 global 1570 loss 1.0510
+[train] bert_ln_concat_crf epoch 5/20 step 70/375 global 1570/7500 loss 1.0510
+epoch 5 step 80/375 global 1580 loss 0.8753
+[train] bert_ln_concat_crf epoch 5/20 step 80/375 global 1580/7500 loss 0.8753
+epoch 5 step 90/375 global 1590 loss 0.9477
+[train] bert_ln_concat_crf epoch 5/20 step 90/375 global 1590/7500 loss 0.9477
+epoch 5 step 100/375 global 1600 loss 0.5733
+[train] bert_ln_concat_crf epoch 5/20 step 100/375 global 1600/7500 loss 0.5733
+epoch 5 step 110/375 global 1610 loss 1.5527
+[train] bert_ln_concat_crf epoch 5/20 step 110/375 global 1610/7500 loss 1.5527
+epoch 5 step 120/375 global 1620 loss 1.2156
+[train] bert_ln_concat_crf epoch 5/20 step 120/375 global 1620/7500 loss 1.2156
+[dev] precision=0.8428 recall=0.7820 micro_f1=0.8113 sent_em=0.5840 (438/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8750    0.7549    0.8105       102
+     Location     0.8700    0.8243    0.8466       666
+ Organization     0.8406    0.5524    0.6667       105
+     HeriName     0.8019    0.8295    0.8155       610
+       Person     0.9263    0.8224    0.8713       107
+Craftsmanship     0.8474    0.6466    0.7335       249
+         Time     0.8600    0.8398    0.8498       256
+     Material     0.7807    0.6642    0.7177       134
+
+     micro-f1     0.8428    0.7820    0.8113      2229
+
+[dev] bert_ln_concat_crf P=0.8428 R=0.7820 F1=0.8113 sent_em=0.5840 (438/750)
+[best] bert_ln_concat_crf epoch 5/20 global 1620/7500 dev_f1=0.8113 best_dev_f1=0.8176
+epoch 5 step 130/375 global 1630 loss 1.4044
+[train] bert_ln_concat_crf epoch 5/20 step 130/375 global 1630/7500 loss 1.4044
+epoch 5 step 140/375 global 1640 loss 0.5862
+[train] bert_ln_concat_crf epoch 5/20 step 140/375 global 1640/7500 loss 0.5862
+epoch 5 step 150/375 global 1650 loss 0.8721
+[train] bert_ln_concat_crf epoch 5/20 step 150/375 global 1650/7500 loss 0.8721
+epoch 5 step 160/375 global 1660 loss 0.8578
+[train] bert_ln_concat_crf epoch 5/20 step 160/375 global 1660/7500 loss 0.8578
+epoch 5 step 170/375 global 1670 loss 0.8399
+[train] bert_ln_concat_crf epoch 5/20 step 170/375 global 1670/7500 loss 0.8399
+epoch 5 step 180/375 global 1680 loss 1.5583
+[train] bert_ln_concat_crf epoch 5/20 step 180/375 global 1680/7500 loss 1.5583
+epoch 5 step 190/375 global 1690 loss 1.0672
+[train] bert_ln_concat_crf epoch 5/20 step 190/375 global 1690/7500 loss 1.0672
+epoch 5 step 200/375 global 1700 loss 1.1173
+[train] bert_ln_concat_crf epoch 5/20 step 200/375 global 1700/7500 loss 1.1173
+epoch 5 step 210/375 global 1710 loss 0.7984
+[train] bert_ln_concat_crf epoch 5/20 step 210/375 global 1710/7500 loss 0.7984
+[dev] precision=0.8210 recall=0.7945 micro_f1=0.8076 sent_em=0.5453 (409/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8902    0.7157    0.7935       102
+     Location     0.8539    0.8423    0.8481       666
+ Organization     0.8118    0.6571    0.7263       105
+     HeriName     0.7821    0.8295    0.8051       610
+       Person     0.8952    0.8785    0.8868       107
+Craftsmanship     0.8384    0.6667    0.7427       249
+         Time     0.8263    0.8359    0.8311       256
+     Material     0.7097    0.6567    0.6822       134
+
+     micro-f1     0.8210    0.7945    0.8076      2229
+
+[dev] bert_ln_concat_crf P=0.8210 R=0.7945 F1=0.8076 sent_em=0.5453 (409/750)
+[best] bert_ln_concat_crf epoch 5/20 global 1710/7500 dev_f1=0.8076 best_dev_f1=0.8176
+epoch 5 step 220/375 global 1720 loss 1.0730
+[train] bert_ln_concat_crf epoch 5/20 step 220/375 global 1720/7500 loss 1.0730
+epoch 5 step 230/375 global 1730 loss 1.4063
+[train] bert_ln_concat_crf epoch 5/20 step 230/375 global 1730/7500 loss 1.4063
+epoch 5 step 240/375 global 1740 loss 0.8566
+[train] bert_ln_concat_crf epoch 5/20 step 240/375 global 1740/7500 loss 0.8566
+epoch 5 step 250/375 global 1750 loss 0.7858
+[train] bert_ln_concat_crf epoch 5/20 step 250/375 global 1750/7500 loss 0.7858
+epoch 5 step 260/375 global 1760 loss 1.1133
+[train] bert_ln_concat_crf epoch 5/20 step 260/375 global 1760/7500 loss 1.1133
+epoch 5 step 270/375 global 1770 loss 1.2251
+[train] bert_ln_concat_crf epoch 5/20 step 270/375 global 1770/7500 loss 1.2251
+epoch 5 step 280/375 global 1780 loss 1.1478
+[train] bert_ln_concat_crf epoch 5/20 step 280/375 global 1780/7500 loss 1.1478
+epoch 5 step 290/375 global 1790 loss 0.7273
+[train] bert_ln_concat_crf epoch 5/20 step 290/375 global 1790/7500 loss 0.7273
+epoch 5 step 300/375 global 1800 loss 0.9325
+[train] bert_ln_concat_crf epoch 5/20 step 300/375 global 1800/7500 loss 0.9325
+[dev] precision=0.8347 recall=0.8039 micro_f1=0.8190 sent_em=0.5800 (435/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9367    0.7255    0.8177       102
+     Location     0.8647    0.8348    0.8495       666
+ Organization     0.7582    0.6571    0.7041       105
+     HeriName     0.8031    0.8361    0.8193       610
+       Person     0.9490    0.8692    0.9073       107
+Craftsmanship     0.7951    0.7791    0.7870       249
+         Time     0.8385    0.8516    0.8450       256
+     Material     0.8041    0.5821    0.6753       134
+
+     micro-f1     0.8347    0.8039    0.8190      2229
+
+[dev] bert_ln_concat_crf P=0.8347 R=0.8039 F1=0.8190 sent_em=0.5800 (435/750)
+[best] bert_ln_concat_crf epoch 5/20 global 1800/7500 dev_f1=0.8190 best_dev_f1=0.8190 *
+Saving model checkpoint to _ablation/checkpoints/seed_789/bert_ln_concat_crf (step=1800)
+epoch 5 step 310/375 global 1810 loss 1.3789
+[train] bert_ln_concat_crf epoch 5/20 step 310/375 global 1810/7500 loss 1.3789
+epoch 5 step 320/375 global 1820 loss 1.0245
+[train] bert_ln_concat_crf epoch 5/20 step 320/375 global 1820/7500 loss 1.0245
+epoch 5 step 330/375 global 1830 loss 0.8511
+[train] bert_ln_concat_crf epoch 5/20 step 330/375 global 1830/7500 loss 0.8511
+epoch 5 step 340/375 global 1840 loss 0.9295
+[train] bert_ln_concat_crf epoch 5/20 step 340/375 global 1840/7500 loss 0.9295
+epoch 5 step 350/375 global 1850 loss 1.0852
+[train] bert_ln_concat_crf epoch 5/20 step 350/375 global 1850/7500 loss 1.0852
+epoch 5 step 360/375 global 1860 loss 0.7964
+[train] bert_ln_concat_crf epoch 5/20 step 360/375 global 1860/7500 loss 0.7964
+epoch 5 step 370/375 global 1870 loss 0.6707
+[train] bert_ln_concat_crf epoch 5/20 step 370/375 global 1870/7500 loss 0.6707
+[dev] precision=0.8254 recall=0.8125 micro_f1=0.8189 sent_em=0.5787 (434/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9351    0.7059    0.8045       102
+     Location     0.8658    0.8333    0.8493       666
+ Organization     0.7634    0.6762    0.7172       105
+     HeriName     0.7908    0.8492    0.8190       610
+       Person     0.8818    0.9065    0.8940       107
+Craftsmanship     0.7782    0.8032    0.7905       249
+         Time     0.8352    0.8516    0.8433       256
+     Material     0.8000    0.5970    0.6838       134
+
+     micro-f1     0.8254    0.8125    0.8189      2229
+
+[dev] bert_ln_concat_crf P=0.8254 R=0.8125 F1=0.8189 sent_em=0.5787 (434/750)
+[best] bert_ln_concat_crf epoch 5/20 global 1875/7500 dev_f1=0.8189 best_dev_f1=0.8190
+epoch 5 done, best dev f1=0.8190 @step 1800, elapsed 7.3 min
+[epoch] bert_ln_concat_crf epoch 5/20 done best_dev_f1=0.8190 @global 1800 elapsed 7.3 min
+[train] bert_ln_concat_crf epoch 6/20 start (best_dev_f1=0.8190)
+epoch 6 step 5/375 global 1880 loss 0.3265
+[train] bert_ln_concat_crf epoch 6/20 step 5/375 global 1880/7500 loss 0.3265
+epoch 6 step 15/375 global 1890 loss 0.5756
+[train] bert_ln_concat_crf epoch 6/20 step 15/375 global 1890/7500 loss 0.5756
+[dev] precision=0.8118 recall=0.8147 micro_f1=0.8133 sent_em=0.5680 (426/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9487    0.7255    0.8222       102
+     Location     0.8638    0.8288    0.8460       666
+ Organization     0.7727    0.6476    0.7047       105
+     HeriName     0.7504    0.8525    0.7982       610
+       Person     0.8879    0.8879    0.8879       107
+Craftsmanship     0.7707    0.8233    0.7961       249
+         Time     0.8438    0.8438    0.8438       256
+     Material     0.7818    0.6418    0.7049       134
+
+     micro-f1     0.8118    0.8147    0.8133      2229
+
+[dev] bert_ln_concat_crf P=0.8118 R=0.8147 F1=0.8133 sent_em=0.5680 (426/750)
+[best] bert_ln_concat_crf epoch 6/20 global 1890/7500 dev_f1=0.8133 best_dev_f1=0.8190
+epoch 6 step 25/375 global 1900 loss 0.8580
+[train] bert_ln_concat_crf epoch 6/20 step 25/375 global 1900/7500 loss 0.8580
+epoch 6 step 35/375 global 1910 loss 0.3406
+[train] bert_ln_concat_crf epoch 6/20 step 35/375 global 1910/7500 loss 0.3406
+epoch 6 step 45/375 global 1920 loss 0.8526
+[train] bert_ln_concat_crf epoch 6/20 step 45/375 global 1920/7500 loss 0.8526
+epoch 6 step 55/375 global 1930 loss 1.0562
+[train] bert_ln_concat_crf epoch 6/20 step 55/375 global 1930/7500 loss 1.0562
+epoch 6 step 65/375 global 1940 loss 0.9234
+[train] bert_ln_concat_crf epoch 6/20 step 65/375 global 1940/7500 loss 0.9234
+epoch 6 step 75/375 global 1950 loss 0.4210
+[train] bert_ln_concat_crf epoch 6/20 step 75/375 global 1950/7500 loss 0.4210
+epoch 6 step 85/375 global 1960 loss 0.4029
+[train] bert_ln_concat_crf epoch 6/20 step 85/375 global 1960/7500 loss 0.4029
+epoch 6 step 95/375 global 1970 loss 0.5955
+[train] bert_ln_concat_crf epoch 6/20 step 95/375 global 1970/7500 loss 0.5955
+epoch 6 step 105/375 global 1980 loss 0.6465
+[train] bert_ln_concat_crf epoch 6/20 step 105/375 global 1980/7500 loss 0.6465
+[dev] precision=0.8440 recall=0.7936 micro_f1=0.8180 sent_em=0.5813 (436/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9474    0.7059    0.8090       102
+     Location     0.8617    0.8514    0.8565       666
+ Organization     0.7143    0.6667    0.6897       105
+     HeriName     0.8574    0.7787    0.8162       610
+       Person     0.9462    0.8224    0.8800       107
+Craftsmanship     0.7601    0.8273    0.7923       249
+         Time     0.8538    0.8438    0.8487       256
+     Material     0.8065    0.5597    0.6608       134
+
+     micro-f1     0.8440    0.7936    0.8180      2229
+
+[dev] bert_ln_concat_crf P=0.8440 R=0.7936 F1=0.8180 sent_em=0.5813 (436/750)
+[best] bert_ln_concat_crf epoch 6/20 global 1980/7500 dev_f1=0.8180 best_dev_f1=0.8190
+epoch 6 step 115/375 global 1990 loss 0.4048
+[train] bert_ln_concat_crf epoch 6/20 step 115/375 global 1990/7500 loss 0.4048
+epoch 6 step 125/375 global 2000 loss 0.7658
+[train] bert_ln_concat_crf epoch 6/20 step 125/375 global 2000/7500 loss 0.7658
+epoch 6 step 135/375 global 2010 loss 0.7678
+[train] bert_ln_concat_crf epoch 6/20 step 135/375 global 2010/7500 loss 0.7678
+epoch 6 step 145/375 global 2020 loss 0.5911
+[train] bert_ln_concat_crf epoch 6/20 step 145/375 global 2020/7500 loss 0.5911
+epoch 6 step 155/375 global 2030 loss 0.5734
+[train] bert_ln_concat_crf epoch 6/20 step 155/375 global 2030/7500 loss 0.5734
+epoch 6 step 165/375 global 2040 loss 0.5245
+[train] bert_ln_concat_crf epoch 6/20 step 165/375 global 2040/7500 loss 0.5245
+epoch 6 step 175/375 global 2050 loss 0.6810
+[train] bert_ln_concat_crf epoch 6/20 step 175/375 global 2050/7500 loss 0.6810
+epoch 6 step 185/375 global 2060 loss 0.6349
+[train] bert_ln_concat_crf epoch 6/20 step 185/375 global 2060/7500 loss 0.6349
+epoch 6 step 195/375 global 2070 loss 0.4866
+[train] bert_ln_concat_crf epoch 6/20 step 195/375 global 2070/7500 loss 0.4866
+[dev] precision=0.8465 recall=0.8017 micro_f1=0.8235 sent_em=0.5813 (436/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8966    0.7647    0.8254       102
+     Location     0.8703    0.8363    0.8530       666
+ Organization     0.7558    0.6190    0.6806       105
+     HeriName     0.8109    0.8508    0.8304       610
+       Person     0.9691    0.8785    0.9216       107
+Craftsmanship     0.8079    0.7430    0.7741       249
+         Time     0.8821    0.8477    0.8645       256
+     Material     0.8372    0.5373    0.6545       134
+
+     micro-f1     0.8465    0.8017    0.8235      2229
+
+[dev] bert_ln_concat_crf P=0.8465 R=0.8017 F1=0.8235 sent_em=0.5813 (436/750)
+[best] bert_ln_concat_crf epoch 6/20 global 2070/7500 dev_f1=0.8235 best_dev_f1=0.8235 *
+Saving model checkpoint to _ablation/checkpoints/seed_789/bert_ln_concat_crf (step=2070)
+epoch 6 step 205/375 global 2080 loss 0.8283
+[train] bert_ln_concat_crf epoch 6/20 step 205/375 global 2080/7500 loss 0.8283
+epoch 6 step 215/375 global 2090 loss 0.4948
+[train] bert_ln_concat_crf epoch 6/20 step 215/375 global 2090/7500 loss 0.4948
+epoch 6 step 225/375 global 2100 loss 0.7467
+[train] bert_ln_concat_crf epoch 6/20 step 225/375 global 2100/7500 loss 0.7467
+epoch 6 step 235/375 global 2110 loss 0.7640
+[train] bert_ln_concat_crf epoch 6/20 step 235/375 global 2110/7500 loss 0.7640
+epoch 6 step 245/375 global 2120 loss 0.6619
+[train] bert_ln_concat_crf epoch 6/20 step 245/375 global 2120/7500 loss 0.6619
+epoch 6 step 255/375 global 2130 loss 0.7835
+[train] bert_ln_concat_crf epoch 6/20 step 255/375 global 2130/7500 loss 0.7835
+epoch 6 step 265/375 global 2140 loss 0.9633
+[train] bert_ln_concat_crf epoch 6/20 step 265/375 global 2140/7500 loss 0.9633
+epoch 6 step 275/375 global 2150 loss 0.6210
+[train] bert_ln_concat_crf epoch 6/20 step 275/375 global 2150/7500 loss 0.6210
+epoch 6 step 285/375 global 2160 loss 0.9022
+[train] bert_ln_concat_crf epoch 6/20 step 285/375 global 2160/7500 loss 0.9022
+[dev] precision=0.8207 recall=0.7945 micro_f1=0.8074 sent_em=0.5573 (418/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9091    0.6863    0.7821       102
+     Location     0.8721    0.8393    0.8554       666
+ Organization     0.6979    0.6381    0.6667       105
+     HeriName     0.7580    0.8525    0.8025       610
+       Person     0.9143    0.8972    0.9057       107
+Craftsmanship     0.7871    0.6386    0.7051       249
+         Time     0.8735    0.8633    0.8684       256
+     Material     0.8061    0.5896    0.6810       134
+
+     micro-f1     0.8207    0.7945    0.8074      2229
+
+[dev] bert_ln_concat_crf P=0.8207 R=0.7945 F1=0.8074 sent_em=0.5573 (418/750)
+[best] bert_ln_concat_crf epoch 6/20 global 2160/7500 dev_f1=0.8074 best_dev_f1=0.8235
+epoch 6 step 295/375 global 2170 loss 0.4293
+[train] bert_ln_concat_crf epoch 6/20 step 295/375 global 2170/7500 loss 0.4293
+epoch 6 step 305/375 global 2180 loss 0.5689
+[train] bert_ln_concat_crf epoch 6/20 step 305/375 global 2180/7500 loss 0.5689
+epoch 6 step 315/375 global 2190 loss 0.7008
+[train] bert_ln_concat_crf epoch 6/20 step 315/375 global 2190/7500 loss 0.7008
+epoch 6 step 325/375 global 2200 loss 1.1496
+[train] bert_ln_concat_crf epoch 6/20 step 325/375 global 2200/7500 loss 1.1496
+epoch 6 step 335/375 global 2210 loss 0.7593
+[train] bert_ln_concat_crf epoch 6/20 step 335/375 global 2210/7500 loss 0.7593
+epoch 6 step 345/375 global 2220 loss 0.6674
+[train] bert_ln_concat_crf epoch 6/20 step 345/375 global 2220/7500 loss 0.6674
+epoch 6 step 355/375 global 2230 loss 0.5084
+[train] bert_ln_concat_crf epoch 6/20 step 355/375 global 2230/7500 loss 0.5084
+epoch 6 step 365/375 global 2240 loss 0.5998
+[train] bert_ln_concat_crf epoch 6/20 step 365/375 global 2240/7500 loss 0.5998
+epoch 6 step 375/375 global 2250 loss 0.5716
+[train] bert_ln_concat_crf epoch 6/20 step 375/375 global 2250/7500 loss 0.5716
+[dev] precision=0.8400 recall=0.8174 micro_f1=0.8286 sent_em=0.6000 (450/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9398    0.7647    0.8432       102
+     Location     0.8667    0.8393    0.8528       666
+ Organization     0.7727    0.6476    0.7047       105
+     HeriName     0.8369    0.8410    0.8389       610
+       Person     0.9515    0.9159    0.9333       107
+Craftsmanship     0.7204    0.8072    0.7614       249
+         Time     0.9000    0.8438    0.8710       256
+     Material     0.7542    0.6642    0.7063       134
+
+     micro-f1     0.8400    0.8174    0.8286      2229
+
+[dev] bert_ln_concat_crf P=0.8400 R=0.8174 F1=0.8286 sent_em=0.6000 (450/750)
+[best] bert_ln_concat_crf epoch 6/20 global 2250/7500 dev_f1=0.8286 best_dev_f1=0.8286 *
+Saving model checkpoint to _ablation/checkpoints/seed_789/bert_ln_concat_crf (step=2250)
+epoch 6 done, best dev f1=0.8286 @step 2250, elapsed 8.8 min
+[epoch] bert_ln_concat_crf epoch 6/20 done best_dev_f1=0.8286 @global 2250 elapsed 8.8 min
+[train] bert_ln_concat_crf epoch 7/20 start (best_dev_f1=0.8286)
+epoch 7 step 10/375 global 2260 loss 0.2879
+[train] bert_ln_concat_crf epoch 7/20 step 10/375 global 2260/7500 loss 0.2879
+epoch 7 step 20/375 global 2270 loss 0.3349
+[train] bert_ln_concat_crf epoch 7/20 step 20/375 global 2270/7500 loss 0.3349
+epoch 7 step 30/375 global 2280 loss 0.4206
+[train] bert_ln_concat_crf epoch 7/20 step 30/375 global 2280/7500 loss 0.4206
+epoch 7 step 40/375 global 2290 loss 0.4090
+[train] bert_ln_concat_crf epoch 7/20 step 40/375 global 2290/7500 loss 0.4090
+epoch 7 step 50/375 global 2300 loss 0.7758
+[train] bert_ln_concat_crf epoch 7/20 step 50/375 global 2300/7500 loss 0.7758
+epoch 7 step 60/375 global 2310 loss 0.2575
+[train] bert_ln_concat_crf epoch 7/20 step 60/375 global 2310/7500 loss 0.2575
+epoch 7 step 70/375 global 2320 loss 0.4212
+[train] bert_ln_concat_crf epoch 7/20 step 70/375 global 2320/7500 loss 0.4212
+epoch 7 step 80/375 global 2330 loss 0.4438
+[train] bert_ln_concat_crf epoch 7/20 step 80/375 global 2330/7500 loss 0.4438
+epoch 7 step 90/375 global 2340 loss 0.3798
+[train] bert_ln_concat_crf epoch 7/20 step 90/375 global 2340/7500 loss 0.3798
+[dev] precision=0.8321 recall=0.8161 micro_f1=0.8240 sent_em=0.5707 (428/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9294    0.7745    0.8449       102
+     Location     0.8558    0.8468    0.8513       666
+ Organization     0.7353    0.7143    0.7246       105
+     HeriName     0.8281    0.8213    0.8247       610
+       Person     0.9151    0.9065    0.9108       107
+Craftsmanship     0.7901    0.8313    0.8102       249
+         Time     0.8209    0.8594    0.8397       256
+     Material     0.7677    0.5672    0.6524       134
+
+     micro-f1     0.8321    0.8161    0.8240      2229
+
+[dev] bert_ln_concat_crf P=0.8321 R=0.8161 F1=0.8240 sent_em=0.5707 (428/750)
+[best] bert_ln_concat_crf epoch 7/20 global 2340/7500 dev_f1=0.8240 best_dev_f1=0.8286
+epoch 7 step 100/375 global 2350 loss 0.5272
+[train] bert_ln_concat_crf epoch 7/20 step 100/375 global 2350/7500 loss 0.5272
+epoch 7 step 110/375 global 2360 loss 1.0403
+[train] bert_ln_concat_crf epoch 7/20 step 110/375 global 2360/7500 loss 1.0403
+epoch 7 step 120/375 global 2370 loss 0.4908
+[train] bert_ln_concat_crf epoch 7/20 step 120/375 global 2370/7500 loss 0.4908
+epoch 7 step 130/375 global 2380 loss 0.4496
+[train] bert_ln_concat_crf epoch 7/20 step 130/375 global 2380/7500 loss 0.4496
+epoch 7 step 140/375 global 2390 loss 0.3170
+[train] bert_ln_concat_crf epoch 7/20 step 140/375 global 2390/7500 loss 0.3170
+epoch 7 step 150/375 global 2400 loss 0.3639
+[train] bert_ln_concat_crf epoch 7/20 step 150/375 global 2400/7500 loss 0.3639
+epoch 7 step 160/375 global 2410 loss 0.5568
+[train] bert_ln_concat_crf epoch 7/20 step 160/375 global 2410/7500 loss 0.5568
+epoch 7 step 170/375 global 2420 loss 0.3345
+[train] bert_ln_concat_crf epoch 7/20 step 170/375 global 2420/7500 loss 0.3345
+epoch 7 step 180/375 global 2430 loss 1.2760
+[train] bert_ln_concat_crf epoch 7/20 step 180/375 global 2430/7500 loss 1.2760
+[dev] precision=0.8122 recall=0.8093 micro_f1=0.8108 sent_em=0.5707 (428/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8721    0.7353    0.7979       102
+     Location     0.8584    0.8468    0.8526       666
+ Organization     0.7059    0.6857    0.6957       105
+     HeriName     0.7663    0.8492    0.8056       610
+       Person     0.9057    0.8972    0.9014       107
+Craftsmanship     0.7879    0.7309    0.7583       249
+         Time     0.8224    0.8320    0.8272       256
+     Material     0.8077    0.6269    0.7059       134
+
+     micro-f1     0.8122    0.8093    0.8108      2229
+
+[dev] bert_ln_concat_crf P=0.8122 R=0.8093 F1=0.8108 sent_em=0.5707 (428/750)
+[best] bert_ln_concat_crf epoch 7/20 global 2430/7500 dev_f1=0.8108 best_dev_f1=0.8286
+epoch 7 step 190/375 global 2440 loss 0.5113
+[train] bert_ln_concat_crf epoch 7/20 step 190/375 global 2440/7500 loss 0.5113
+epoch 7 step 200/375 global 2450 loss 0.5200
+[train] bert_ln_concat_crf epoch 7/20 step 200/375 global 2450/7500 loss 0.5200
+epoch 7 step 210/375 global 2460 loss 0.5932
+[train] bert_ln_concat_crf epoch 7/20 step 210/375 global 2460/7500 loss 0.5932
+epoch 7 step 220/375 global 2470 loss 0.2082
+[train] bert_ln_concat_crf epoch 7/20 step 220/375 global 2470/7500 loss 0.2082
+epoch 7 step 230/375 global 2480 loss 0.3515
+[train] bert_ln_concat_crf epoch 7/20 step 230/375 global 2480/7500 loss 0.3515
+epoch 7 step 240/375 global 2490 loss 0.6184
+[train] bert_ln_concat_crf epoch 7/20 step 240/375 global 2490/7500 loss 0.6184
+epoch 7 step 250/375 global 2500 loss 0.6600
+[train] bert_ln_concat_crf epoch 7/20 step 250/375 global 2500/7500 loss 0.6600
+epoch 7 step 260/375 global 2510 loss 0.4982
+[train] bert_ln_concat_crf epoch 7/20 step 260/375 global 2510/7500 loss 0.4982
+epoch 7 step 270/375 global 2520 loss 0.3832
+[train] bert_ln_concat_crf epoch 7/20 step 270/375 global 2520/7500 loss 0.3832
+[dev] precision=0.8397 recall=0.8179 micro_f1=0.8286 sent_em=0.5933 (445/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9467    0.6961    0.8023       102
+     Location     0.8524    0.8498    0.8511       666
+ Organization     0.7753    0.6571    0.7113       105
+     HeriName     0.8214    0.8443    0.8327       610
+       Person     0.9223    0.8879    0.9048       107
+Craftsmanship     0.8082    0.7952    0.8016       249
+         Time     0.8517    0.8750    0.8632       256
+     Material     0.8095    0.6343    0.7113       134
+
+     micro-f1     0.8397    0.8179    0.8286      2229
+
+[dev] bert_ln_concat_crf P=0.8397 R=0.8179 F1=0.8286 sent_em=0.5933 (445/750)
+[best] bert_ln_concat_crf epoch 7/20 global 2520/7500 dev_f1=0.8286 best_dev_f1=0.8286
+epoch 7 step 280/375 global 2530 loss 0.3574
+[train] bert_ln_concat_crf epoch 7/20 step 280/375 global 2530/7500 loss 0.3574
+epoch 7 step 290/375 global 2540 loss 0.4736
+[train] bert_ln_concat_crf epoch 7/20 step 290/375 global 2540/7500 loss 0.4736
+epoch 7 step 300/375 global 2550 loss 0.5056
+[train] bert_ln_concat_crf epoch 7/20 step 300/375 global 2550/7500 loss 0.5056
+epoch 7 step 310/375 global 2560 loss 0.4862
+[train] bert_ln_concat_crf epoch 7/20 step 310/375 global 2560/7500 loss 0.4862
+epoch 7 step 320/375 global 2570 loss 0.3816
+[train] bert_ln_concat_crf epoch 7/20 step 320/375 global 2570/7500 loss 0.3816
+epoch 7 step 330/375 global 2580 loss 0.4389
+[train] bert_ln_concat_crf epoch 7/20 step 330/375 global 2580/7500 loss 0.4389
+epoch 7 step 340/375 global 2590 loss 0.3773
+[train] bert_ln_concat_crf epoch 7/20 step 340/375 global 2590/7500 loss 0.3773
+epoch 7 step 350/375 global 2600 loss 0.3803
+[train] bert_ln_concat_crf epoch 7/20 step 350/375 global 2600/7500 loss 0.3803
+epoch 7 step 360/375 global 2610 loss 0.5330
+[train] bert_ln_concat_crf epoch 7/20 step 360/375 global 2610/7500 loss 0.5330
+[dev] precision=0.8337 recall=0.8031 micro_f1=0.8181 sent_em=0.5760 (432/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9024    0.7255    0.8043       102
+     Location     0.8628    0.8123    0.8368       666
+ Organization     0.7826    0.6857    0.7310       105
+     HeriName     0.8056    0.8557    0.8299       610
+       Person     0.9485    0.8598    0.9020       107
+Craftsmanship     0.7722    0.8032    0.7874       249
+         Time     0.8391    0.8555    0.8472       256
+     Material     0.8642    0.5224    0.6512       134
+
+     micro-f1     0.8337    0.8031    0.8181      2229
+
+[dev] bert_ln_concat_crf P=0.8337 R=0.8031 F1=0.8181 sent_em=0.5760 (432/750)
+[best] bert_ln_concat_crf epoch 7/20 global 2610/7500 dev_f1=0.8181 best_dev_f1=0.8286
+epoch 7 step 370/375 global 2620 loss 0.4004
+[train] bert_ln_concat_crf epoch 7/20 step 370/375 global 2620/7500 loss 0.4004
+[dev] precision=0.8417 recall=0.8089 micro_f1=0.8250 sent_em=0.5760 (432/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9024    0.7255    0.8043       102
+     Location     0.8393    0.8393    0.8393       666
+ Organization     0.7912    0.6857    0.7347       105
+     HeriName     0.8500    0.8361    0.8430       610
+       Person     0.9300    0.8692    0.8986       107
+Craftsmanship     0.8016    0.7952    0.7984       249
+         Time     0.8302    0.8594    0.8445       256
+     Material     0.8462    0.5746    0.6844       134
+
+     micro-f1     0.8417    0.8089    0.8250      2229
+
+[dev] bert_ln_concat_crf P=0.8417 R=0.8089 F1=0.8250 sent_em=0.5760 (432/750)
+[best] bert_ln_concat_crf epoch 7/20 global 2625/7500 dev_f1=0.8250 best_dev_f1=0.8286
+epoch 7 done, best dev f1=0.8286 @step 2250, elapsed 10.2 min
+[epoch] bert_ln_concat_crf epoch 7/20 done best_dev_f1=0.8286 @global 2250 elapsed 10.2 min
+[train] bert_ln_concat_crf epoch 8/20 start (best_dev_f1=0.8286)
+epoch 8 step 5/375 global 2630 loss 0.2831
+[train] bert_ln_concat_crf epoch 8/20 step 5/375 global 2630/7500 loss 0.2831
+epoch 8 step 15/375 global 2640 loss 0.2304
+[train] bert_ln_concat_crf epoch 8/20 step 15/375 global 2640/7500 loss 0.2304
+epoch 8 step 25/375 global 2650 loss 0.4178
+[train] bert_ln_concat_crf epoch 8/20 step 25/375 global 2650/7500 loss 0.4178
+epoch 8 step 35/375 global 2660 loss 0.3393
+[train] bert_ln_concat_crf epoch 8/20 step 35/375 global 2660/7500 loss 0.3393
+epoch 8 step 45/375 global 2670 loss 0.4129
+[train] bert_ln_concat_crf epoch 8/20 step 45/375 global 2670/7500 loss 0.4129
+epoch 8 step 55/375 global 2680 loss 0.2530
+[train] bert_ln_concat_crf epoch 8/20 step 55/375 global 2680/7500 loss 0.2530
+epoch 8 step 65/375 global 2690 loss 0.1893
+[train] bert_ln_concat_crf epoch 8/20 step 65/375 global 2690/7500 loss 0.1893
+epoch 8 step 75/375 global 2700 loss 0.2077
+[train] bert_ln_concat_crf epoch 8/20 step 75/375 global 2700/7500 loss 0.2077
+[dev] precision=0.8165 recall=0.8143 micro_f1=0.8154 sent_em=0.5720 (429/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8681    0.7745    0.8187       102
+     Location     0.8604    0.8423    0.8513       666
+ Organization     0.8000    0.6857    0.7385       105
+     HeriName     0.7673    0.8541    0.8084       610
+       Person     0.9314    0.8879    0.9091       107
+Craftsmanship     0.7743    0.7992    0.7866       249
+         Time     0.8327    0.8555    0.8439       256
+     Material     0.7753    0.5149    0.6188       134
+
+     micro-f1     0.8165    0.8143    0.8154      2229
+
+[dev] bert_ln_concat_crf P=0.8165 R=0.8143 F1=0.8154 sent_em=0.5720 (429/750)
+[best] bert_ln_concat_crf epoch 8/20 global 2700/7500 dev_f1=0.8154 best_dev_f1=0.8286
+epoch 8 step 85/375 global 2710 loss 0.1297
+[train] bert_ln_concat_crf epoch 8/20 step 85/375 global 2710/7500 loss 0.1297
+epoch 8 step 95/375 global 2720 loss 0.4049
+[train] bert_ln_concat_crf epoch 8/20 step 95/375 global 2720/7500 loss 0.4049
+epoch 8 step 105/375 global 2730 loss 0.1192
+[train] bert_ln_concat_crf epoch 8/20 step 105/375 global 2730/7500 loss 0.1192
+epoch 8 step 115/375 global 2740 loss 0.9252
+[train] bert_ln_concat_crf epoch 8/20 step 115/375 global 2740/7500 loss 0.9252
+epoch 8 step 125/375 global 2750 loss 0.2931
+[train] bert_ln_concat_crf epoch 8/20 step 125/375 global 2750/7500 loss 0.2931
+epoch 8 step 135/375 global 2760 loss 0.3732
+[train] bert_ln_concat_crf epoch 8/20 step 135/375 global 2760/7500 loss 0.3732
+epoch 8 step 145/375 global 2770 loss 0.3442
+[train] bert_ln_concat_crf epoch 8/20 step 145/375 global 2770/7500 loss 0.3442
+epoch 8 step 155/375 global 2780 loss 0.2314
+[train] bert_ln_concat_crf epoch 8/20 step 155/375 global 2780/7500 loss 0.2314
+epoch 8 step 165/375 global 2790 loss 0.3243
+[train] bert_ln_concat_crf epoch 8/20 step 165/375 global 2790/7500 loss 0.3243
+[dev] precision=0.8308 recall=0.8062 micro_f1=0.8183 sent_em=0.5800 (435/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9176    0.7647    0.8342       102
+     Location     0.8736    0.8093    0.8402       666
+ Organization     0.7172    0.6762    0.6961       105
+     HeriName     0.8358    0.8344    0.8351       610
+       Person     0.9320    0.8972    0.9143       107
+Craftsmanship     0.7168    0.8032    0.7576       249
+         Time     0.8488    0.8555    0.8521       256
+     Material     0.7522    0.6343    0.6883       134
+
+     micro-f1     0.8308    0.8062    0.8183      2229
+
+[dev] bert_ln_concat_crf P=0.8308 R=0.8062 F1=0.8183 sent_em=0.5800 (435/750)
+[best] bert_ln_concat_crf epoch 8/20 global 2790/7500 dev_f1=0.8183 best_dev_f1=0.8286
+epoch 8 step 175/375 global 2800 loss 0.2277
+[train] bert_ln_concat_crf epoch 8/20 step 175/375 global 2800/7500 loss 0.2277
+epoch 8 step 185/375 global 2810 loss 0.2851
+[train] bert_ln_concat_crf epoch 8/20 step 185/375 global 2810/7500 loss 0.2851
+epoch 8 step 195/375 global 2820 loss 0.1044
+[train] bert_ln_concat_crf epoch 8/20 step 195/375 global 2820/7500 loss 0.1044
+epoch 8 step 205/375 global 2830 loss 0.2910
+[train] bert_ln_concat_crf epoch 8/20 step 205/375 global 2830/7500 loss 0.2910
+epoch 8 step 215/375 global 2840 loss 0.3989
+[train] bert_ln_concat_crf epoch 8/20 step 215/375 global 2840/7500 loss 0.3989
+epoch 8 step 225/375 global 2850 loss 0.3314
+[train] bert_ln_concat_crf epoch 8/20 step 225/375 global 2850/7500 loss 0.3314
+epoch 8 step 235/375 global 2860 loss 0.5037
+[train] bert_ln_concat_crf epoch 8/20 step 235/375 global 2860/7500 loss 0.5037
+epoch 8 step 245/375 global 2870 loss 0.3732
+[train] bert_ln_concat_crf epoch 8/20 step 245/375 global 2870/7500 loss 0.3732
+epoch 8 step 255/375 global 2880 loss 0.2710
+[train] bert_ln_concat_crf epoch 8/20 step 255/375 global 2880/7500 loss 0.2710
+[dev] precision=0.8234 recall=0.8093 micro_f1=0.8163 sent_em=0.5573 (418/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8696    0.7843    0.8247       102
+     Location     0.8554    0.8258    0.8403       666
+ Organization     0.7128    0.6381    0.6734       105
+     HeriName     0.8273    0.8246    0.8259       610
+       Person     0.8879    0.8879    0.8879       107
+Craftsmanship     0.7518    0.8273    0.7878       249
+         Time     0.8321    0.8516    0.8417       256
+     Material     0.7658    0.6343    0.6939       134
+
+     micro-f1     0.8234    0.8093    0.8163      2229
+
+[dev] bert_ln_concat_crf P=0.8234 R=0.8093 F1=0.8163 sent_em=0.5573 (418/750)
+[best] bert_ln_concat_crf epoch 8/20 global 2880/7500 dev_f1=0.8163 best_dev_f1=0.8286
+epoch 8 step 265/375 global 2890 loss 0.2645
+[train] bert_ln_concat_crf epoch 8/20 step 265/375 global 2890/7500 loss 0.2645
+epoch 8 step 275/375 global 2900 loss 0.6059
+[train] bert_ln_concat_crf epoch 8/20 step 275/375 global 2900/7500 loss 0.6059
+epoch 8 step 285/375 global 2910 loss 0.4279
+[train] bert_ln_concat_crf epoch 8/20 step 285/375 global 2910/7500 loss 0.4279
+epoch 8 step 295/375 global 2920 loss 0.4448
+[train] bert_ln_concat_crf epoch 8/20 step 295/375 global 2920/7500 loss 0.4448
+epoch 8 step 305/375 global 2930 loss 0.4501
+[train] bert_ln_concat_crf epoch 8/20 step 305/375 global 2930/7500 loss 0.4501
+epoch 8 step 315/375 global 2940 loss 0.3372
+[train] bert_ln_concat_crf epoch 8/20 step 315/375 global 2940/7500 loss 0.3372
+epoch 8 step 325/375 global 2950 loss 0.3494
+[train] bert_ln_concat_crf epoch 8/20 step 325/375 global 2950/7500 loss 0.3494
+epoch 8 step 335/375 global 2960 loss 0.3113
+[train] bert_ln_concat_crf epoch 8/20 step 335/375 global 2960/7500 loss 0.3113
+epoch 8 step 345/375 global 2970 loss 0.6688
+[train] bert_ln_concat_crf epoch 8/20 step 345/375 global 2970/7500 loss 0.6688
+[dev] precision=0.8267 recall=0.8152 micro_f1=0.8209 sent_em=0.5733 (430/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9059    0.7549    0.8235       102
+     Location     0.8643    0.8604    0.8623       666
+ Organization     0.6857    0.6857    0.6857       105
+     HeriName     0.8105    0.8344    0.8223       610
+       Person     0.9200    0.8598    0.8889       107
+Craftsmanship     0.7791    0.8072    0.7929       249
+         Time     0.8238    0.8398    0.8317       256
+     Material     0.7959    0.5821    0.6724       134
+
+     micro-f1     0.8267    0.8152    0.8209      2229
+
+[dev] bert_ln_concat_crf P=0.8267 R=0.8152 F1=0.8209 sent_em=0.5733 (430/750)
+[best] bert_ln_concat_crf epoch 8/20 global 2970/7500 dev_f1=0.8209 best_dev_f1=0.8286
+epoch 8 step 355/375 global 2980 loss 0.3619
+[train] bert_ln_concat_crf epoch 8/20 step 355/375 global 2980/7500 loss 0.3619
+epoch 8 step 365/375 global 2990 loss 0.3682
+[train] bert_ln_concat_crf epoch 8/20 step 365/375 global 2990/7500 loss 0.3682
+epoch 8 step 375/375 global 3000 loss 0.3100
+[train] bert_ln_concat_crf epoch 8/20 step 375/375 global 3000/7500 loss 0.3100
+[dev] precision=0.8211 recall=0.8111 micro_f1=0.8161 sent_em=0.5640 (423/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9250    0.7255    0.8132       102
+     Location     0.8621    0.8258    0.8436       666
+ Organization     0.7238    0.7238    0.7238       105
+     HeriName     0.7899    0.8443    0.8162       610
+       Person     0.9485    0.8598    0.9020       107
+Craftsmanship     0.7519    0.8032    0.7767       249
+         Time     0.8264    0.8555    0.8407       256
+     Material     0.8283    0.6119    0.7039       134
+
+     micro-f1     0.8211    0.8111    0.8161      2229
+
+[dev] bert_ln_concat_crf P=0.8211 R=0.8111 F1=0.8161 sent_em=0.5640 (423/750)
+[best] bert_ln_concat_crf epoch 8/20 global 3000/7500 dev_f1=0.8161 best_dev_f1=0.8286
+epoch 8 done, best dev f1=0.8286 @step 2250, elapsed 11.7 min
+[epoch] bert_ln_concat_crf epoch 8/20 done best_dev_f1=0.8286 @global 2250 elapsed 11.7 min
+[train] bert_ln_concat_crf epoch 9/20 start (best_dev_f1=0.8286)
+epoch 9 step 10/375 global 3010 loss 0.2373
+[train] bert_ln_concat_crf epoch 9/20 step 10/375 global 3010/7500 loss 0.2373
+epoch 9 step 20/375 global 3020 loss 0.2843
+[train] bert_ln_concat_crf epoch 9/20 step 20/375 global 3020/7500 loss 0.2843
+epoch 9 step 30/375 global 3030 loss 0.2211
+[train] bert_ln_concat_crf epoch 9/20 step 30/375 global 3030/7500 loss 0.2211
+epoch 9 step 40/375 global 3040 loss 0.2564
+[train] bert_ln_concat_crf epoch 9/20 step 40/375 global 3040/7500 loss 0.2564
+epoch 9 step 50/375 global 3050 loss 0.2087
+[train] bert_ln_concat_crf epoch 9/20 step 50/375 global 3050/7500 loss 0.2087
+epoch 9 step 60/375 global 3060 loss 0.4400
+[train] bert_ln_concat_crf epoch 9/20 step 60/375 global 3060/7500 loss 0.4400
+[dev] precision=0.8344 recall=0.7891 micro_f1=0.8112 sent_em=0.5720 (429/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8316    0.7745    0.8020       102
+     Location     0.8687    0.8243    0.8459       666
+ Organization     0.7303    0.6190    0.6701       105
+     HeriName     0.8176    0.8230    0.8203       610
+       Person     0.9109    0.8598    0.8846       107
+Craftsmanship     0.7924    0.7510    0.7711       249
+         Time     0.8411    0.8477    0.8444       256
+     Material     0.8193    0.5075    0.6267       134
+
+     micro-f1     0.8344    0.7891    0.8112      2229
+
+[dev] bert_ln_concat_crf P=0.8344 R=0.7891 F1=0.8112 sent_em=0.5720 (429/750)
+[best] bert_ln_concat_crf epoch 9/20 global 3060/7500 dev_f1=0.8112 best_dev_f1=0.8286
+epoch 9 step 70/375 global 3070 loss 0.6224
+[train] bert_ln_concat_crf epoch 9/20 step 70/375 global 3070/7500 loss 0.6224
+epoch 9 step 80/375 global 3080 loss 0.1809
+[train] bert_ln_concat_crf epoch 9/20 step 80/375 global 3080/7500 loss 0.1809
+epoch 9 step 90/375 global 3090 loss 0.3119
+[train] bert_ln_concat_crf epoch 9/20 step 90/375 global 3090/7500 loss 0.3119
+epoch 9 step 100/375 global 3100 loss 0.1296
+[train] bert_ln_concat_crf epoch 9/20 step 100/375 global 3100/7500 loss 0.1296
+epoch 9 step 110/375 global 3110 loss 0.2349
+[train] bert_ln_concat_crf epoch 9/20 step 110/375 global 3110/7500 loss 0.2349
+epoch 9 step 120/375 global 3120 loss 0.2385
+[train] bert_ln_concat_crf epoch 9/20 step 120/375 global 3120/7500 loss 0.2385
+epoch 9 step 130/375 global 3130 loss 0.1631
+[train] bert_ln_concat_crf epoch 9/20 step 130/375 global 3130/7500 loss 0.1631
+epoch 9 step 140/375 global 3140 loss 0.1331
+[train] bert_ln_concat_crf epoch 9/20 step 140/375 global 3140/7500 loss 0.1331
+epoch 9 step 150/375 global 3150 loss 0.1175
+[train] bert_ln_concat_crf epoch 9/20 step 150/375 global 3150/7500 loss 0.1175
+[dev] precision=0.8304 recall=0.8125 micro_f1=0.8213 sent_em=0.5680 (426/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8817    0.8039    0.8410       102
+     Location     0.8589    0.8589    0.8589       666
+ Organization     0.7750    0.5905    0.6703       105
+     HeriName     0.7953    0.8410    0.8175       610
+       Person     0.9583    0.8598    0.9064       107
+Craftsmanship     0.7944    0.7912    0.7928       249
+         Time     0.8520    0.8320    0.8419       256
+     Material     0.7767    0.5970    0.6751       134
+
+     micro-f1     0.8304    0.8125    0.8213      2229
+
+[dev] bert_ln_concat_crf P=0.8304 R=0.8125 F1=0.8213 sent_em=0.5680 (426/750)
+[best] bert_ln_concat_crf epoch 9/20 global 3150/7500 dev_f1=0.8213 best_dev_f1=0.8286
+epoch 9 step 160/375 global 3160 loss 0.1647
+[train] bert_ln_concat_crf epoch 9/20 step 160/375 global 3160/7500 loss 0.1647
+epoch 9 step 170/375 global 3170 loss 0.1510
+[train] bert_ln_concat_crf epoch 9/20 step 170/375 global 3170/7500 loss 0.1510
+epoch 9 step 180/375 global 3180 loss 0.2827
+[train] bert_ln_concat_crf epoch 9/20 step 180/375 global 3180/7500 loss 0.2827
+epoch 9 step 190/375 global 3190 loss 0.5571
+[train] bert_ln_concat_crf epoch 9/20 step 190/375 global 3190/7500 loss 0.5571
+epoch 9 step 200/375 global 3200 loss 0.2079
+[train] bert_ln_concat_crf epoch 9/20 step 200/375 global 3200/7500 loss 0.2079
+epoch 9 step 210/375 global 3210 loss 0.1973
+[train] bert_ln_concat_crf epoch 9/20 step 210/375 global 3210/7500 loss 0.1973
+epoch 9 step 220/375 global 3220 loss 0.4151
+[train] bert_ln_concat_crf epoch 9/20 step 220/375 global 3220/7500 loss 0.4151
+epoch 9 step 230/375 global 3230 loss 0.1420
+[train] bert_ln_concat_crf epoch 9/20 step 230/375 global 3230/7500 loss 0.1420
+epoch 9 step 240/375 global 3240 loss 0.3680
+[train] bert_ln_concat_crf epoch 9/20 step 240/375 global 3240/7500 loss 0.3680
+[dev] precision=0.8309 recall=0.8071 micro_f1=0.8188 sent_em=0.5747 (431/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8617    0.7941    0.8265       102
+     Location     0.8638    0.8288    0.8460       666
+ Organization     0.7667    0.6571    0.7077       105
+     HeriName     0.8089    0.8328    0.8207       610
+       Person     0.9400    0.8785    0.9082       107
+Craftsmanship     0.7761    0.8072    0.7913       249
+         Time     0.8444    0.8477    0.8460       256
+     Material     0.7857    0.5746    0.6638       134
+
+     micro-f1     0.8309    0.8071    0.8188      2229
+
+[dev] bert_ln_concat_crf P=0.8309 R=0.8071 F1=0.8188 sent_em=0.5747 (431/750)
+[best] bert_ln_concat_crf epoch 9/20 global 3240/7500 dev_f1=0.8188 best_dev_f1=0.8286
+epoch 9 step 250/375 global 3250 loss 0.4901
+[train] bert_ln_concat_crf epoch 9/20 step 250/375 global 3250/7500 loss 0.4901
+epoch 9 step 260/375 global 3260 loss 0.1333
+[train] bert_ln_concat_crf epoch 9/20 step 260/375 global 3260/7500 loss 0.1333
+epoch 9 step 270/375 global 3270 loss 0.3434
+[train] bert_ln_concat_crf epoch 9/20 step 270/375 global 3270/7500 loss 0.3434
+epoch 9 step 280/375 global 3280 loss 0.2868
+[train] bert_ln_concat_crf epoch 9/20 step 280/375 global 3280/7500 loss 0.2868
+epoch 9 step 290/375 global 3290 loss 0.5256
+[train] bert_ln_concat_crf epoch 9/20 step 290/375 global 3290/7500 loss 0.5256
+epoch 9 step 300/375 global 3300 loss 0.2116
+[train] bert_ln_concat_crf epoch 9/20 step 300/375 global 3300/7500 loss 0.2116
+epoch 9 step 310/375 global 3310 loss 0.2230
+[train] bert_ln_concat_crf epoch 9/20 step 310/375 global 3310/7500 loss 0.2230
+epoch 9 step 320/375 global 3320 loss 0.3801
+[train] bert_ln_concat_crf epoch 9/20 step 320/375 global 3320/7500 loss 0.3801
+epoch 9 step 330/375 global 3330 loss 0.2487
+[train] bert_ln_concat_crf epoch 9/20 step 330/375 global 3330/7500 loss 0.2487
+[dev] precision=0.8310 recall=0.8161 micro_f1=0.8234 sent_em=0.5880 (441/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9250    0.7255    0.8132       102
+     Location     0.8565    0.8423    0.8494       666
+ Organization     0.7527    0.6667    0.7071       105
+     HeriName     0.8374    0.8361    0.8368       610
+       Person     0.9314    0.8879    0.9091       107
+Craftsmanship     0.7463    0.8153    0.7793       249
+         Time     0.8494    0.8594    0.8544       256
+     Material     0.7227    0.6418    0.6798       134
+
+     micro-f1     0.8310    0.8161    0.8234      2229
+
+[dev] bert_ln_concat_crf P=0.8310 R=0.8161 F1=0.8234 sent_em=0.5880 (441/750)
+[best] bert_ln_concat_crf epoch 9/20 global 3330/7500 dev_f1=0.8234 best_dev_f1=0.8286
+epoch 9 step 340/375 global 3340 loss 0.1205
+[train] bert_ln_concat_crf epoch 9/20 step 340/375 global 3340/7500 loss 0.1205
+epoch 9 step 350/375 global 3350 loss 0.1535
+[train] bert_ln_concat_crf epoch 9/20 step 350/375 global 3350/7500 loss 0.1535
+epoch 9 step 360/375 global 3360 loss 0.1946
+[train] bert_ln_concat_crf epoch 9/20 step 360/375 global 3360/7500 loss 0.1946
+epoch 9 step 370/375 global 3370 loss 0.1882
+[train] bert_ln_concat_crf epoch 9/20 step 370/375 global 3370/7500 loss 0.1882
+[dev] precision=0.8339 recall=0.8152 micro_f1=0.8244 sent_em=0.5867 (440/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8876    0.7745    0.8272       102
+     Location     0.8638    0.8378    0.8506       666
+ Organization     0.7609    0.6667    0.7107       105
+     HeriName     0.8066    0.8410    0.8234       610
+       Person     0.9412    0.8972    0.9187       107
+Craftsmanship     0.7984    0.8112    0.8048       249
+         Time     0.8494    0.8594    0.8544       256
+     Material     0.7745    0.5896    0.6695       134
+
+     micro-f1     0.8339    0.8152    0.8244      2229
+
+[dev] bert_ln_concat_crf P=0.8339 R=0.8152 F1=0.8244 sent_em=0.5867 (440/750)
+[best] bert_ln_concat_crf epoch 9/20 global 3375/7500 dev_f1=0.8244 best_dev_f1=0.8286
+epoch 9 done, best dev f1=0.8286 @step 2250, elapsed 13.1 min
+[epoch] bert_ln_concat_crf epoch 9/20 done best_dev_f1=0.8286 @global 2250 elapsed 13.1 min
+[train] bert_ln_concat_crf epoch 10/20 start (best_dev_f1=0.8286)
+epoch 10 step 5/375 global 3380 loss 0.0398
+[train] bert_ln_concat_crf epoch 10/20 step 5/375 global 3380/7500 loss 0.0398
+epoch 10 step 15/375 global 3390 loss 0.0927
+[train] bert_ln_concat_crf epoch 10/20 step 15/375 global 3390/7500 loss 0.0927
+epoch 10 step 25/375 global 3400 loss 0.2084
+[train] bert_ln_concat_crf epoch 10/20 step 25/375 global 3400/7500 loss 0.2084
+epoch 10 step 35/375 global 3410 loss 0.0474
+[train] bert_ln_concat_crf epoch 10/20 step 35/375 global 3410/7500 loss 0.0474
+epoch 10 step 45/375 global 3420 loss 0.1748
+[train] bert_ln_concat_crf epoch 10/20 step 45/375 global 3420/7500 loss 0.1748
+[dev] precision=0.8448 recall=0.8084 micro_f1=0.8262 sent_em=0.5840 (438/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8791    0.7843    0.8290       102
+     Location     0.8665    0.8378    0.8519       666
+ Organization     0.7041    0.6571    0.6798       105
+     HeriName     0.8520    0.8115    0.8312       610
+       Person     0.9320    0.8972    0.9143       107
+Craftsmanship     0.7913    0.8072    0.7992       249
+         Time     0.8333    0.8789    0.8555       256
+     Material     0.8478    0.5821    0.6903       134
+
+     micro-f1     0.8448    0.8084    0.8262      2229
+
+[dev] bert_ln_concat_crf P=0.8448 R=0.8084 F1=0.8262 sent_em=0.5840 (438/750)
+[best] bert_ln_concat_crf epoch 10/20 global 3420/7500 dev_f1=0.8262 best_dev_f1=0.8286
+epoch 10 step 55/375 global 3430 loss 0.1717
+[train] bert_ln_concat_crf epoch 10/20 step 55/375 global 3430/7500 loss 0.1717
+epoch 10 step 65/375 global 3440 loss 0.0869
+[train] bert_ln_concat_crf epoch 10/20 step 65/375 global 3440/7500 loss 0.0869
+epoch 10 step 75/375 global 3450 loss 0.1393
+[train] bert_ln_concat_crf epoch 10/20 step 75/375 global 3450/7500 loss 0.1393
+epoch 10 step 85/375 global 3460 loss 0.1300
+[train] bert_ln_concat_crf epoch 10/20 step 85/375 global 3460/7500 loss 0.1300
+epoch 10 step 95/375 global 3470 loss 0.1544
+[train] bert_ln_concat_crf epoch 10/20 step 95/375 global 3470/7500 loss 0.1544
+epoch 10 step 105/375 global 3480 loss 0.2536
+[train] bert_ln_concat_crf epoch 10/20 step 105/375 global 3480/7500 loss 0.2536
+epoch 10 step 115/375 global 3490 loss 0.1640
+[train] bert_ln_concat_crf epoch 10/20 step 115/375 global 3490/7500 loss 0.1640
+epoch 10 step 125/375 global 3500 loss 0.2039
+[train] bert_ln_concat_crf epoch 10/20 step 125/375 global 3500/7500 loss 0.2039
+epoch 10 step 135/375 global 3510 loss 0.2256
+[train] bert_ln_concat_crf epoch 10/20 step 135/375 global 3510/7500 loss 0.2256
+[dev] precision=0.8289 recall=0.8152 micro_f1=0.8220 sent_em=0.5787 (434/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9070    0.7647    0.8298       102
+     Location     0.8447    0.8333    0.8390       666
+ Organization     0.7979    0.7143    0.7538       105
+     HeriName     0.7945    0.8492    0.8209       610
+       Person     0.9510    0.9065    0.9282       107
+Craftsmanship     0.7938    0.8193    0.8063       249
+         Time     0.8631    0.8125    0.8370       256
+     Material     0.7961    0.6119    0.6920       134
+
+     micro-f1     0.8289    0.8152    0.8220      2229
+
+[dev] bert_ln_concat_crf P=0.8289 R=0.8152 F1=0.8220 sent_em=0.5787 (434/750)
+[best] bert_ln_concat_crf epoch 10/20 global 3510/7500 dev_f1=0.8220 best_dev_f1=0.8286
+epoch 10 step 145/375 global 3520 loss 0.1525
+[train] bert_ln_concat_crf epoch 10/20 step 145/375 global 3520/7500 loss 0.1525
+epoch 10 step 155/375 global 3530 loss 0.1728
+[train] bert_ln_concat_crf epoch 10/20 step 155/375 global 3530/7500 loss 0.1728
+epoch 10 step 165/375 global 3540 loss 0.1864
+[train] bert_ln_concat_crf epoch 10/20 step 165/375 global 3540/7500 loss 0.1864
+epoch 10 step 175/375 global 3550 loss 0.2997
+[train] bert_ln_concat_crf epoch 10/20 step 175/375 global 3550/7500 loss 0.2997
+epoch 10 step 185/375 global 3560 loss 0.2578
+[train] bert_ln_concat_crf epoch 10/20 step 185/375 global 3560/7500 loss 0.2578
+epoch 10 step 195/375 global 3570 loss 0.1639
+[train] bert_ln_concat_crf epoch 10/20 step 195/375 global 3570/7500 loss 0.1639
+epoch 10 step 205/375 global 3580 loss 0.2817
+[train] bert_ln_concat_crf epoch 10/20 step 205/375 global 3580/7500 loss 0.2817
+epoch 10 step 215/375 global 3590 loss 0.1947
+[train] bert_ln_concat_crf epoch 10/20 step 215/375 global 3590/7500 loss 0.1947
+epoch 10 step 225/375 global 3600 loss 0.0894
+[train] bert_ln_concat_crf epoch 10/20 step 225/375 global 3600/7500 loss 0.0894
+[dev] precision=0.8365 recall=0.8102 micro_f1=0.8232 sent_em=0.5707 (428/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8608    0.6667    0.7514       102
+     Location     0.8669    0.8213    0.8435       666
+ Organization     0.7590    0.6000    0.6702       105
+     HeriName     0.8304    0.8508    0.8405       610
+       Person     0.9510    0.9065    0.9282       107
+Craftsmanship     0.7899    0.8153    0.8024       249
+         Time     0.8364    0.8789    0.8571       256
+     Material     0.7434    0.6269    0.6802       134
+
+     micro-f1     0.8365    0.8102    0.8232      2229
+
+[dev] bert_ln_concat_crf P=0.8365 R=0.8102 F1=0.8232 sent_em=0.5707 (428/750)
+[best] bert_ln_concat_crf epoch 10/20 global 3600/7500 dev_f1=0.8232 best_dev_f1=0.8286
+epoch 10 step 235/375 global 3610 loss 0.1408
+[train] bert_ln_concat_crf epoch 10/20 step 235/375 global 3610/7500 loss 0.1408
+epoch 10 step 245/375 global 3620 loss 0.1974
+[train] bert_ln_concat_crf epoch 10/20 step 245/375 global 3620/7500 loss 0.1974
+epoch 10 step 255/375 global 3630 loss 0.2673
+[train] bert_ln_concat_crf epoch 10/20 step 255/375 global 3630/7500 loss 0.2673
+epoch 10 step 265/375 global 3640 loss 0.1255
+[train] bert_ln_concat_crf epoch 10/20 step 265/375 global 3640/7500 loss 0.1255
+epoch 10 step 275/375 global 3650 loss 0.2587
+[train] bert_ln_concat_crf epoch 10/20 step 275/375 global 3650/7500 loss 0.2587
+epoch 10 step 285/375 global 3660 loss 0.1050
+[train] bert_ln_concat_crf epoch 10/20 step 285/375 global 3660/7500 loss 0.1050
+epoch 10 step 295/375 global 3670 loss 0.1585
+[train] bert_ln_concat_crf epoch 10/20 step 295/375 global 3670/7500 loss 0.1585
+epoch 10 step 305/375 global 3680 loss 0.0585
+[train] bert_ln_concat_crf epoch 10/20 step 305/375 global 3680/7500 loss 0.0585
+epoch 10 step 315/375 global 3690 loss 0.1761
+[train] bert_ln_concat_crf epoch 10/20 step 315/375 global 3690/7500 loss 0.1761
+[dev] precision=0.8280 recall=0.8120 micro_f1=0.8199 sent_em=0.5720 (429/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8824    0.7353    0.8021       102
+     Location     0.8698    0.8228    0.8457       666
+ Organization     0.7300    0.6952    0.7122       105
+     HeriName     0.7975    0.8393    0.8179       610
+       Person     0.9412    0.8972    0.9187       107
+Craftsmanship     0.7799    0.8112    0.7953       249
+         Time     0.8290    0.8711    0.8495       256
+     Material     0.8182    0.6045    0.6953       134
+
+     micro-f1     0.8280    0.8120    0.8199      2229
+
+[dev] bert_ln_concat_crf P=0.8280 R=0.8120 F1=0.8199 sent_em=0.5720 (429/750)
+[best] bert_ln_concat_crf epoch 10/20 global 3690/7500 dev_f1=0.8199 best_dev_f1=0.8286
+epoch 10 step 325/375 global 3700 loss 0.2663
+[train] bert_ln_concat_crf epoch 10/20 step 325/375 global 3700/7500 loss 0.2663
+epoch 10 step 335/375 global 3710 loss 0.1776
+[train] bert_ln_concat_crf epoch 10/20 step 335/375 global 3710/7500 loss 0.1776
+epoch 10 step 345/375 global 3720 loss 0.1489
+[train] bert_ln_concat_crf epoch 10/20 step 345/375 global 3720/7500 loss 0.1489
+epoch 10 step 355/375 global 3730 loss 0.2419
+[train] bert_ln_concat_crf epoch 10/20 step 355/375 global 3730/7500 loss 0.2419
+epoch 10 step 365/375 global 3740 loss 0.1178
+[train] bert_ln_concat_crf epoch 10/20 step 365/375 global 3740/7500 loss 0.1178
+epoch 10 step 375/375 global 3750 loss 0.1702
+[train] bert_ln_concat_crf epoch 10/20 step 375/375 global 3750/7500 loss 0.1702
+[dev] precision=0.8174 recall=0.8192 micro_f1=0.8183 sent_em=0.5787 (434/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8941    0.7451    0.8128       102
+     Location     0.8594    0.8348    0.8469       666
+ Organization     0.7582    0.6571    0.7041       105
+     HeriName     0.8264    0.8426    0.8344       610
+       Person     0.9320    0.8972    0.9143       107
+Craftsmanship     0.6936    0.8273    0.7546       249
+         Time     0.8365    0.8594    0.8478       256
+     Material     0.7063    0.6642    0.6846       134
+
+     micro-f1     0.8174    0.8192    0.8183      2229
+
+[dev] bert_ln_concat_crf P=0.8174 R=0.8192 F1=0.8183 sent_em=0.5787 (434/750)
+[best] bert_ln_concat_crf epoch 10/20 global 3750/7500 dev_f1=0.8183 best_dev_f1=0.8286
+epoch 10 done, best dev f1=0.8286 @step 2250, elapsed 14.6 min
+[epoch] bert_ln_concat_crf epoch 10/20 done best_dev_f1=0.8286 @global 2250 elapsed 14.6 min
+[train] bert_ln_concat_crf epoch 11/20 start (best_dev_f1=0.8286)
+epoch 11 step 10/375 global 3760 loss 0.1244
+[train] bert_ln_concat_crf epoch 11/20 step 10/375 global 3760/7500 loss 0.1244
+epoch 11 step 20/375 global 3770 loss 0.1312
+[train] bert_ln_concat_crf epoch 11/20 step 20/375 global 3770/7500 loss 0.1312
+epoch 11 step 30/375 global 3780 loss 0.1707
+[train] bert_ln_concat_crf epoch 11/20 step 30/375 global 3780/7500 loss 0.1707
+[dev] precision=0.8144 recall=0.8210 micro_f1=0.8177 sent_em=0.5733 (430/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8977    0.7745    0.8316       102
+     Location     0.8647    0.8348    0.8495       666
+ Organization     0.7553    0.6762    0.7136       105
+     HeriName     0.8043    0.8492    0.8262       610
+       Person     0.9223    0.8879    0.9048       107
+Craftsmanship     0.6983    0.8273    0.7574       249
+         Time     0.8321    0.8711    0.8511       256
+     Material     0.7321    0.6119    0.6667       134
+
+     micro-f1     0.8144    0.8210    0.8177      2229
+
+[dev] bert_ln_concat_crf P=0.8144 R=0.8210 F1=0.8177 sent_em=0.5733 (430/750)
+[best] bert_ln_concat_crf epoch 11/20 global 3780/7500 dev_f1=0.8177 best_dev_f1=0.8286
+epoch 11 step 40/375 global 3790 loss 0.2234
+[train] bert_ln_concat_crf epoch 11/20 step 40/375 global 3790/7500 loss 0.2234
+epoch 11 step 50/375 global 3800 loss 0.2485
+[train] bert_ln_concat_crf epoch 11/20 step 50/375 global 3800/7500 loss 0.2485
+epoch 11 step 60/375 global 3810 loss 0.1254
+[train] bert_ln_concat_crf epoch 11/20 step 60/375 global 3810/7500 loss 0.1254
+epoch 11 step 70/375 global 3820 loss 0.0805
+[train] bert_ln_concat_crf epoch 11/20 step 70/375 global 3820/7500 loss 0.0805
+epoch 11 step 80/375 global 3830 loss 0.0766
+[train] bert_ln_concat_crf epoch 11/20 step 80/375 global 3830/7500 loss 0.0766
+epoch 11 step 90/375 global 3840 loss 0.1023
+[train] bert_ln_concat_crf epoch 11/20 step 90/375 global 3840/7500 loss 0.1023
+epoch 11 step 100/375 global 3850 loss 0.1702
+[train] bert_ln_concat_crf epoch 11/20 step 100/375 global 3850/7500 loss 0.1702
+epoch 11 step 110/375 global 3860 loss 0.2397
+[train] bert_ln_concat_crf epoch 11/20 step 110/375 global 3860/7500 loss 0.2397
+epoch 11 step 120/375 global 3870 loss 0.2830
+[train] bert_ln_concat_crf epoch 11/20 step 120/375 global 3870/7500 loss 0.2830
+[dev] precision=0.8178 recall=0.8156 micro_f1=0.8167 sent_em=0.5733 (430/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8602    0.7843    0.8205       102
+     Location     0.8407    0.8243    0.8324       666
+ Organization     0.7955    0.6667    0.7254       105
+     HeriName     0.7828    0.8508    0.8154       610
+       Person     0.9231    0.8972    0.9100       107
+Craftsmanship     0.8220    0.7791    0.8000       249
+         Time     0.8415    0.8711    0.8560       256
+     Material     0.7190    0.6493    0.6824       134
+
+     micro-f1     0.8178    0.8156    0.8167      2229
+
+[dev] bert_ln_concat_crf P=0.8178 R=0.8156 F1=0.8167 sent_em=0.5733 (430/750)
+[best] bert_ln_concat_crf epoch 11/20 global 3870/7500 dev_f1=0.8167 best_dev_f1=0.8286
+epoch 11 step 130/375 global 3880 loss 0.1682
+[train] bert_ln_concat_crf epoch 11/20 step 130/375 global 3880/7500 loss 0.1682
+epoch 11 step 140/375 global 3890 loss 0.0636
+[train] bert_ln_concat_crf epoch 11/20 step 140/375 global 3890/7500 loss 0.0636
+epoch 11 step 150/375 global 3900 loss 0.0954
+[train] bert_ln_concat_crf epoch 11/20 step 150/375 global 3900/7500 loss 0.0954
+epoch 11 step 160/375 global 3910 loss 0.2310
+[train] bert_ln_concat_crf epoch 11/20 step 160/375 global 3910/7500 loss 0.2310
+epoch 11 step 170/375 global 3920 loss 0.1715
+[train] bert_ln_concat_crf epoch 11/20 step 170/375 global 3920/7500 loss 0.1715
+epoch 11 step 180/375 global 3930 loss 0.1441
+[train] bert_ln_concat_crf epoch 11/20 step 180/375 global 3930/7500 loss 0.1441
+epoch 11 step 190/375 global 3940 loss 0.1008
+[train] bert_ln_concat_crf epoch 11/20 step 190/375 global 3940/7500 loss 0.1008
+epoch 11 step 200/375 global 3950 loss 0.1450
+[train] bert_ln_concat_crf epoch 11/20 step 200/375 global 3950/7500 loss 0.1450
+epoch 11 step 210/375 global 3960 loss 0.0508
+[train] bert_ln_concat_crf epoch 11/20 step 210/375 global 3960/7500 loss 0.0508
+[dev] precision=0.8322 recall=0.8098 micro_f1=0.8208 sent_em=0.5747 (431/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9101    0.7941    0.8482       102
+     Location     0.8510    0.8318    0.8413       666
+ Organization     0.7527    0.6667    0.7071       105
+     HeriName     0.8333    0.8279    0.8306       610
+       Person     0.9406    0.8879    0.9135       107
+Craftsmanship     0.7482    0.8233    0.7839       249
+         Time     0.8295    0.8359    0.8327       256
+     Material     0.8351    0.6045    0.7013       134
+
+     micro-f1     0.8322    0.8098    0.8208      2229
+
+[dev] bert_ln_concat_crf P=0.8322 R=0.8098 F1=0.8208 sent_em=0.5747 (431/750)
+[best] bert_ln_concat_crf epoch 11/20 global 3960/7500 dev_f1=0.8208 best_dev_f1=0.8286
+epoch 11 step 220/375 global 3970 loss 0.0623
+[train] bert_ln_concat_crf epoch 11/20 step 220/375 global 3970/7500 loss 0.0623
+epoch 11 step 230/375 global 3980 loss 0.1784
+[train] bert_ln_concat_crf epoch 11/20 step 230/375 global 3980/7500 loss 0.1784
+epoch 11 step 240/375 global 3990 loss 0.1143
+[train] bert_ln_concat_crf epoch 11/20 step 240/375 global 3990/7500 loss 0.1143
+epoch 11 step 250/375 global 4000 loss 0.0925
+[train] bert_ln_concat_crf epoch 11/20 step 250/375 global 4000/7500 loss 0.0925
+epoch 11 step 260/375 global 4010 loss 0.1730
+[train] bert_ln_concat_crf epoch 11/20 step 260/375 global 4010/7500 loss 0.1730
+epoch 11 step 270/375 global 4020 loss 0.1922
+[train] bert_ln_concat_crf epoch 11/20 step 270/375 global 4020/7500 loss 0.1922
+epoch 11 step 280/375 global 4030 loss 0.0925
+[train] bert_ln_concat_crf epoch 11/20 step 280/375 global 4030/7500 loss 0.0925
+epoch 11 step 290/375 global 4040 loss 0.3104
+[train] bert_ln_concat_crf epoch 11/20 step 290/375 global 4040/7500 loss 0.3104
+epoch 11 step 300/375 global 4050 loss 0.1399
+[train] bert_ln_concat_crf epoch 11/20 step 300/375 global 4050/7500 loss 0.1399
+[dev] precision=0.8092 recall=0.8066 micro_f1=0.8079 sent_em=0.5507 (413/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8953    0.7549    0.8191       102
+     Location     0.8427    0.8288    0.8357       666
+ Organization     0.7204    0.6381    0.6768       105
+     HeriName     0.7930    0.8230    0.8077       610
+       Person     0.9126    0.8785    0.8952       107
+Craftsmanship     0.7256    0.8072    0.7643       249
+         Time     0.8134    0.8516    0.8321       256
+     Material     0.8131    0.6493    0.7220       134
+
+     micro-f1     0.8092    0.8066    0.8079      2229
+
+[dev] bert_ln_concat_crf P=0.8092 R=0.8066 F1=0.8079 sent_em=0.5507 (413/750)
+[best] bert_ln_concat_crf epoch 11/20 global 4050/7500 dev_f1=0.8079 best_dev_f1=0.8286
+epoch 11 step 310/375 global 4060 loss 0.2437
+[train] bert_ln_concat_crf epoch 11/20 step 310/375 global 4060/7500 loss 0.2437
+epoch 11 step 320/375 global 4070 loss 0.1570
+[train] bert_ln_concat_crf epoch 11/20 step 320/375 global 4070/7500 loss 0.1570
+epoch 11 step 330/375 global 4080 loss 0.1057
+[train] bert_ln_concat_crf epoch 11/20 step 330/375 global 4080/7500 loss 0.1057
+epoch 11 step 340/375 global 4090 loss 0.1054
+[train] bert_ln_concat_crf epoch 11/20 step 340/375 global 4090/7500 loss 0.1054
+epoch 11 step 350/375 global 4100 loss 0.1178
+[train] bert_ln_concat_crf epoch 11/20 step 350/375 global 4100/7500 loss 0.1178
+epoch 11 step 360/375 global 4110 loss 0.1312
+[train] bert_ln_concat_crf epoch 11/20 step 360/375 global 4110/7500 loss 0.1312
+epoch 11 step 370/375 global 4120 loss 0.1539
+[train] bert_ln_concat_crf epoch 11/20 step 370/375 global 4120/7500 loss 0.1539
+[dev] precision=0.8401 recall=0.8039 micro_f1=0.8216 sent_em=0.5947 (446/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8506    0.7255    0.7831       102
+     Location     0.8656    0.8318    0.8484       666
+ Organization     0.7976    0.6381    0.7090       105
+     HeriName     0.8207    0.8328    0.8267       610
+       Person     0.9135    0.8879    0.9005       107
+Craftsmanship     0.8066    0.7871    0.7967       249
+         Time     0.8391    0.8555    0.8472       256
+     Material     0.8316    0.5896    0.6900       134
+
+     micro-f1     0.8401    0.8039    0.8216      2229
+
+[dev] bert_ln_concat_crf P=0.8401 R=0.8039 F1=0.8216 sent_em=0.5947 (446/750)
+[best] bert_ln_concat_crf epoch 11/20 global 4125/7500 dev_f1=0.8216 best_dev_f1=0.8286
+epoch 11 done, best dev f1=0.8286 @step 2250, elapsed 16.0 min
+[epoch] bert_ln_concat_crf epoch 11/20 done best_dev_f1=0.8286 @global 2250 elapsed 16.0 min
+[train] bert_ln_concat_crf epoch 12/20 start (best_dev_f1=0.8286)
+epoch 12 step 5/375 global 4130 loss 0.0108
+[train] bert_ln_concat_crf epoch 12/20 step 5/375 global 4130/7500 loss 0.0108
+epoch 12 step 15/375 global 4140 loss 0.2135
+[train] bert_ln_concat_crf epoch 12/20 step 15/375 global 4140/7500 loss 0.2135
+[dev] precision=0.8434 recall=0.8022 micro_f1=0.8223 sent_em=0.5920 (444/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8523    0.7353    0.7895       102
+     Location     0.8676    0.8363    0.8517       666
+ Organization     0.7738    0.6190    0.6878       105
+     HeriName     0.8284    0.8311    0.8298       610
+       Person     0.9307    0.8785    0.9038       107
+Craftsmanship     0.8050    0.7791    0.7918       249
+         Time     0.8447    0.8711    0.8577       256
+     Material     0.8295    0.5448    0.6577       134
+
+     micro-f1     0.8434    0.8022    0.8223      2229
+
+[dev] bert_ln_concat_crf P=0.8434 R=0.8022 F1=0.8223 sent_em=0.5920 (444/750)
+[best] bert_ln_concat_crf epoch 12/20 global 4140/7500 dev_f1=0.8223 best_dev_f1=0.8286
+epoch 12 step 25/375 global 4150 loss 0.1247
+[train] bert_ln_concat_crf epoch 12/20 step 25/375 global 4150/7500 loss 0.1247
+epoch 12 step 35/375 global 4160 loss 0.0689
+[train] bert_ln_concat_crf epoch 12/20 step 35/375 global 4160/7500 loss 0.0689
+epoch 12 step 45/375 global 4170 loss 0.0427
+[train] bert_ln_concat_crf epoch 12/20 step 45/375 global 4170/7500 loss 0.0427
+epoch 12 step 55/375 global 4180 loss 0.1171
+[train] bert_ln_concat_crf epoch 12/20 step 55/375 global 4180/7500 loss 0.1171
+epoch 12 step 65/375 global 4190 loss 0.0890
+[train] bert_ln_concat_crf epoch 12/20 step 65/375 global 4190/7500 loss 0.0890
+epoch 12 step 75/375 global 4200 loss 0.0136
+[train] bert_ln_concat_crf epoch 12/20 step 75/375 global 4200/7500 loss 0.0136
+epoch 12 step 85/375 global 4210 loss 0.0313
+[train] bert_ln_concat_crf epoch 12/20 step 85/375 global 4210/7500 loss 0.0313
+epoch 12 step 95/375 global 4220 loss 0.1252
+[train] bert_ln_concat_crf epoch 12/20 step 95/375 global 4220/7500 loss 0.1252
+epoch 12 step 105/375 global 4230 loss 0.0494
+[train] bert_ln_concat_crf epoch 12/20 step 105/375 global 4230/7500 loss 0.0494
+[dev] precision=0.8386 recall=0.8089 micro_f1=0.8235 sent_em=0.5840 (438/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8810    0.7255    0.7957       102
+     Location     0.8624    0.8468    0.8545       666
+ Organization     0.7600    0.7238    0.7415       105
+     HeriName     0.8128    0.8328    0.8227       610
+       Person     0.9314    0.8879    0.9091       107
+Craftsmanship     0.8246    0.7550    0.7883       249
+         Time     0.8385    0.8516    0.8450       256
+     Material     0.8247    0.5970    0.6926       134
+
+     micro-f1     0.8386    0.8089    0.8235      2229
+
+[dev] bert_ln_concat_crf P=0.8386 R=0.8089 F1=0.8235 sent_em=0.5840 (438/750)
+[best] bert_ln_concat_crf epoch 12/20 global 4230/7500 dev_f1=0.8235 best_dev_f1=0.8286
+epoch 12 step 115/375 global 4240 loss 0.2046
+[train] bert_ln_concat_crf epoch 12/20 step 115/375 global 4240/7500 loss 0.2046
+epoch 12 step 125/375 global 4250 loss 0.1414
+[train] bert_ln_concat_crf epoch 12/20 step 125/375 global 4250/7500 loss 0.1414
+epoch 12 step 135/375 global 4260 loss 0.0786
+[train] bert_ln_concat_crf epoch 12/20 step 135/375 global 4260/7500 loss 0.0786
+epoch 12 step 145/375 global 4270 loss 0.0373
+[train] bert_ln_concat_crf epoch 12/20 step 145/375 global 4270/7500 loss 0.0373
+epoch 12 step 155/375 global 4280 loss 0.0292
+[train] bert_ln_concat_crf epoch 12/20 step 155/375 global 4280/7500 loss 0.0292
+epoch 12 step 165/375 global 4290 loss 0.1089
+[train] bert_ln_concat_crf epoch 12/20 step 165/375 global 4290/7500 loss 0.1089
+epoch 12 step 175/375 global 4300 loss 0.1342
+[train] bert_ln_concat_crf epoch 12/20 step 175/375 global 4300/7500 loss 0.1342
+epoch 12 step 185/375 global 4310 loss 0.0467
+[train] bert_ln_concat_crf epoch 12/20 step 185/375 global 4310/7500 loss 0.0467
+epoch 12 step 195/375 global 4320 loss 0.0687
+[train] bert_ln_concat_crf epoch 12/20 step 195/375 global 4320/7500 loss 0.0687
+[dev] precision=0.8340 recall=0.8161 micro_f1=0.8249 sent_em=0.5960 (447/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8876    0.7745    0.8272       102
+     Location     0.8602    0.8408    0.8504       666
+ Organization     0.7579    0.6857    0.7200       105
+     HeriName     0.8112    0.8525    0.8313       610
+       Person     0.9065    0.9065    0.9065       107
+Craftsmanship     0.8197    0.7671    0.7925       249
+         Time     0.8229    0.8711    0.8463       256
+     Material     0.8191    0.5746    0.6754       134
+
+     micro-f1     0.8340    0.8161    0.8249      2229
+
+[dev] bert_ln_concat_crf P=0.8340 R=0.8161 F1=0.8249 sent_em=0.5960 (447/750)
+[best] bert_ln_concat_crf epoch 12/20 global 4320/7500 dev_f1=0.8249 best_dev_f1=0.8286
+epoch 12 step 205/375 global 4330 loss 0.1601
+[train] bert_ln_concat_crf epoch 12/20 step 205/375 global 4330/7500 loss 0.1601
+epoch 12 step 215/375 global 4340 loss 0.0911
+[train] bert_ln_concat_crf epoch 12/20 step 215/375 global 4340/7500 loss 0.0911
+epoch 12 step 225/375 global 4350 loss 0.1959
+[train] bert_ln_concat_crf epoch 12/20 step 225/375 global 4350/7500 loss 0.1959
+epoch 12 step 235/375 global 4360 loss 0.2065
+[train] bert_ln_concat_crf epoch 12/20 step 235/375 global 4360/7500 loss 0.2065
+epoch 12 step 245/375 global 4370 loss 0.1119
+[train] bert_ln_concat_crf epoch 12/20 step 245/375 global 4370/7500 loss 0.1119
+epoch 12 step 255/375 global 4380 loss 0.0866
+[train] bert_ln_concat_crf epoch 12/20 step 255/375 global 4380/7500 loss 0.0866
+epoch 12 step 265/375 global 4390 loss 0.1165
+[train] bert_ln_concat_crf epoch 12/20 step 265/375 global 4390/7500 loss 0.1165
+epoch 12 step 275/375 global 4400 loss 0.1422
+[train] bert_ln_concat_crf epoch 12/20 step 275/375 global 4400/7500 loss 0.1422
+epoch 12 step 285/375 global 4410 loss 0.2294
+[train] bert_ln_concat_crf epoch 12/20 step 285/375 global 4410/7500 loss 0.2294
+[dev] precision=0.8272 recall=0.8205 micro_f1=0.8239 sent_em=0.5853 (439/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.9186    0.7745    0.8404       102
+     Location     0.8744    0.8153    0.8438       666
+ Organization     0.6964    0.7429    0.7189       105
+     HeriName     0.8208    0.8557    0.8379       610
+       Person     0.9065    0.9065    0.9065       107
+Craftsmanship     0.8024    0.8153    0.8088       249
+         Time     0.8125    0.8633    0.8371       256
+     Material     0.6935    0.6418    0.6667       134
+
+     micro-f1     0.8272    0.8205    0.8239      2229
+
+[dev] bert_ln_concat_crf P=0.8272 R=0.8205 F1=0.8239 sent_em=0.5853 (439/750)
+[best] bert_ln_concat_crf epoch 12/20 global 4410/7500 dev_f1=0.8239 best_dev_f1=0.8286
+epoch 12 step 295/375 global 4420 loss 0.1084
+[train] bert_ln_concat_crf epoch 12/20 step 295/375 global 4420/7500 loss 0.1084
+epoch 12 step 305/375 global 4430 loss 0.1402
+[train] bert_ln_concat_crf epoch 12/20 step 305/375 global 4430/7500 loss 0.1402
+epoch 12 step 315/375 global 4440 loss 0.0823
+[train] bert_ln_concat_crf epoch 12/20 step 315/375 global 4440/7500 loss 0.0823
+epoch 12 step 325/375 global 4450 loss 0.0675
+[train] bert_ln_concat_crf epoch 12/20 step 325/375 global 4450/7500 loss 0.0675
+epoch 12 step 335/375 global 4460 loss 0.0771
+[train] bert_ln_concat_crf epoch 12/20 step 335/375 global 4460/7500 loss 0.0771
+epoch 12 step 345/375 global 4470 loss 0.2298
+[train] bert_ln_concat_crf epoch 12/20 step 345/375 global 4470/7500 loss 0.2298
+epoch 12 step 355/375 global 4480 loss 0.0815
+[train] bert_ln_concat_crf epoch 12/20 step 355/375 global 4480/7500 loss 0.0815
+epoch 12 step 365/375 global 4490 loss 0.1866
+[train] bert_ln_concat_crf epoch 12/20 step 365/375 global 4490/7500 loss 0.1866
+epoch 12 step 375/375 global 4500 loss 0.0785
+[train] bert_ln_concat_crf epoch 12/20 step 375/375 global 4500/7500 loss 0.0785
+[dev] precision=0.8259 recall=0.8129 micro_f1=0.8194 sent_em=0.5773 (433/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8837    0.7451    0.8085       102
+     Location     0.8602    0.8318    0.8458       666
+ Organization     0.7766    0.6952    0.7337       105
+     HeriName     0.8085    0.8443    0.8260       610
+       Person     0.9327    0.9065    0.9194       107
+Craftsmanship     0.7752    0.8032    0.7890       249
+         Time     0.8258    0.8516    0.8385       256
+     Material     0.7383    0.5896    0.6556       134
+
+     micro-f1     0.8259    0.8129    0.8194      2229
+
+[dev] bert_ln_concat_crf P=0.8259 R=0.8129 F1=0.8194 sent_em=0.5773 (433/750)
+[best] bert_ln_concat_crf epoch 12/20 global 4500/7500 dev_f1=0.8194 best_dev_f1=0.8286
+epoch 12 done, best dev f1=0.8286 @step 2250, elapsed 17.5 min
+[epoch] bert_ln_concat_crf epoch 12/20 done best_dev_f1=0.8286 @global 2250 elapsed 17.5 min
+[train] bert_ln_concat_crf epoch 13/20 start (best_dev_f1=0.8286)
+epoch 13 step 10/375 global 4510 loss 0.0255
+[train] bert_ln_concat_crf epoch 13/20 step 10/375 global 4510/7500 loss 0.0255
+epoch 13 step 20/375 global 4520 loss 0.0582
+[train] bert_ln_concat_crf epoch 13/20 step 20/375 global 4520/7500 loss 0.0582
+epoch 13 step 30/375 global 4530 loss 0.0414
+[train] bert_ln_concat_crf epoch 13/20 step 30/375 global 4530/7500 loss 0.0414
+epoch 13 step 40/375 global 4540 loss 0.1870
+[train] bert_ln_concat_crf epoch 13/20 step 40/375 global 4540/7500 loss 0.1870
+epoch 13 step 50/375 global 4550 loss 0.1515
+[train] bert_ln_concat_crf epoch 13/20 step 50/375 global 4550/7500 loss 0.1515
+epoch 13 step 60/375 global 4560 loss 0.0532
+[train] bert_ln_concat_crf epoch 13/20 step 60/375 global 4560/7500 loss 0.0532
+epoch 13 step 70/375 global 4570 loss 0.1093
+[train] bert_ln_concat_crf epoch 13/20 step 70/375 global 4570/7500 loss 0.1093
+epoch 13 step 80/375 global 4580 loss 0.0459
+[train] bert_ln_concat_crf epoch 13/20 step 80/375 global 4580/7500 loss 0.0459
+epoch 13 step 90/375 global 4590 loss 0.1252
+[train] bert_ln_concat_crf epoch 13/20 step 90/375 global 4590/7500 loss 0.1252
+[dev] precision=0.8310 recall=0.8143 micro_f1=0.8226 sent_em=0.5867 (440/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8636    0.7451    0.8000       102
+     Location     0.8696    0.8213    0.8448       666
+ Organization     0.8065    0.7143    0.7576       105
+     HeriName     0.8283    0.8459    0.8370       610
+       Person     0.9151    0.9065    0.9108       107
+Craftsmanship     0.7778    0.7871    0.7824       249
+         Time     0.8264    0.8555    0.8407       256
+     Material     0.6953    0.6642    0.6794       134
+
+     micro-f1     0.8310    0.8143    0.8226      2229
+
+[dev] bert_ln_concat_crf P=0.8310 R=0.8143 F1=0.8226 sent_em=0.5867 (440/750)
+[best] bert_ln_concat_crf epoch 13/20 global 4590/7500 dev_f1=0.8226 best_dev_f1=0.8286
+epoch 13 step 100/375 global 4600 loss 0.0180
+[train] bert_ln_concat_crf epoch 13/20 step 100/375 global 4600/7500 loss 0.0180
+epoch 13 step 110/375 global 4610 loss 0.0823
+[train] bert_ln_concat_crf epoch 13/20 step 110/375 global 4610/7500 loss 0.0823
+epoch 13 step 120/375 global 4620 loss 0.0519
+[train] bert_ln_concat_crf epoch 13/20 step 120/375 global 4620/7500 loss 0.0519
+epoch 13 step 130/375 global 4630 loss 0.0482
+[train] bert_ln_concat_crf epoch 13/20 step 130/375 global 4630/7500 loss 0.0482
+epoch 13 step 140/375 global 4640 loss 0.1627
+[train] bert_ln_concat_crf epoch 13/20 step 140/375 global 4640/7500 loss 0.1627
+epoch 13 step 150/375 global 4650 loss 0.0707
+[train] bert_ln_concat_crf epoch 13/20 step 150/375 global 4650/7500 loss 0.0707
+epoch 13 step 160/375 global 4660 loss 0.4400
+[train] bert_ln_concat_crf epoch 13/20 step 160/375 global 4660/7500 loss 0.4400
+epoch 13 step 170/375 global 4670 loss 0.0749
+[train] bert_ln_concat_crf epoch 13/20 step 170/375 global 4670/7500 loss 0.0749
+epoch 13 step 180/375 global 4680 loss 0.1485
+[train] bert_ln_concat_crf epoch 13/20 step 180/375 global 4680/7500 loss 0.1485
+[dev] precision=0.8326 recall=0.8057 micro_f1=0.8190 sent_em=0.5787 (434/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8587    0.7745    0.8144       102
+     Location     0.8612    0.8108    0.8353       666
+ Organization     0.7778    0.7333    0.7549       105
+     HeriName     0.8293    0.8361    0.8327       610
+       Person     0.9135    0.8879    0.9005       107
+Craftsmanship     0.8297    0.7631    0.7950       249
+         Time     0.8289    0.8516    0.8401       256
+     Material     0.6797    0.6493    0.6641       134
+
+     micro-f1     0.8326    0.8057    0.8190      2229
+
+[dev] bert_ln_concat_crf P=0.8326 R=0.8057 F1=0.8190 sent_em=0.5787 (434/750)
+[best] bert_ln_concat_crf epoch 13/20 global 4680/7500 dev_f1=0.8190 best_dev_f1=0.8286
+epoch 13 step 190/375 global 4690 loss 0.0124
+[train] bert_ln_concat_crf epoch 13/20 step 190/375 global 4690/7500 loss 0.0124
+epoch 13 step 200/375 global 4700 loss 0.0221
+[train] bert_ln_concat_crf epoch 13/20 step 200/375 global 4700/7500 loss 0.0221
+epoch 13 step 210/375 global 4710 loss 0.0472
+[train] bert_ln_concat_crf epoch 13/20 step 210/375 global 4710/7500 loss 0.0472
+epoch 13 step 220/375 global 4720 loss 0.1047
+[train] bert_ln_concat_crf epoch 13/20 step 220/375 global 4720/7500 loss 0.1047
+epoch 13 step 230/375 global 4730 loss 0.0971
+[train] bert_ln_concat_crf epoch 13/20 step 230/375 global 4730/7500 loss 0.0971
+epoch 13 step 240/375 global 4740 loss 0.0667
+[train] bert_ln_concat_crf epoch 13/20 step 240/375 global 4740/7500 loss 0.0667
+epoch 13 step 250/375 global 4750 loss 0.0131
+[train] bert_ln_concat_crf epoch 13/20 step 250/375 global 4750/7500 loss 0.0131
+epoch 13 step 260/375 global 4760 loss 0.0435
+[train] bert_ln_concat_crf epoch 13/20 step 260/375 global 4760/7500 loss 0.0435
+epoch 13 step 270/375 global 4770 loss 0.0424
+[train] bert_ln_concat_crf epoch 13/20 step 270/375 global 4770/7500 loss 0.0424
+[dev] precision=0.8385 recall=0.8062 micro_f1=0.8220 sent_em=0.5907 (443/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8636    0.7451    0.8000       102
+     Location     0.8567    0.8258    0.8410       666
+ Organization     0.8095    0.6476    0.7196       105
+     HeriName     0.8288    0.8574    0.8429       610
+       Person     0.9200    0.8598    0.8889       107
+Craftsmanship     0.7854    0.7791    0.7823       249
+         Time     0.8405    0.8438    0.8421       256
+     Material     0.8298    0.5821    0.6842       134
+
+     micro-f1     0.8385    0.8062    0.8220      2229
+
+[dev] bert_ln_concat_crf P=0.8385 R=0.8062 F1=0.8220 sent_em=0.5907 (443/750)
+[best] bert_ln_concat_crf epoch 13/20 global 4770/7500 dev_f1=0.8220 best_dev_f1=0.8286
+epoch 13 step 280/375 global 4780 loss 0.0896
+[train] bert_ln_concat_crf epoch 13/20 step 280/375 global 4780/7500 loss 0.0896
+epoch 13 step 290/375 global 4790 loss 0.0534
+[train] bert_ln_concat_crf epoch 13/20 step 290/375 global 4790/7500 loss 0.0534
+epoch 13 step 300/375 global 4800 loss 0.0578
+[train] bert_ln_concat_crf epoch 13/20 step 300/375 global 4800/7500 loss 0.0578
+epoch 13 step 310/375 global 4810 loss 0.0600
+[train] bert_ln_concat_crf epoch 13/20 step 310/375 global 4810/7500 loss 0.0600
+epoch 13 step 320/375 global 4820 loss 0.0365
+[train] bert_ln_concat_crf epoch 13/20 step 320/375 global 4820/7500 loss 0.0365
+epoch 13 step 330/375 global 4830 loss 0.1099
+[train] bert_ln_concat_crf epoch 13/20 step 330/375 global 4830/7500 loss 0.1099
+epoch 13 step 340/375 global 4840 loss 0.0086
+[train] bert_ln_concat_crf epoch 13/20 step 340/375 global 4840/7500 loss 0.0086
+epoch 13 step 350/375 global 4850 loss 0.0235
+[train] bert_ln_concat_crf epoch 13/20 step 350/375 global 4850/7500 loss 0.0235
+epoch 13 step 360/375 global 4860 loss 0.0540
+[train] bert_ln_concat_crf epoch 13/20 step 360/375 global 4860/7500 loss 0.0540
+[dev] precision=0.8342 recall=0.8080 micro_f1=0.8209 sent_em=0.5840 (438/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8667    0.7647    0.8125       102
+     Location     0.8578    0.8243    0.8407       666
+ Organization     0.7895    0.7143    0.7500       105
+     HeriName     0.8264    0.8426    0.8344       610
+       Person     0.9293    0.8598    0.8932       107
+Craftsmanship     0.8186    0.7791    0.7984       249
+         Time     0.8067    0.8477    0.8267       256
+     Material     0.7664    0.6119    0.6805       134
+
+     micro-f1     0.8342    0.8080    0.8209      2229
+
+[dev] bert_ln_concat_crf P=0.8342 R=0.8080 F1=0.8209 sent_em=0.5840 (438/750)
+[best] bert_ln_concat_crf epoch 13/20 global 4860/7500 dev_f1=0.8209 best_dev_f1=0.8286
+epoch 13 step 370/375 global 4870 loss 0.0318
+[train] bert_ln_concat_crf epoch 13/20 step 370/375 global 4870/7500 loss 0.0318
+[dev] precision=0.8381 recall=0.8057 micro_f1=0.8216 sent_em=0.5800 (435/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8681    0.7745    0.8187       102
+     Location     0.8592    0.8243    0.8414       666
+ Organization     0.7755    0.7238    0.7488       105
+     HeriName     0.8298    0.8311    0.8305       610
+       Person     0.9208    0.8692    0.8942       107
+Craftsmanship     0.8213    0.7751    0.7975       249
+         Time     0.8226    0.8516    0.8369       256
+     Material     0.7864    0.6045    0.6835       134
+
+     micro-f1     0.8381    0.8057    0.8216      2229
+
+[dev] bert_ln_concat_crf P=0.8381 R=0.8057 F1=0.8216 sent_em=0.5800 (435/750)
+[best] bert_ln_concat_crf epoch 13/20 global 4875/7500 dev_f1=0.8216 best_dev_f1=0.8286
+epoch 13 done, best dev f1=0.8286 @step 2250, elapsed 18.9 min
+[epoch] bert_ln_concat_crf epoch 13/20 done best_dev_f1=0.8286 @global 2250 elapsed 18.9 min
+[train] bert_ln_concat_crf epoch 14/20 start (best_dev_f1=0.8286)
+epoch 14 step 5/375 global 4880 loss 0.0191
+[train] bert_ln_concat_crf epoch 14/20 step 5/375 global 4880/7500 loss 0.0191
+epoch 14 step 15/375 global 4890 loss 0.1876
+[train] bert_ln_concat_crf epoch 14/20 step 15/375 global 4890/7500 loss 0.1876
+epoch 14 step 25/375 global 4900 loss 0.2035
+[train] bert_ln_concat_crf epoch 14/20 step 25/375 global 4900/7500 loss 0.2035
+epoch 14 step 35/375 global 4910 loss 0.0221
+[train] bert_ln_concat_crf epoch 14/20 step 35/375 global 4910/7500 loss 0.0221
+epoch 14 step 45/375 global 4920 loss 0.0177
+[train] bert_ln_concat_crf epoch 14/20 step 45/375 global 4920/7500 loss 0.0177
+epoch 14 step 55/375 global 4930 loss 0.0654
+[train] bert_ln_concat_crf epoch 14/20 step 55/375 global 4930/7500 loss 0.0654
+epoch 14 step 65/375 global 4940 loss 0.0735
+[train] bert_ln_concat_crf epoch 14/20 step 65/375 global 4940/7500 loss 0.0735
+epoch 14 step 75/375 global 4950 loss 0.0155
+[train] bert_ln_concat_crf epoch 14/20 step 75/375 global 4950/7500 loss 0.0155
+[dev] precision=0.8368 recall=0.8098 micro_f1=0.8231 sent_em=0.5933 (445/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8977    0.7745    0.8316       102
+     Location     0.8598    0.8288    0.8440       666
+ Organization     0.8132    0.7048    0.7551       105
+     HeriName     0.8012    0.8525    0.8261       610
+       Person     0.9691    0.8785    0.9216       107
+Craftsmanship     0.8304    0.7671    0.7975       249
+         Time     0.8195    0.8516    0.8352       256
+     Material     0.8191    0.5746    0.6754       134
+
+     micro-f1     0.8368    0.8098    0.8231      2229
+
+[dev] bert_ln_concat_crf P=0.8368 R=0.8098 F1=0.8231 sent_em=0.5933 (445/750)
+[best] bert_ln_concat_crf epoch 14/20 global 4950/7500 dev_f1=0.8231 best_dev_f1=0.8286
+epoch 14 step 85/375 global 4960 loss 0.0042
+[train] bert_ln_concat_crf epoch 14/20 step 85/375 global 4960/7500 loss 0.0042
+epoch 14 step 95/375 global 4970 loss 0.0169
+[train] bert_ln_concat_crf epoch 14/20 step 95/375 global 4970/7500 loss 0.0169
+epoch 14 step 105/375 global 4980 loss 0.0353
+[train] bert_ln_concat_crf epoch 14/20 step 105/375 global 4980/7500 loss 0.0353
+epoch 14 step 115/375 global 4990 loss 0.0339
+[train] bert_ln_concat_crf epoch 14/20 step 115/375 global 4990/7500 loss 0.0339
+epoch 14 step 125/375 global 5000 loss 0.0724
+[train] bert_ln_concat_crf epoch 14/20 step 125/375 global 5000/7500 loss 0.0724
+epoch 14 step 135/375 global 5010 loss 0.0237
+[train] bert_ln_concat_crf epoch 14/20 step 135/375 global 5010/7500 loss 0.0237
+epoch 14 step 145/375 global 5020 loss 0.0448
+[train] bert_ln_concat_crf epoch 14/20 step 145/375 global 5020/7500 loss 0.0448
+epoch 14 step 155/375 global 5030 loss 0.0969
+[train] bert_ln_concat_crf epoch 14/20 step 155/375 global 5030/7500 loss 0.0969
+epoch 14 step 165/375 global 5040 loss 0.0673
+[train] bert_ln_concat_crf epoch 14/20 step 165/375 global 5040/7500 loss 0.0673
+[dev] precision=0.8444 recall=0.8008 micro_f1=0.8220 sent_em=0.5800 (435/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8542    0.8039    0.8283       102
+     Location     0.8545    0.8288    0.8415       666
+ Organization     0.8816    0.6381    0.7403       105
+     HeriName     0.8446    0.8197    0.8319       610
+       Person     0.8962    0.8879    0.8920       107
+Craftsmanship     0.8008    0.7590    0.7794       249
+         Time     0.8352    0.8516    0.8433       256
+     Material     0.8119    0.6119    0.6979       134
+
+     micro-f1     0.8444    0.8008    0.8220      2229
+
+[dev] bert_ln_concat_crf P=0.8444 R=0.8008 F1=0.8220 sent_em=0.5800 (435/750)
+[best] bert_ln_concat_crf epoch 14/20 global 5040/7500 dev_f1=0.8220 best_dev_f1=0.8286
+epoch 14 step 175/375 global 5050 loss 0.1314
+[train] bert_ln_concat_crf epoch 14/20 step 175/375 global 5050/7500 loss 0.1314
+epoch 14 step 185/375 global 5060 loss 0.1588
+[train] bert_ln_concat_crf epoch 14/20 step 185/375 global 5060/7500 loss 0.1588
+epoch 14 step 195/375 global 5070 loss 0.1298
+[train] bert_ln_concat_crf epoch 14/20 step 195/375 global 5070/7500 loss 0.1298
+epoch 14 step 205/375 global 5080 loss 0.1836
+[train] bert_ln_concat_crf epoch 14/20 step 205/375 global 5080/7500 loss 0.1836
+epoch 14 step 215/375 global 5090 loss 0.0579
+[train] bert_ln_concat_crf epoch 14/20 step 215/375 global 5090/7500 loss 0.0579
+epoch 14 step 225/375 global 5100 loss 0.2012
+[train] bert_ln_concat_crf epoch 14/20 step 225/375 global 5100/7500 loss 0.2012
+epoch 14 step 235/375 global 5110 loss 0.0904
+[train] bert_ln_concat_crf epoch 14/20 step 235/375 global 5110/7500 loss 0.0904
+epoch 14 step 245/375 global 5120 loss 0.0288
+[train] bert_ln_concat_crf epoch 14/20 step 245/375 global 5120/7500 loss 0.0288
+epoch 14 step 255/375 global 5130 loss 0.0107
+[train] bert_ln_concat_crf epoch 14/20 step 255/375 global 5130/7500 loss 0.0107
+[dev] precision=0.8372 recall=0.8165 micro_f1=0.8267 sent_em=0.5920 (444/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8791    0.7843    0.8290       102
+     Location     0.8701    0.8348    0.8521       666
+ Organization     0.7684    0.6952    0.7300       105
+     HeriName     0.8234    0.8410    0.8321       610
+       Person     0.9495    0.8785    0.9126       107
+Craftsmanship     0.8008    0.8072    0.8040       249
+         Time     0.8178    0.8594    0.8381       256
+     Material     0.7757    0.6194    0.6888       134
+
+     micro-f1     0.8372    0.8165    0.8267      2229
+
+[dev] bert_ln_concat_crf P=0.8372 R=0.8165 F1=0.8267 sent_em=0.5920 (444/750)
+[best] bert_ln_concat_crf epoch 14/20 global 5130/7500 dev_f1=0.8267 best_dev_f1=0.8286
+epoch 14 step 265/375 global 5140 loss 0.0134
+[train] bert_ln_concat_crf epoch 14/20 step 265/375 global 5140/7500 loss 0.0134
+epoch 14 step 275/375 global 5150 loss 0.0049
+[train] bert_ln_concat_crf epoch 14/20 step 275/375 global 5150/7500 loss 0.0049
+epoch 14 step 285/375 global 5160 loss 0.0351
+[train] bert_ln_concat_crf epoch 14/20 step 285/375 global 5160/7500 loss 0.0351
+epoch 14 step 295/375 global 5170 loss 0.0352
+[train] bert_ln_concat_crf epoch 14/20 step 295/375 global 5170/7500 loss 0.0352
+epoch 14 step 305/375 global 5180 loss 0.0382
+[train] bert_ln_concat_crf epoch 14/20 step 305/375 global 5180/7500 loss 0.0382
+epoch 14 step 315/375 global 5190 loss 0.0282
+[train] bert_ln_concat_crf epoch 14/20 step 315/375 global 5190/7500 loss 0.0282
+epoch 14 step 325/375 global 5200 loss 0.0749
+[train] bert_ln_concat_crf epoch 14/20 step 325/375 global 5200/7500 loss 0.0749
+epoch 14 step 335/375 global 5210 loss 0.0894
+[train] bert_ln_concat_crf epoch 14/20 step 335/375 global 5210/7500 loss 0.0894
+epoch 14 step 345/375 global 5220 loss 0.0237
+[train] bert_ln_concat_crf epoch 14/20 step 345/375 global 5220/7500 loss 0.0237
+[dev] precision=0.8473 recall=0.8116 micro_f1=0.8291 sent_em=0.5973 (448/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8652    0.7549    0.8063       102
+     Location     0.8655    0.8408    0.8530       666
+ Organization     0.8000    0.7238    0.7600       105
+     HeriName     0.8296    0.8459    0.8377       610
+       Person     0.9588    0.8692    0.9118       107
+Craftsmanship     0.8230    0.7470    0.7832       249
+         Time     0.8321    0.8711    0.8511       256
+     Material     0.8571    0.5821    0.6933       134
+
+     micro-f1     0.8473    0.8116    0.8291      2229
+
+[dev] bert_ln_concat_crf P=0.8473 R=0.8116 F1=0.8291 sent_em=0.5973 (448/750)
+[best] bert_ln_concat_crf epoch 14/20 global 5220/7500 dev_f1=0.8291 best_dev_f1=0.8291 *
+Saving model checkpoint to _ablation/checkpoints/seed_789/bert_ln_concat_crf (step=5220)
+epoch 14 step 355/375 global 5230 loss 0.0813
+[train] bert_ln_concat_crf epoch 14/20 step 355/375 global 5230/7500 loss 0.0813
+epoch 14 step 365/375 global 5240 loss 0.0401
+[train] bert_ln_concat_crf epoch 14/20 step 365/375 global 5240/7500 loss 0.0401
+epoch 14 step 375/375 global 5250 loss 0.0274
+[train] bert_ln_concat_crf epoch 14/20 step 375/375 global 5250/7500 loss 0.0274
+[dev] precision=0.8297 recall=0.8174 micro_f1=0.8235 sent_em=0.5840 (438/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8681    0.7745    0.8187       102
+     Location     0.8556    0.8363    0.8459       666
+ Organization     0.7849    0.6952    0.7374       105
+     HeriName     0.8059    0.8574    0.8308       610
+       Person     0.9787    0.8598    0.9154       107
+Craftsmanship     0.8125    0.7831    0.7975       249
+         Time     0.8202    0.8555    0.8375       256
+     Material     0.7568    0.6269    0.6857       134
+
+     micro-f1     0.8297    0.8174    0.8235      2229
+
+[dev] bert_ln_concat_crf P=0.8297 R=0.8174 F1=0.8235 sent_em=0.5840 (438/750)
+[best] bert_ln_concat_crf epoch 14/20 global 5250/7500 dev_f1=0.8235 best_dev_f1=0.8291
+epoch 14 done, best dev f1=0.8291 @step 5220, elapsed 20.4 min
+[epoch] bert_ln_concat_crf epoch 14/20 done best_dev_f1=0.8291 @global 5220 elapsed 20.4 min
+[train] bert_ln_concat_crf epoch 15/20 start (best_dev_f1=0.8291)
+epoch 15 step 10/375 global 5260 loss 0.0100
+[train] bert_ln_concat_crf epoch 15/20 step 10/375 global 5260/7500 loss 0.0100
+epoch 15 step 20/375 global 5270 loss 0.0071
+[train] bert_ln_concat_crf epoch 15/20 step 20/375 global 5270/7500 loss 0.0071
+epoch 15 step 30/375 global 5280 loss 0.0560
+[train] bert_ln_concat_crf epoch 15/20 step 30/375 global 5280/7500 loss 0.0560
+epoch 15 step 40/375 global 5290 loss 0.0831
+[train] bert_ln_concat_crf epoch 15/20 step 40/375 global 5290/7500 loss 0.0831
+epoch 15 step 50/375 global 5300 loss 0.0044
+[train] bert_ln_concat_crf epoch 15/20 step 50/375 global 5300/7500 loss 0.0044
+epoch 15 step 60/375 global 5310 loss 0.0691
+[train] bert_ln_concat_crf epoch 15/20 step 60/375 global 5310/7500 loss 0.0691
+[dev] precision=0.8312 recall=0.8129 micro_f1=0.8220 sent_em=0.5800 (435/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8478    0.7647    0.8041       102
+     Location     0.8661    0.8258    0.8455       666
+ Organization     0.7979    0.7143    0.7538       105
+     HeriName     0.8110    0.8443    0.8273       610
+       Person     0.9495    0.8785    0.9126       107
+Craftsmanship     0.8082    0.7952    0.8016       249
+         Time     0.8172    0.8555    0.8359       256
+     Material     0.7411    0.6194    0.6748       134
+
+     micro-f1     0.8312    0.8129    0.8220      2229
+
+[dev] bert_ln_concat_crf P=0.8312 R=0.8129 F1=0.8220 sent_em=0.5800 (435/750)
+[best] bert_ln_concat_crf epoch 15/20 global 5310/7500 dev_f1=0.8220 best_dev_f1=0.8291
+epoch 15 step 70/375 global 5320 loss 0.0209
+[train] bert_ln_concat_crf epoch 15/20 step 70/375 global 5320/7500 loss 0.0209
+epoch 15 step 80/375 global 5330 loss 0.0913
+[train] bert_ln_concat_crf epoch 15/20 step 80/375 global 5330/7500 loss 0.0913
+epoch 15 step 90/375 global 5340 loss 0.0123
+[train] bert_ln_concat_crf epoch 15/20 step 90/375 global 5340/7500 loss 0.0123
+epoch 15 step 100/375 global 5350 loss 0.0043
+[train] bert_ln_concat_crf epoch 15/20 step 100/375 global 5350/7500 loss 0.0043
+epoch 15 step 110/375 global 5360 loss 0.0443
+[train] bert_ln_concat_crf epoch 15/20 step 110/375 global 5360/7500 loss 0.0443
+epoch 15 step 120/375 global 5370 loss 0.0590
+[train] bert_ln_concat_crf epoch 15/20 step 120/375 global 5370/7500 loss 0.0590
+epoch 15 step 130/375 global 5380 loss 0.0299
+[train] bert_ln_concat_crf epoch 15/20 step 130/375 global 5380/7500 loss 0.0299
+epoch 15 step 140/375 global 5390 loss 0.0355
+[train] bert_ln_concat_crf epoch 15/20 step 140/375 global 5390/7500 loss 0.0355
+epoch 15 step 150/375 global 5400 loss 0.0367
+[train] bert_ln_concat_crf epoch 15/20 step 150/375 global 5400/7500 loss 0.0367
+[dev] precision=0.8346 recall=0.8107 micro_f1=0.8225 sent_em=0.5813 (436/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8667    0.7647    0.8125       102
+     Location     0.8708    0.8198    0.8445       666
+ Organization     0.7835    0.7238    0.7525       105
+     HeriName     0.8205    0.8393    0.8298       610
+       Person     0.9400    0.8785    0.9082       107
+Craftsmanship     0.7976    0.7912    0.7944       249
+         Time     0.8271    0.8594    0.8429       256
+     Material     0.7368    0.6269    0.6774       134
+
+     micro-f1     0.8346    0.8107    0.8225      2229
+
+[dev] bert_ln_concat_crf P=0.8346 R=0.8107 F1=0.8225 sent_em=0.5813 (436/750)
+[best] bert_ln_concat_crf epoch 15/20 global 5400/7500 dev_f1=0.8225 best_dev_f1=0.8291
+epoch 15 step 160/375 global 5410 loss 0.0380
+[train] bert_ln_concat_crf epoch 15/20 step 160/375 global 5410/7500 loss 0.0380
+epoch 15 step 170/375 global 5420 loss 0.0068
+[train] bert_ln_concat_crf epoch 15/20 step 170/375 global 5420/7500 loss 0.0068
+epoch 15 step 180/375 global 5430 loss 0.0078
+[train] bert_ln_concat_crf epoch 15/20 step 180/375 global 5430/7500 loss 0.0078
+epoch 15 step 190/375 global 5440 loss 0.0533
+[train] bert_ln_concat_crf epoch 15/20 step 190/375 global 5440/7500 loss 0.0533
+epoch 15 step 200/375 global 5450 loss 0.0265
+[train] bert_ln_concat_crf epoch 15/20 step 200/375 global 5450/7500 loss 0.0265
+epoch 15 step 210/375 global 5460 loss 0.0029
+[train] bert_ln_concat_crf epoch 15/20 step 210/375 global 5460/7500 loss 0.0029
+epoch 15 step 220/375 global 5470 loss 0.0354
+[train] bert_ln_concat_crf epoch 15/20 step 220/375 global 5470/7500 loss 0.0354
+epoch 15 step 230/375 global 5480 loss 0.0297
+[train] bert_ln_concat_crf epoch 15/20 step 230/375 global 5480/7500 loss 0.0297
+epoch 15 step 240/375 global 5490 loss 0.0519
+[train] bert_ln_concat_crf epoch 15/20 step 240/375 global 5490/7500 loss 0.0519
+[dev] precision=0.8345 recall=0.8143 micro_f1=0.8243 sent_em=0.5827 (437/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8652    0.7549    0.8063       102
+     Location     0.8709    0.8303    0.8501       666
+ Organization     0.8065    0.7143    0.7576       105
+     HeriName     0.8063    0.8459    0.8256       610
+       Person     0.9588    0.8692    0.9118       107
+Craftsmanship     0.8122    0.7992    0.8057       249
+         Time     0.8202    0.8555    0.8375       256
+     Material     0.7615    0.6194    0.6831       134
+
+     micro-f1     0.8345    0.8143    0.8243      2229
+
+[dev] bert_ln_concat_crf P=0.8345 R=0.8143 F1=0.8243 sent_em=0.5827 (437/750)
+[best] bert_ln_concat_crf epoch 15/20 global 5490/7500 dev_f1=0.8243 best_dev_f1=0.8291
+epoch 15 step 250/375 global 5500 loss 0.0759
+[train] bert_ln_concat_crf epoch 15/20 step 250/375 global 5500/7500 loss 0.0759
+epoch 15 step 260/375 global 5510 loss 0.0493
+[train] bert_ln_concat_crf epoch 15/20 step 260/375 global 5510/7500 loss 0.0493
+epoch 15 step 270/375 global 5520 loss 0.0428
+[train] bert_ln_concat_crf epoch 15/20 step 270/375 global 5520/7500 loss 0.0428
+epoch 15 step 280/375 global 5530 loss 0.0189
+[train] bert_ln_concat_crf epoch 15/20 step 280/375 global 5530/7500 loss 0.0189
+epoch 15 step 290/375 global 5540 loss 0.0616
+[train] bert_ln_concat_crf epoch 15/20 step 290/375 global 5540/7500 loss 0.0616
+epoch 15 step 300/375 global 5550 loss 0.0136
+[train] bert_ln_concat_crf epoch 15/20 step 300/375 global 5550/7500 loss 0.0136
+epoch 15 step 310/375 global 5560 loss 0.0219
+[train] bert_ln_concat_crf epoch 15/20 step 310/375 global 5560/7500 loss 0.0219
+epoch 15 step 320/375 global 5570 loss 0.0138
+[train] bert_ln_concat_crf epoch 15/20 step 320/375 global 5570/7500 loss 0.0138
+epoch 15 step 330/375 global 5580 loss 0.0139
+[train] bert_ln_concat_crf epoch 15/20 step 330/375 global 5580/7500 loss 0.0139
+[dev] precision=0.8389 recall=0.8107 micro_f1=0.8245 sent_em=0.5867 (440/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8280    0.7549    0.7897       102
+     Location     0.8634    0.8258    0.8442       666
+ Organization     0.8295    0.6952    0.7565       105
+     HeriName     0.8218    0.8541    0.8376       610
+       Person     0.9592    0.8785    0.9171       107
+Craftsmanship     0.8125    0.7831    0.7975       249
+         Time     0.8321    0.8516    0.8417       256
+     Material     0.7745    0.5896    0.6695       134
+
+     micro-f1     0.8389    0.8107    0.8245      2229
+
+[dev] bert_ln_concat_crf P=0.8389 R=0.8107 F1=0.8245 sent_em=0.5867 (440/750)
+[best] bert_ln_concat_crf epoch 15/20 global 5580/7500 dev_f1=0.8245 best_dev_f1=0.8291
+epoch 15 step 340/375 global 5590 loss 0.0351
+[train] bert_ln_concat_crf epoch 15/20 step 340/375 global 5590/7500 loss 0.0351
+epoch 15 step 350/375 global 5600 loss 0.0803
+[train] bert_ln_concat_crf epoch 15/20 step 350/375 global 5600/7500 loss 0.0803
+epoch 15 step 360/375 global 5610 loss 0.0601
+[train] bert_ln_concat_crf epoch 15/20 step 360/375 global 5610/7500 loss 0.0601
+epoch 15 step 370/375 global 5620 loss 0.0974
+[train] bert_ln_concat_crf epoch 15/20 step 370/375 global 5620/7500 loss 0.0974
+[dev] precision=0.8354 recall=0.8174 micro_f1=0.8263 sent_em=0.5867 (440/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8556    0.7549    0.8021       102
+     Location     0.8631    0.8333    0.8480       666
+ Organization     0.7895    0.7143    0.7500       105
+     HeriName     0.8193    0.8475    0.8332       610
+       Person     0.9417    0.9065    0.9238       107
+Craftsmanship     0.8097    0.8032    0.8065       249
+         Time     0.8308    0.8633    0.8467       256
+     Material     0.7547    0.5970    0.6667       134
+
+     micro-f1     0.8354    0.8174    0.8263      2229
+
+[dev] bert_ln_concat_crf P=0.8354 R=0.8174 F1=0.8263 sent_em=0.5867 (440/750)
+[best] bert_ln_concat_crf epoch 15/20 global 5625/7500 dev_f1=0.8263 best_dev_f1=0.8291
+epoch 15 done, best dev f1=0.8291 @step 5220, elapsed 21.8 min
+[epoch] bert_ln_concat_crf epoch 15/20 done best_dev_f1=0.8291 @global 5220 elapsed 21.8 min
+[train] bert_ln_concat_crf epoch 16/20 start (best_dev_f1=0.8291)
+epoch 16 step 5/375 global 5630 loss 0.0055
+[train] bert_ln_concat_crf epoch 16/20 step 5/375 global 5630/7500 loss 0.0055
+epoch 16 step 15/375 global 5640 loss 0.0336
+[train] bert_ln_concat_crf epoch 16/20 step 15/375 global 5640/7500 loss 0.0336
+epoch 16 step 25/375 global 5650 loss 0.0426
+[train] bert_ln_concat_crf epoch 16/20 step 25/375 global 5650/7500 loss 0.0426
+epoch 16 step 35/375 global 5660 loss 0.0033
+[train] bert_ln_concat_crf epoch 16/20 step 35/375 global 5660/7500 loss 0.0033
+epoch 16 step 45/375 global 5670 loss 0.0063
+[train] bert_ln_concat_crf epoch 16/20 step 45/375 global 5670/7500 loss 0.0063
+[dev] precision=0.8344 recall=0.8161 micro_f1=0.8251 sent_em=0.5853 (439/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8636    0.7451    0.8000       102
+     Location     0.8638    0.8378    0.8506       666
+ Organization     0.7812    0.7143    0.7463       105
+     HeriName     0.8229    0.8377    0.8302       610
+       Person     0.9505    0.8972    0.9231       107
+Craftsmanship     0.7992    0.7992    0.7992       249
+         Time     0.8277    0.8633    0.8451       256
+     Material     0.7411    0.6194    0.6748       134
+
+     micro-f1     0.8344    0.8161    0.8251      2229
+
+[dev] bert_ln_concat_crf P=0.8344 R=0.8161 F1=0.8251 sent_em=0.5853 (439/750)
+[best] bert_ln_concat_crf epoch 16/20 global 5670/7500 dev_f1=0.8251 best_dev_f1=0.8291
+epoch 16 step 55/375 global 5680 loss 0.0035
+[train] bert_ln_concat_crf epoch 16/20 step 55/375 global 5680/7500 loss 0.0035
+epoch 16 step 65/375 global 5690 loss 0.0120
+[train] bert_ln_concat_crf epoch 16/20 step 65/375 global 5690/7500 loss 0.0120
+epoch 16 step 75/375 global 5700 loss 0.1250
+[train] bert_ln_concat_crf epoch 16/20 step 75/375 global 5700/7500 loss 0.1250
+epoch 16 step 85/375 global 5710 loss 0.0226
+[train] bert_ln_concat_crf epoch 16/20 step 85/375 global 5710/7500 loss 0.0226
+epoch 16 step 95/375 global 5720 loss 0.0031
+[train] bert_ln_concat_crf epoch 16/20 step 95/375 global 5720/7500 loss 0.0031
+epoch 16 step 105/375 global 5730 loss 0.0495
+[train] bert_ln_concat_crf epoch 16/20 step 105/375 global 5730/7500 loss 0.0495
+epoch 16 step 115/375 global 5740 loss 0.0089
+[train] bert_ln_concat_crf epoch 16/20 step 115/375 global 5740/7500 loss 0.0089
+epoch 16 step 125/375 global 5750 loss 0.0301
+[train] bert_ln_concat_crf epoch 16/20 step 125/375 global 5750/7500 loss 0.0301
+epoch 16 step 135/375 global 5760 loss 0.0198
+[train] bert_ln_concat_crf epoch 16/20 step 135/375 global 5760/7500 loss 0.0198
+[dev] precision=0.8356 recall=0.8120 micro_f1=0.8237 sent_em=0.5787 (434/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8750    0.7549    0.8105       102
+     Location     0.8659    0.8243    0.8446       666
+ Organization     0.8068    0.6762    0.7358       105
+     HeriName     0.8109    0.8508    0.8304       610
+       Person     0.9320    0.8972    0.9143       107
+Craftsmanship     0.8193    0.7831    0.8008       249
+         Time     0.8259    0.8711    0.8479       256
+     Material     0.7619    0.5970    0.6695       134
+
+     micro-f1     0.8356    0.8120    0.8237      2229
+
+[dev] bert_ln_concat_crf P=0.8356 R=0.8120 F1=0.8237 sent_em=0.5787 (434/750)
+[best] bert_ln_concat_crf epoch 16/20 global 5760/7500 dev_f1=0.8237 best_dev_f1=0.8291
+epoch 16 step 145/375 global 5770 loss 0.0738
+[train] bert_ln_concat_crf epoch 16/20 step 145/375 global 5770/7500 loss 0.0738
+epoch 16 step 155/375 global 5780 loss 0.0793
+[train] bert_ln_concat_crf epoch 16/20 step 155/375 global 5780/7500 loss 0.0793
+epoch 16 step 165/375 global 5790 loss 0.0588
+[train] bert_ln_concat_crf epoch 16/20 step 165/375 global 5790/7500 loss 0.0588
+epoch 16 step 175/375 global 5800 loss 0.0734
+[train] bert_ln_concat_crf epoch 16/20 step 175/375 global 5800/7500 loss 0.0734
+epoch 16 step 185/375 global 5810 loss 0.0054
+[train] bert_ln_concat_crf epoch 16/20 step 185/375 global 5810/7500 loss 0.0054
+epoch 16 step 195/375 global 5820 loss 0.0044
+[train] bert_ln_concat_crf epoch 16/20 step 195/375 global 5820/7500 loss 0.0044
+epoch 16 step 205/375 global 5830 loss 0.0086
+[train] bert_ln_concat_crf epoch 16/20 step 205/375 global 5830/7500 loss 0.0086
+epoch 16 step 215/375 global 5840 loss 0.0279
+[train] bert_ln_concat_crf epoch 16/20 step 215/375 global 5840/7500 loss 0.0279
+epoch 16 step 225/375 global 5850 loss 0.0027
+[train] bert_ln_concat_crf epoch 16/20 step 225/375 global 5850/7500 loss 0.0027
+[dev] precision=0.8408 recall=0.8152 micro_f1=0.8278 sent_em=0.5800 (435/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8750    0.7549    0.8105       102
+     Location     0.8758    0.8258    0.8501       666
+ Organization     0.7789    0.7048    0.7400       105
+     HeriName     0.8272    0.8475    0.8372       610
+       Person     0.9406    0.8879    0.9135       107
+Craftsmanship     0.8057    0.7992    0.8024       249
+         Time     0.8185    0.8633    0.8403       256
+     Material     0.7850    0.6269    0.6971       134
+
+     micro-f1     0.8408    0.8152    0.8278      2229
+
+[dev] bert_ln_concat_crf P=0.8408 R=0.8152 F1=0.8278 sent_em=0.5800 (435/750)
+[best] bert_ln_concat_crf epoch 16/20 global 5850/7500 dev_f1=0.8278 best_dev_f1=0.8291
+epoch 16 step 235/375 global 5860 loss 0.0575
+[train] bert_ln_concat_crf epoch 16/20 step 235/375 global 5860/7500 loss 0.0575
+epoch 16 step 245/375 global 5870 loss 0.0024
+[train] bert_ln_concat_crf epoch 16/20 step 245/375 global 5870/7500 loss 0.0024
+epoch 16 step 255/375 global 5880 loss 0.0226
+[train] bert_ln_concat_crf epoch 16/20 step 255/375 global 5880/7500 loss 0.0226
+epoch 16 step 265/375 global 5890 loss 0.0536
+[train] bert_ln_concat_crf epoch 16/20 step 265/375 global 5890/7500 loss 0.0536
+epoch 16 step 275/375 global 5900 loss 0.0289
+[train] bert_ln_concat_crf epoch 16/20 step 275/375 global 5900/7500 loss 0.0289
+epoch 16 step 285/375 global 5910 loss 0.0529
+[train] bert_ln_concat_crf epoch 16/20 step 285/375 global 5910/7500 loss 0.0529
+epoch 16 step 295/375 global 5920 loss 0.0042
+[train] bert_ln_concat_crf epoch 16/20 step 295/375 global 5920/7500 loss 0.0042
+epoch 16 step 305/375 global 5930 loss 0.0317
+[train] bert_ln_concat_crf epoch 16/20 step 305/375 global 5930/7500 loss 0.0317
+epoch 16 step 315/375 global 5940 loss 0.0280
+[train] bert_ln_concat_crf epoch 16/20 step 315/375 global 5940/7500 loss 0.0280
+[dev] precision=0.8453 recall=0.8138 micro_f1=0.8293 sent_em=0.5893 (442/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8750    0.7549    0.8105       102
+     Location     0.8808    0.8318    0.8556       666
+ Organization     0.7935    0.6952    0.7411       105
+     HeriName     0.8235    0.8492    0.8362       610
+       Person     0.9320    0.8972    0.9143       107
+Craftsmanship     0.8159    0.7831    0.7992       249
+         Time     0.8352    0.8516    0.8433       256
+     Material     0.7905    0.6194    0.6946       134
+
+     micro-f1     0.8453    0.8138    0.8293      2229
+
+[dev] bert_ln_concat_crf P=0.8453 R=0.8138 F1=0.8293 sent_em=0.5893 (442/750)
+[best] bert_ln_concat_crf epoch 16/20 global 5940/7500 dev_f1=0.8293 best_dev_f1=0.8293 *
+Saving model checkpoint to _ablation/checkpoints/seed_789/bert_ln_concat_crf (step=5940)
+epoch 16 step 325/375 global 5950 loss 0.0361
+[train] bert_ln_concat_crf epoch 16/20 step 325/375 global 5950/7500 loss 0.0361
+epoch 16 step 335/375 global 5960 loss 0.0233
+[train] bert_ln_concat_crf epoch 16/20 step 335/375 global 5960/7500 loss 0.0233
+epoch 16 step 345/375 global 5970 loss 0.0119
+[train] bert_ln_concat_crf epoch 16/20 step 345/375 global 5970/7500 loss 0.0119
+epoch 16 step 355/375 global 5980 loss 0.0027
+[train] bert_ln_concat_crf epoch 16/20 step 355/375 global 5980/7500 loss 0.0027
+epoch 16 step 365/375 global 5990 loss 0.0301
+[train] bert_ln_concat_crf epoch 16/20 step 365/375 global 5990/7500 loss 0.0301
+epoch 16 step 375/375 global 6000 loss 0.0083
+[train] bert_ln_concat_crf epoch 16/20 step 375/375 global 6000/7500 loss 0.0083
+[dev] precision=0.8428 recall=0.8129 micro_f1=0.8276 sent_em=0.5893 (442/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8652    0.7549    0.8063       102
+     Location     0.8742    0.8348    0.8541       666
+ Organization     0.7812    0.7143    0.7463       105
+     HeriName     0.8215    0.8377    0.8295       610
+       Person     0.9327    0.9065    0.9194       107
+Craftsmanship     0.8125    0.7831    0.7975       249
+         Time     0.8295    0.8555    0.8423       256
+     Material     0.8283    0.6119    0.7039       134
+
+     micro-f1     0.8428    0.8129    0.8276      2229
+
+[dev] bert_ln_concat_crf P=0.8428 R=0.8129 F1=0.8276 sent_em=0.5893 (442/750)
+[best] bert_ln_concat_crf epoch 16/20 global 6000/7500 dev_f1=0.8276 best_dev_f1=0.8293
+epoch 16 done, best dev f1=0.8293 @step 5940, elapsed 23.2 min
+[epoch] bert_ln_concat_crf epoch 16/20 done best_dev_f1=0.8293 @global 5940 elapsed 23.2 min
+[train] bert_ln_concat_crf epoch 17/20 start (best_dev_f1=0.8293)
+epoch 17 step 10/375 global 6010 loss 0.0155
+[train] bert_ln_concat_crf epoch 17/20 step 10/375 global 6010/7500 loss 0.0155
+epoch 17 step 20/375 global 6020 loss 0.0040
+[train] bert_ln_concat_crf epoch 17/20 step 20/375 global 6020/7500 loss 0.0040
+epoch 17 step 30/375 global 6030 loss 0.0755
+[train] bert_ln_concat_crf epoch 17/20 step 30/375 global 6030/7500 loss 0.0755
+[dev] precision=0.8433 recall=0.8134 micro_f1=0.8280 sent_em=0.5907 (443/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8511    0.7843    0.8163       102
+     Location     0.8742    0.8348    0.8541       666
+ Organization     0.7849    0.6952    0.7374       105
+     HeriName     0.8250    0.8344    0.8297       610
+       Person     0.9417    0.9065    0.9238       107
+Craftsmanship     0.8107    0.7912    0.8008       249
+         Time     0.8295    0.8555    0.8423       256
+     Material     0.8200    0.6119    0.7009       134
+
+     micro-f1     0.8433    0.8134    0.8280      2229
+
+[dev] bert_ln_concat_crf P=0.8433 R=0.8134 F1=0.8280 sent_em=0.5907 (443/750)
+[best] bert_ln_concat_crf epoch 17/20 global 6030/7500 dev_f1=0.8280 best_dev_f1=0.8293
+epoch 17 step 40/375 global 6040 loss 0.0650
+[train] bert_ln_concat_crf epoch 17/20 step 40/375 global 6040/7500 loss 0.0650
+epoch 17 step 50/375 global 6050 loss 0.0211
+[train] bert_ln_concat_crf epoch 17/20 step 50/375 global 6050/7500 loss 0.0211
+epoch 17 step 60/375 global 6060 loss 0.0086
+[train] bert_ln_concat_crf epoch 17/20 step 60/375 global 6060/7500 loss 0.0086
+epoch 17 step 70/375 global 6070 loss 0.0104
+[train] bert_ln_concat_crf epoch 17/20 step 70/375 global 6070/7500 loss 0.0104
+epoch 17 step 80/375 global 6080 loss 0.0295
+[train] bert_ln_concat_crf epoch 17/20 step 80/375 global 6080/7500 loss 0.0295
+epoch 17 step 90/375 global 6090 loss 0.0501
+[train] bert_ln_concat_crf epoch 17/20 step 90/375 global 6090/7500 loss 0.0501
+epoch 17 step 100/375 global 6100 loss 0.0260
+[train] bert_ln_concat_crf epoch 17/20 step 100/375 global 6100/7500 loss 0.0260
+epoch 17 step 110/375 global 6110 loss 0.0144
+[train] bert_ln_concat_crf epoch 17/20 step 110/375 global 6110/7500 loss 0.0144
+epoch 17 step 120/375 global 6120 loss 0.0324
+[train] bert_ln_concat_crf epoch 17/20 step 120/375 global 6120/7500 loss 0.0324
+[dev] precision=0.8438 recall=0.8165 micro_f1=0.8299 sent_em=0.5933 (445/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8736    0.7451    0.8042       102
+     Location     0.8790    0.8288    0.8532       666
+ Organization     0.7684    0.6952    0.7300       105
+     HeriName     0.8275    0.8492    0.8382       610
+       Person     0.9406    0.8879    0.9135       107
+Craftsmanship     0.8008    0.8072    0.8040       249
+         Time     0.8308    0.8633    0.8467       256
+     Material     0.8155    0.6269    0.7089       134
+
+     micro-f1     0.8438    0.8165    0.8299      2229
+
+[dev] bert_ln_concat_crf P=0.8438 R=0.8165 F1=0.8299 sent_em=0.5933 (445/750)
+[best] bert_ln_concat_crf epoch 17/20 global 6120/7500 dev_f1=0.8299 best_dev_f1=0.8299 *
+Saving model checkpoint to _ablation/checkpoints/seed_789/bert_ln_concat_crf (step=6120)
+epoch 17 step 130/375 global 6130 loss 0.0220
+[train] bert_ln_concat_crf epoch 17/20 step 130/375 global 6130/7500 loss 0.0220
+epoch 17 step 140/375 global 6140 loss 0.0343
+[train] bert_ln_concat_crf epoch 17/20 step 140/375 global 6140/7500 loss 0.0343
+epoch 17 step 150/375 global 6150 loss 0.0038
+[train] bert_ln_concat_crf epoch 17/20 step 150/375 global 6150/7500 loss 0.0038
+epoch 17 step 160/375 global 6160 loss 0.0527
+[train] bert_ln_concat_crf epoch 17/20 step 160/375 global 6160/7500 loss 0.0527
+epoch 17 step 170/375 global 6170 loss 0.0020
+[train] bert_ln_concat_crf epoch 17/20 step 170/375 global 6170/7500 loss 0.0020
+epoch 17 step 180/375 global 6180 loss 0.0501
+[train] bert_ln_concat_crf epoch 17/20 step 180/375 global 6180/7500 loss 0.0501
+epoch 17 step 190/375 global 6190 loss 0.0595
+[train] bert_ln_concat_crf epoch 17/20 step 190/375 global 6190/7500 loss 0.0595
+epoch 17 step 200/375 global 6200 loss 0.0018
+[train] bert_ln_concat_crf epoch 17/20 step 200/375 global 6200/7500 loss 0.0018
+epoch 17 step 210/375 global 6210 loss 0.0850
+[train] bert_ln_concat_crf epoch 17/20 step 210/375 global 6210/7500 loss 0.0850
+[dev] precision=0.8460 recall=0.8111 micro_f1=0.8282 sent_em=0.5920 (444/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8621    0.7353    0.7937       102
+     Location     0.8732    0.8378    0.8552       666
+ Organization     0.7895    0.7143    0.7500       105
+     HeriName     0.8361    0.8361    0.8361       610
+       Person     0.9406    0.8879    0.9135       107
+Craftsmanship     0.8025    0.7831    0.7927       249
+         Time     0.8333    0.8594    0.8462       256
+     Material     0.8163    0.5970    0.6897       134
+
+     micro-f1     0.8460    0.8111    0.8282      2229
+
+[dev] bert_ln_concat_crf P=0.8460 R=0.8111 F1=0.8282 sent_em=0.5920 (444/750)
+[best] bert_ln_concat_crf epoch 17/20 global 6210/7500 dev_f1=0.8282 best_dev_f1=0.8299
+epoch 17 step 220/375 global 6220 loss 0.0064
+[train] bert_ln_concat_crf epoch 17/20 step 220/375 global 6220/7500 loss 0.0064
+epoch 17 step 230/375 global 6230 loss 0.0367
+[train] bert_ln_concat_crf epoch 17/20 step 230/375 global 6230/7500 loss 0.0367
+epoch 17 step 240/375 global 6240 loss 0.0062
+[train] bert_ln_concat_crf epoch 17/20 step 240/375 global 6240/7500 loss 0.0062
+epoch 17 step 250/375 global 6250 loss 0.0029
+[train] bert_ln_concat_crf epoch 17/20 step 250/375 global 6250/7500 loss 0.0029
+epoch 17 step 260/375 global 6260 loss 0.0252
+[train] bert_ln_concat_crf epoch 17/20 step 260/375 global 6260/7500 loss 0.0252
+epoch 17 step 270/375 global 6270 loss 0.0064
+[train] bert_ln_concat_crf epoch 17/20 step 270/375 global 6270/7500 loss 0.0064
+epoch 17 step 280/375 global 6280 loss 0.0061
+[train] bert_ln_concat_crf epoch 17/20 step 280/375 global 6280/7500 loss 0.0061
+epoch 17 step 290/375 global 6290 loss 0.0069
+[train] bert_ln_concat_crf epoch 17/20 step 290/375 global 6290/7500 loss 0.0069
+epoch 17 step 300/375 global 6300 loss 0.0067
+[train] bert_ln_concat_crf epoch 17/20 step 300/375 global 6300/7500 loss 0.0067
+[dev] precision=0.8451 recall=0.8197 micro_f1=0.8322 sent_em=0.5947 (446/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8837    0.7451    0.8085       102
+     Location     0.8795    0.8438    0.8613       666
+ Organization     0.8111    0.6952    0.7487       105
+     HeriName     0.8196    0.8492    0.8341       610
+       Person     0.9500    0.8879    0.9179       107
+Craftsmanship     0.8065    0.8032    0.8048       249
+         Time     0.8308    0.8633    0.8467       256
+     Material     0.8119    0.6119    0.6979       134
+
+     micro-f1     0.8451    0.8197    0.8322      2229
+
+[dev] bert_ln_concat_crf P=0.8451 R=0.8197 F1=0.8322 sent_em=0.5947 (446/750)
+[best] bert_ln_concat_crf epoch 17/20 global 6300/7500 dev_f1=0.8322 best_dev_f1=0.8322 *
+Saving model checkpoint to _ablation/checkpoints/seed_789/bert_ln_concat_crf (step=6300)
+epoch 17 step 310/375 global 6310 loss 0.0357
+[train] bert_ln_concat_crf epoch 17/20 step 310/375 global 6310/7500 loss 0.0357
+epoch 17 step 320/375 global 6320 loss 0.0201
+[train] bert_ln_concat_crf epoch 17/20 step 320/375 global 6320/7500 loss 0.0201
+epoch 17 step 330/375 global 6330 loss 0.0264
+[train] bert_ln_concat_crf epoch 17/20 step 330/375 global 6330/7500 loss 0.0264
+epoch 17 step 340/375 global 6340 loss 0.0114
+[train] bert_ln_concat_crf epoch 17/20 step 340/375 global 6340/7500 loss 0.0114
+epoch 17 step 350/375 global 6350 loss 0.0357
+[train] bert_ln_concat_crf epoch 17/20 step 350/375 global 6350/7500 loss 0.0357
+epoch 17 step 360/375 global 6360 loss 0.0372
+[train] bert_ln_concat_crf epoch 17/20 step 360/375 global 6360/7500 loss 0.0372
+epoch 17 step 370/375 global 6370 loss 0.0020
+[train] bert_ln_concat_crf epoch 17/20 step 370/375 global 6370/7500 loss 0.0020
+[dev] precision=0.8420 recall=0.8174 micro_f1=0.8295 sent_em=0.5893 (442/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8636    0.7451    0.8000       102
+     Location     0.8734    0.8393    0.8560       666
+ Organization     0.8043    0.7048    0.7513       105
+     HeriName     0.8193    0.8475    0.8332       610
+       Person     0.9505    0.8972    0.9231       107
+Craftsmanship     0.8099    0.7871    0.7984       249
+         Time     0.8340    0.8633    0.8484       256
+     Material     0.7905    0.6194    0.6946       134
+
+     micro-f1     0.8420    0.8174    0.8295      2229
+
+[dev] bert_ln_concat_crf P=0.8420 R=0.8174 F1=0.8295 sent_em=0.5893 (442/750)
+[best] bert_ln_concat_crf epoch 17/20 global 6375/7500 dev_f1=0.8295 best_dev_f1=0.8322
+epoch 17 done, best dev f1=0.8322 @step 6300, elapsed 24.7 min
+[epoch] bert_ln_concat_crf epoch 17/20 done best_dev_f1=0.8322 @global 6300 elapsed 24.7 min
+[train] bert_ln_concat_crf epoch 18/20 start (best_dev_f1=0.8322)
+epoch 18 step 5/375 global 6380 loss 0.0048
+[train] bert_ln_concat_crf epoch 18/20 step 5/375 global 6380/7500 loss 0.0048
+epoch 18 step 15/375 global 6390 loss 0.0024
+[train] bert_ln_concat_crf epoch 18/20 step 15/375 global 6390/7500 loss 0.0024
+[dev] precision=0.8424 recall=0.8179 micro_f1=0.8300 sent_em=0.5907 (443/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8667    0.7647    0.8125       102
+     Location     0.8707    0.8393    0.8547       666
+ Organization     0.7872    0.7048    0.7437       105
+     HeriName     0.8230    0.8459    0.8343       610
+       Person     0.9505    0.8972    0.9231       107
+Craftsmanship     0.8133    0.7871    0.8000       249
+         Time     0.8340    0.8633    0.8484       256
+     Material     0.7981    0.6194    0.6975       134
+
+     micro-f1     0.8424    0.8179    0.8300      2229
+
+[dev] bert_ln_concat_crf P=0.8424 R=0.8179 F1=0.8300 sent_em=0.5907 (443/750)
+[best] bert_ln_concat_crf epoch 18/20 global 6390/7500 dev_f1=0.8300 best_dev_f1=0.8322
+epoch 18 step 25/375 global 6400 loss 0.0096
+[train] bert_ln_concat_crf epoch 18/20 step 25/375 global 6400/7500 loss 0.0096
+epoch 18 step 35/375 global 6410 loss 0.0041
+[train] bert_ln_concat_crf epoch 18/20 step 35/375 global 6410/7500 loss 0.0041
+epoch 18 step 45/375 global 6420 loss 0.0109
+[train] bert_ln_concat_crf epoch 18/20 step 45/375 global 6420/7500 loss 0.0109
+epoch 18 step 55/375 global 6430 loss 0.1194
+[train] bert_ln_concat_crf epoch 18/20 step 55/375 global 6430/7500 loss 0.1194
+epoch 18 step 65/375 global 6440 loss 0.0353
+[train] bert_ln_concat_crf epoch 18/20 step 65/375 global 6440/7500 loss 0.0353
+epoch 18 step 75/375 global 6450 loss 0.0029
+[train] bert_ln_concat_crf epoch 18/20 step 75/375 global 6450/7500 loss 0.0029
+epoch 18 step 85/375 global 6460 loss 0.0604
+[train] bert_ln_concat_crf epoch 18/20 step 85/375 global 6460/7500 loss 0.0604
+epoch 18 step 95/375 global 6470 loss 0.0028
+[train] bert_ln_concat_crf epoch 18/20 step 95/375 global 6470/7500 loss 0.0028
+epoch 18 step 105/375 global 6480 loss 0.0020
+[train] bert_ln_concat_crf epoch 18/20 step 105/375 global 6480/7500 loss 0.0020
+[dev] precision=0.8453 recall=0.8161 micro_f1=0.8304 sent_em=0.5947 (446/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8750    0.7549    0.8105       102
+     Location     0.8746    0.8378    0.8558       666
+ Organization     0.8222    0.7048    0.7590       105
+     HeriName     0.8211    0.8426    0.8317       610
+       Person     0.9505    0.8972    0.9231       107
+Craftsmanship     0.8112    0.8112    0.8112       249
+         Time     0.8333    0.8594    0.8462       256
+     Material     0.8125    0.5821    0.6783       134
+
+     micro-f1     0.8453    0.8161    0.8304      2229
+
+[dev] bert_ln_concat_crf P=0.8453 R=0.8161 F1=0.8304 sent_em=0.5947 (446/750)
+[best] bert_ln_concat_crf epoch 18/20 global 6480/7500 dev_f1=0.8304 best_dev_f1=0.8322
+epoch 18 step 115/375 global 6490 loss 0.0054
+[train] bert_ln_concat_crf epoch 18/20 step 115/375 global 6490/7500 loss 0.0054
+epoch 18 step 125/375 global 6500 loss 0.0337
+[train] bert_ln_concat_crf epoch 18/20 step 125/375 global 6500/7500 loss 0.0337
+epoch 18 step 135/375 global 6510 loss 0.0133
+[train] bert_ln_concat_crf epoch 18/20 step 135/375 global 6510/7500 loss 0.0133
+epoch 18 step 145/375 global 6520 loss 0.0214
+[train] bert_ln_concat_crf epoch 18/20 step 145/375 global 6520/7500 loss 0.0214
+epoch 18 step 155/375 global 6530 loss 0.0122
+[train] bert_ln_concat_crf epoch 18/20 step 155/375 global 6530/7500 loss 0.0122
+epoch 18 step 165/375 global 6540 loss 0.0012
+[train] bert_ln_concat_crf epoch 18/20 step 165/375 global 6540/7500 loss 0.0012
+epoch 18 step 175/375 global 6550 loss 0.0161
+[train] bert_ln_concat_crf epoch 18/20 step 175/375 global 6550/7500 loss 0.0161
+epoch 18 step 185/375 global 6560 loss 0.0096
+[train] bert_ln_concat_crf epoch 18/20 step 185/375 global 6560/7500 loss 0.0096
+epoch 18 step 195/375 global 6570 loss 0.0049
+[train] bert_ln_concat_crf epoch 18/20 step 195/375 global 6570/7500 loss 0.0049
+[dev] precision=0.8377 recall=0.8174 micro_f1=0.8274 sent_em=0.5853 (439/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8824    0.7353    0.8021       102
+     Location     0.8694    0.8393    0.8541       666
+ Organization     0.8132    0.7048    0.7551       105
+     HeriName     0.8091    0.8475    0.8279       610
+       Person     0.9600    0.8972    0.9275       107
+Craftsmanship     0.7961    0.8153    0.8056       249
+         Time     0.8333    0.8594    0.8462       256
+     Material     0.7959    0.5821    0.6724       134
+
+     micro-f1     0.8377    0.8174    0.8274      2229
+
+[dev] bert_ln_concat_crf P=0.8377 R=0.8174 F1=0.8274 sent_em=0.5853 (439/750)
+[best] bert_ln_concat_crf epoch 18/20 global 6570/7500 dev_f1=0.8274 best_dev_f1=0.8322
+epoch 18 step 205/375 global 6580 loss 0.0081
+[train] bert_ln_concat_crf epoch 18/20 step 205/375 global 6580/7500 loss 0.0081
+epoch 18 step 215/375 global 6590 loss 0.0398
+[train] bert_ln_concat_crf epoch 18/20 step 215/375 global 6590/7500 loss 0.0398
+epoch 18 step 225/375 global 6600 loss 0.0314
+[train] bert_ln_concat_crf epoch 18/20 step 225/375 global 6600/7500 loss 0.0314
+epoch 18 step 235/375 global 6610 loss 0.0151
+[train] bert_ln_concat_crf epoch 18/20 step 235/375 global 6610/7500 loss 0.0151
+epoch 18 step 245/375 global 6620 loss 0.0198
+[train] bert_ln_concat_crf epoch 18/20 step 245/375 global 6620/7500 loss 0.0198
+epoch 18 step 255/375 global 6630 loss 0.0290
+[train] bert_ln_concat_crf epoch 18/20 step 255/375 global 6630/7500 loss 0.0290
+epoch 18 step 265/375 global 6640 loss 0.0144
+[train] bert_ln_concat_crf epoch 18/20 step 265/375 global 6640/7500 loss 0.0144
+epoch 18 step 275/375 global 6650 loss 0.0071
+[train] bert_ln_concat_crf epoch 18/20 step 275/375 global 6650/7500 loss 0.0071
+epoch 18 step 285/375 global 6660 loss 0.0026
+[train] bert_ln_concat_crf epoch 18/20 step 285/375 global 6660/7500 loss 0.0026
+[dev] precision=0.8411 recall=0.8143 micro_f1=0.8274 sent_em=0.5880 (441/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8824    0.7353    0.8021       102
+     Location     0.8728    0.8348    0.8534       666
+ Organization     0.8022    0.6952    0.7449       105
+     HeriName     0.8230    0.8459    0.8343       610
+       Person     0.9500    0.8879    0.9179       107
+Craftsmanship     0.7960    0.7992    0.7976       249
+         Time     0.8271    0.8594    0.8429       256
+     Material     0.7941    0.6045    0.6864       134
+
+     micro-f1     0.8411    0.8143    0.8274      2229
+
+[dev] bert_ln_concat_crf P=0.8411 R=0.8143 F1=0.8274 sent_em=0.5880 (441/750)
+[best] bert_ln_concat_crf epoch 18/20 global 6660/7500 dev_f1=0.8274 best_dev_f1=0.8322
+epoch 18 step 295/375 global 6670 loss 0.0124
+[train] bert_ln_concat_crf epoch 18/20 step 295/375 global 6670/7500 loss 0.0124
+epoch 18 step 305/375 global 6680 loss 0.0572
+[train] bert_ln_concat_crf epoch 18/20 step 305/375 global 6680/7500 loss 0.0572
+epoch 18 step 315/375 global 6690 loss 0.0463
+[train] bert_ln_concat_crf epoch 18/20 step 315/375 global 6690/7500 loss 0.0463
+epoch 18 step 325/375 global 6700 loss 0.0028
+[train] bert_ln_concat_crf epoch 18/20 step 325/375 global 6700/7500 loss 0.0028
+epoch 18 step 335/375 global 6710 loss 0.0062
+[train] bert_ln_concat_crf epoch 18/20 step 335/375 global 6710/7500 loss 0.0062
+epoch 18 step 345/375 global 6720 loss 0.0041
+[train] bert_ln_concat_crf epoch 18/20 step 345/375 global 6720/7500 loss 0.0041
+epoch 18 step 355/375 global 6730 loss 0.0100
+[train] bert_ln_concat_crf epoch 18/20 step 355/375 global 6730/7500 loss 0.0100
+epoch 18 step 365/375 global 6740 loss 0.0027
+[train] bert_ln_concat_crf epoch 18/20 step 365/375 global 6740/7500 loss 0.0027
+epoch 18 step 375/375 global 6750 loss 0.0104
+[train] bert_ln_concat_crf epoch 18/20 step 375/375 global 6750/7500 loss 0.0104
+[dev] precision=0.8414 recall=0.8165 micro_f1=0.8288 sent_em=0.5907 (443/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8824    0.7353    0.8021       102
+     Location     0.8690    0.8363    0.8523       666
+ Organization     0.8022    0.6952    0.7449       105
+     HeriName     0.8267    0.8525    0.8394       610
+       Person     0.9500    0.8879    0.9179       107
+Craftsmanship     0.8008    0.7912    0.7960       249
+         Time     0.8277    0.8633    0.8451       256
+     Material     0.7885    0.6119    0.6891       134
+
+     micro-f1     0.8414    0.8165    0.8288      2229
+
+[dev] bert_ln_concat_crf P=0.8414 R=0.8165 F1=0.8288 sent_em=0.5907 (443/750)
+[best] bert_ln_concat_crf epoch 18/20 global 6750/7500 dev_f1=0.8288 best_dev_f1=0.8322
+epoch 18 done, best dev f1=0.8322 @step 6300, elapsed 26.1 min
+[epoch] bert_ln_concat_crf epoch 18/20 done best_dev_f1=0.8322 @global 6300 elapsed 26.1 min
+[train] bert_ln_concat_crf epoch 19/20 start (best_dev_f1=0.8322)
+epoch 19 step 10/375 global 6760 loss 0.0043
+[train] bert_ln_concat_crf epoch 19/20 step 10/375 global 6760/7500 loss 0.0043
+epoch 19 step 20/375 global 6770 loss 0.0069
+[train] bert_ln_concat_crf epoch 19/20 step 20/375 global 6770/7500 loss 0.0069
+epoch 19 step 30/375 global 6780 loss 0.0304
+[train] bert_ln_concat_crf epoch 19/20 step 30/375 global 6780/7500 loss 0.0304
+epoch 19 step 40/375 global 6790 loss 0.0043
+[train] bert_ln_concat_crf epoch 19/20 step 40/375 global 6790/7500 loss 0.0043
+epoch 19 step 50/375 global 6800 loss 0.0019
+[train] bert_ln_concat_crf epoch 19/20 step 50/375 global 6800/7500 loss 0.0019
+epoch 19 step 60/375 global 6810 loss 0.0207
+[train] bert_ln_concat_crf epoch 19/20 step 60/375 global 6810/7500 loss 0.0207
+epoch 19 step 70/375 global 6820 loss 0.0164
+[train] bert_ln_concat_crf epoch 19/20 step 70/375 global 6820/7500 loss 0.0164
+epoch 19 step 80/375 global 6830 loss 0.0015
+[train] bert_ln_concat_crf epoch 19/20 step 80/375 global 6830/7500 loss 0.0015
+epoch 19 step 90/375 global 6840 loss 0.0083
+[train] bert_ln_concat_crf epoch 19/20 step 90/375 global 6840/7500 loss 0.0083
+[dev] precision=0.8444 recall=0.8156 micro_f1=0.8298 sent_em=0.5960 (447/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8837    0.7451    0.8085       102
+     Location     0.8730    0.8363    0.8543       666
+ Organization     0.8202    0.6952    0.7526       105
+     HeriName     0.8328    0.8492    0.8409       610
+       Person     0.9500    0.8879    0.9179       107
+Craftsmanship     0.7795    0.7952    0.7873       249
+         Time     0.8429    0.8594    0.8511       256
+     Material     0.7864    0.6045    0.6835       134
+
+     micro-f1     0.8444    0.8156    0.8298      2229
+
+[dev] bert_ln_concat_crf P=0.8444 R=0.8156 F1=0.8298 sent_em=0.5960 (447/750)
+[best] bert_ln_concat_crf epoch 19/20 global 6840/7500 dev_f1=0.8298 best_dev_f1=0.8322
+epoch 19 step 100/375 global 6850 loss 0.0284
+[train] bert_ln_concat_crf epoch 19/20 step 100/375 global 6850/7500 loss 0.0284
+epoch 19 step 110/375 global 6860 loss 0.0020
+[train] bert_ln_concat_crf epoch 19/20 step 110/375 global 6860/7500 loss 0.0020
+epoch 19 step 120/375 global 6870 loss 0.0052
+[train] bert_ln_concat_crf epoch 19/20 step 120/375 global 6870/7500 loss 0.0052
+epoch 19 step 130/375 global 6880 loss 0.0113
+[train] bert_ln_concat_crf epoch 19/20 step 130/375 global 6880/7500 loss 0.0113
+epoch 19 step 140/375 global 6890 loss 0.0152
+[train] bert_ln_concat_crf epoch 19/20 step 140/375 global 6890/7500 loss 0.0152
+epoch 19 step 150/375 global 6900 loss 0.0242
+[train] bert_ln_concat_crf epoch 19/20 step 150/375 global 6900/7500 loss 0.0242
+epoch 19 step 160/375 global 6910 loss 0.0034
+[train] bert_ln_concat_crf epoch 19/20 step 160/375 global 6910/7500 loss 0.0034
+epoch 19 step 170/375 global 6920 loss 0.0064
+[train] bert_ln_concat_crf epoch 19/20 step 170/375 global 6920/7500 loss 0.0064
+epoch 19 step 180/375 global 6930 loss 0.0440
+[train] bert_ln_concat_crf epoch 19/20 step 180/375 global 6930/7500 loss 0.0440
+[dev] precision=0.8418 recall=0.8165 micro_f1=0.8290 sent_em=0.5933 (445/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8810    0.7255    0.7957       102
+     Location     0.8715    0.8348    0.8528       666
+ Organization     0.7935    0.6952    0.7411       105
+     HeriName     0.8264    0.8508    0.8384       610
+       Person     0.9500    0.8879    0.9179       107
+Craftsmanship     0.7937    0.8032    0.7984       249
+         Time     0.8397    0.8594    0.8494       256
+     Material     0.7830    0.6194    0.6917       134
+
+     micro-f1     0.8418    0.8165    0.8290      2229
+
+[dev] bert_ln_concat_crf P=0.8418 R=0.8165 F1=0.8290 sent_em=0.5933 (445/750)
+[best] bert_ln_concat_crf epoch 19/20 global 6930/7500 dev_f1=0.8290 best_dev_f1=0.8322
+epoch 19 step 190/375 global 6940 loss 0.0295
+[train] bert_ln_concat_crf epoch 19/20 step 190/375 global 6940/7500 loss 0.0295
+epoch 19 step 200/375 global 6950 loss 0.0174
+[train] bert_ln_concat_crf epoch 19/20 step 200/375 global 6950/7500 loss 0.0174
+epoch 19 step 210/375 global 6960 loss 0.0085
+[train] bert_ln_concat_crf epoch 19/20 step 210/375 global 6960/7500 loss 0.0085
+epoch 19 step 220/375 global 6970 loss 0.0026
+[train] bert_ln_concat_crf epoch 19/20 step 220/375 global 6970/7500 loss 0.0026
+epoch 19 step 230/375 global 6980 loss 0.0275
+[train] bert_ln_concat_crf epoch 19/20 step 230/375 global 6980/7500 loss 0.0275
+epoch 19 step 240/375 global 6990 loss 0.0262
+[train] bert_ln_concat_crf epoch 19/20 step 240/375 global 6990/7500 loss 0.0262
+epoch 19 step 250/375 global 7000 loss 0.0026
+[train] bert_ln_concat_crf epoch 19/20 step 250/375 global 7000/7500 loss 0.0026
+epoch 19 step 260/375 global 7010 loss 0.0249
+[train] bert_ln_concat_crf epoch 19/20 step 260/375 global 7010/7500 loss 0.0249
+epoch 19 step 270/375 global 7020 loss 0.0138
+[train] bert_ln_concat_crf epoch 19/20 step 270/375 global 7020/7500 loss 0.0138
+[dev] precision=0.8473 recall=0.8116 micro_f1=0.8291 sent_em=0.5960 (447/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8636    0.7451    0.8000       102
+     Location     0.8744    0.8363    0.8550       666
+ Organization     0.7895    0.7143    0.7500       105
+     HeriName     0.8407    0.8393    0.8400       610
+       Person     0.9505    0.8972    0.9231       107
+Craftsmanship     0.7935    0.7871    0.7903       249
+         Time     0.8397    0.8594    0.8494       256
+     Material     0.8021    0.5746    0.6696       134
+
+     micro-f1     0.8473    0.8116    0.8291      2229
+
+[dev] bert_ln_concat_crf P=0.8473 R=0.8116 F1=0.8291 sent_em=0.5960 (447/750)
+[best] bert_ln_concat_crf epoch 19/20 global 7020/7500 dev_f1=0.8291 best_dev_f1=0.8322
+epoch 19 step 280/375 global 7030 loss 0.0014
+[train] bert_ln_concat_crf epoch 19/20 step 280/375 global 7030/7500 loss 0.0014
+epoch 19 step 290/375 global 7040 loss 0.0028
+[train] bert_ln_concat_crf epoch 19/20 step 290/375 global 7040/7500 loss 0.0028
+epoch 19 step 300/375 global 7050 loss 0.0126
+[train] bert_ln_concat_crf epoch 19/20 step 300/375 global 7050/7500 loss 0.0126
+epoch 19 step 310/375 global 7060 loss 0.0014
+[train] bert_ln_concat_crf epoch 19/20 step 310/375 global 7060/7500 loss 0.0014
+epoch 19 step 320/375 global 7070 loss 0.0022
+[train] bert_ln_concat_crf epoch 19/20 step 320/375 global 7070/7500 loss 0.0022
+epoch 19 step 330/375 global 7080 loss 0.0043
+[train] bert_ln_concat_crf epoch 19/20 step 330/375 global 7080/7500 loss 0.0043
+epoch 19 step 340/375 global 7090 loss 0.0020
+[train] bert_ln_concat_crf epoch 19/20 step 340/375 global 7090/7500 loss 0.0020
+epoch 19 step 350/375 global 7100 loss 0.0051
+[train] bert_ln_concat_crf epoch 19/20 step 350/375 global 7100/7500 loss 0.0051
+epoch 19 step 360/375 global 7110 loss 0.0324
+[train] bert_ln_concat_crf epoch 19/20 step 360/375 global 7110/7500 loss 0.0324
+[dev] precision=0.8458 recall=0.8143 micro_f1=0.8297 sent_em=0.5947 (446/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8736    0.7451    0.8042       102
+     Location     0.8734    0.8393    0.8560       666
+ Organization     0.7789    0.7048    0.7400       105
+     HeriName     0.8333    0.8443    0.8388       610
+       Person     0.9600    0.8972    0.9275       107
+Craftsmanship     0.7976    0.7912    0.7944       249
+         Time     0.8397    0.8594    0.8494       256
+     Material     0.8041    0.5821    0.6753       134
+
+     micro-f1     0.8458    0.8143    0.8297      2229
+
+[dev] bert_ln_concat_crf P=0.8458 R=0.8143 F1=0.8297 sent_em=0.5947 (446/750)
+[best] bert_ln_concat_crf epoch 19/20 global 7110/7500 dev_f1=0.8297 best_dev_f1=0.8322
+epoch 19 step 370/375 global 7120 loss 0.0015
+[train] bert_ln_concat_crf epoch 19/20 step 370/375 global 7120/7500 loss 0.0015
+[dev] precision=0.8446 recall=0.8143 micro_f1=0.8291 sent_em=0.5960 (447/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8721    0.7353    0.7979       102
+     Location     0.8719    0.8378    0.8545       666
+ Organization     0.7789    0.7048    0.7400       105
+     HeriName     0.8315    0.8492    0.8402       610
+       Person     0.9500    0.8879    0.9179       107
+Craftsmanship     0.8008    0.7912    0.7960       249
+         Time     0.8397    0.8594    0.8494       256
+     Material     0.8041    0.5821    0.6753       134
+
+     micro-f1     0.8446    0.8143    0.8291      2229
+
+[dev] bert_ln_concat_crf P=0.8446 R=0.8143 F1=0.8291 sent_em=0.5960 (447/750)
+[best] bert_ln_concat_crf epoch 19/20 global 7125/7500 dev_f1=0.8291 best_dev_f1=0.8322
+epoch 19 done, best dev f1=0.8322 @step 6300, elapsed 27.6 min
+[epoch] bert_ln_concat_crf epoch 19/20 done best_dev_f1=0.8322 @global 6300 elapsed 27.6 min
+[train] bert_ln_concat_crf epoch 20/20 start (best_dev_f1=0.8322)
+epoch 20 step 5/375 global 7130 loss 0.0052
+[train] bert_ln_concat_crf epoch 20/20 step 5/375 global 7130/7500 loss 0.0052
+epoch 20 step 15/375 global 7140 loss 0.0077
+[train] bert_ln_concat_crf epoch 20/20 step 15/375 global 7140/7500 loss 0.0077
+epoch 20 step 25/375 global 7150 loss 0.0050
+[train] bert_ln_concat_crf epoch 20/20 step 25/375 global 7150/7500 loss 0.0050
+epoch 20 step 35/375 global 7160 loss 0.0018
+[train] bert_ln_concat_crf epoch 20/20 step 35/375 global 7160/7500 loss 0.0018
+epoch 20 step 45/375 global 7170 loss 0.0040
+[train] bert_ln_concat_crf epoch 20/20 step 45/375 global 7170/7500 loss 0.0040
+epoch 20 step 55/375 global 7180 loss 0.0013
+[train] bert_ln_concat_crf epoch 20/20 step 55/375 global 7180/7500 loss 0.0013
+epoch 20 step 65/375 global 7190 loss 0.0018
+[train] bert_ln_concat_crf epoch 20/20 step 65/375 global 7190/7500 loss 0.0018
+epoch 20 step 75/375 global 7200 loss 0.0312
+[train] bert_ln_concat_crf epoch 20/20 step 75/375 global 7200/7500 loss 0.0312
+[dev] precision=0.8412 recall=0.8152 micro_f1=0.8280 sent_em=0.5947 (446/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8721    0.7353    0.7979       102
+     Location     0.8705    0.8378    0.8539       666
+ Organization     0.7708    0.7048    0.7363       105
+     HeriName     0.8238    0.8508    0.8371       610
+       Person     0.9500    0.8879    0.9179       107
+Craftsmanship     0.7976    0.7912    0.7944       249
+         Time     0.8397    0.8594    0.8494       256
+     Material     0.8061    0.5896    0.6810       134
+
+     micro-f1     0.8412    0.8152    0.8280      2229
+
+[dev] bert_ln_concat_crf P=0.8412 R=0.8152 F1=0.8280 sent_em=0.5947 (446/750)
+[best] bert_ln_concat_crf epoch 20/20 global 7200/7500 dev_f1=0.8280 best_dev_f1=0.8322
+epoch 20 step 85/375 global 7210 loss 0.0048
+[train] bert_ln_concat_crf epoch 20/20 step 85/375 global 7210/7500 loss 0.0048
+epoch 20 step 95/375 global 7220 loss 0.0209
+[train] bert_ln_concat_crf epoch 20/20 step 95/375 global 7220/7500 loss 0.0209
+epoch 20 step 105/375 global 7230 loss 0.0507
+[train] bert_ln_concat_crf epoch 20/20 step 105/375 global 7230/7500 loss 0.0507
+epoch 20 step 115/375 global 7240 loss 0.0131
+[train] bert_ln_concat_crf epoch 20/20 step 115/375 global 7240/7500 loss 0.0131
+epoch 20 step 125/375 global 7250 loss 0.0030
+[train] bert_ln_concat_crf epoch 20/20 step 125/375 global 7250/7500 loss 0.0030
+epoch 20 step 135/375 global 7260 loss 0.0024
+[train] bert_ln_concat_crf epoch 20/20 step 135/375 global 7260/7500 loss 0.0024
+epoch 20 step 145/375 global 7270 loss 0.0109
+[train] bert_ln_concat_crf epoch 20/20 step 145/375 global 7270/7500 loss 0.0109
+epoch 20 step 155/375 global 7280 loss 0.0152
+[train] bert_ln_concat_crf epoch 20/20 step 155/375 global 7280/7500 loss 0.0152
+epoch 20 step 165/375 global 7290 loss 0.0149
+[train] bert_ln_concat_crf epoch 20/20 step 165/375 global 7290/7500 loss 0.0149
+[dev] precision=0.8427 recall=0.8147 micro_f1=0.8285 sent_em=0.5933 (445/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8721    0.7353    0.7979       102
+     Location     0.8732    0.8378    0.8552       666
+ Organization     0.7849    0.6952    0.7374       105
+     HeriName     0.8228    0.8525    0.8374       610
+       Person     0.9500    0.8879    0.9179       107
+Craftsmanship     0.8008    0.7912    0.7960       249
+         Time     0.8397    0.8594    0.8494       256
+     Material     0.8041    0.5821    0.6753       134
+
+     micro-f1     0.8427    0.8147    0.8285      2229
+
+[dev] bert_ln_concat_crf P=0.8427 R=0.8147 F1=0.8285 sent_em=0.5933 (445/750)
+[best] bert_ln_concat_crf epoch 20/20 global 7290/7500 dev_f1=0.8285 best_dev_f1=0.8322
+epoch 20 step 175/375 global 7300 loss 0.0054
+[train] bert_ln_concat_crf epoch 20/20 step 175/375 global 7300/7500 loss 0.0054
+epoch 20 step 185/375 global 7310 loss 0.0013
+[train] bert_ln_concat_crf epoch 20/20 step 185/375 global 7310/7500 loss 0.0013
+epoch 20 step 195/375 global 7320 loss 0.0019
+[train] bert_ln_concat_crf epoch 20/20 step 195/375 global 7320/7500 loss 0.0019
+epoch 20 step 205/375 global 7330 loss 0.0064
+[train] bert_ln_concat_crf epoch 20/20 step 205/375 global 7330/7500 loss 0.0064
+epoch 20 step 215/375 global 7340 loss 0.0284
+[train] bert_ln_concat_crf epoch 20/20 step 215/375 global 7340/7500 loss 0.0284
+epoch 20 step 225/375 global 7350 loss 0.0021
+[train] bert_ln_concat_crf epoch 20/20 step 225/375 global 7350/7500 loss 0.0021
+epoch 20 step 235/375 global 7360 loss 0.0038
+[train] bert_ln_concat_crf epoch 20/20 step 235/375 global 7360/7500 loss 0.0038
+epoch 20 step 245/375 global 7370 loss 0.0029
+[train] bert_ln_concat_crf epoch 20/20 step 245/375 global 7370/7500 loss 0.0029
+epoch 20 step 255/375 global 7380 loss 0.0034
+[train] bert_ln_concat_crf epoch 20/20 step 255/375 global 7380/7500 loss 0.0034
+[dev] precision=0.8455 recall=0.8125 micro_f1=0.8286 sent_em=0.5947 (446/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8636    0.7451    0.8000       102
+     Location     0.8730    0.8363    0.8543       666
+ Organization     0.8022    0.6952    0.7449       105
+     HeriName     0.8296    0.8459    0.8377       610
+       Person     0.9500    0.8879    0.9179       107
+Craftsmanship     0.8008    0.7912    0.7960       249
+         Time     0.8397    0.8594    0.8494       256
+     Material     0.8105    0.5746    0.6725       134
+
+     micro-f1     0.8455    0.8125    0.8286      2229
+
+[dev] bert_ln_concat_crf P=0.8455 R=0.8125 F1=0.8286 sent_em=0.5947 (446/750)
+[best] bert_ln_concat_crf epoch 20/20 global 7380/7500 dev_f1=0.8286 best_dev_f1=0.8322
+epoch 20 step 265/375 global 7390 loss 0.0013
+[train] bert_ln_concat_crf epoch 20/20 step 265/375 global 7390/7500 loss 0.0013
+epoch 20 step 275/375 global 7400 loss 0.0176
+[train] bert_ln_concat_crf epoch 20/20 step 275/375 global 7400/7500 loss 0.0176
+epoch 20 step 285/375 global 7410 loss 0.0151
+[train] bert_ln_concat_crf epoch 20/20 step 285/375 global 7410/7500 loss 0.0151
+epoch 20 step 295/375 global 7420 loss 0.0014
+[train] bert_ln_concat_crf epoch 20/20 step 295/375 global 7420/7500 loss 0.0014
+epoch 20 step 305/375 global 7430 loss 0.0009
+[train] bert_ln_concat_crf epoch 20/20 step 305/375 global 7430/7500 loss 0.0009
+epoch 20 step 315/375 global 7440 loss 0.0026
+[train] bert_ln_concat_crf epoch 20/20 step 315/375 global 7440/7500 loss 0.0026
+epoch 20 step 325/375 global 7450 loss 0.0010
+[train] bert_ln_concat_crf epoch 20/20 step 325/375 global 7450/7500 loss 0.0010
+epoch 20 step 335/375 global 7460 loss 0.0010
+[train] bert_ln_concat_crf epoch 20/20 step 335/375 global 7460/7500 loss 0.0010
+epoch 20 step 345/375 global 7470 loss 0.0092
+[train] bert_ln_concat_crf epoch 20/20 step 345/375 global 7470/7500 loss 0.0092
+[dev] precision=0.8444 recall=0.8134 micro_f1=0.8286 sent_em=0.5973 (448/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8736    0.7451    0.8042       102
+     Location     0.8730    0.8363    0.8543       666
+ Organization     0.7849    0.6952    0.7374       105
+     HeriName     0.8275    0.8492    0.8382       610
+       Person     0.9500    0.8879    0.9179       107
+Craftsmanship     0.8008    0.7912    0.7960       249
+         Time     0.8397    0.8594    0.8494       256
+     Material     0.8105    0.5746    0.6725       134
+
+     micro-f1     0.8444    0.8134    0.8286      2229
+
+[dev] bert_ln_concat_crf P=0.8444 R=0.8134 F1=0.8286 sent_em=0.5973 (448/750)
+[best] bert_ln_concat_crf epoch 20/20 global 7470/7500 dev_f1=0.8286 best_dev_f1=0.8322
+epoch 20 step 355/375 global 7480 loss 0.0238
+[train] bert_ln_concat_crf epoch 20/20 step 355/375 global 7480/7500 loss 0.0238
+epoch 20 step 365/375 global 7490 loss 0.0012
+[train] bert_ln_concat_crf epoch 20/20 step 365/375 global 7490/7500 loss 0.0012
+epoch 20 step 375/375 global 7500 loss 0.0044
+[train] bert_ln_concat_crf epoch 20/20 step 375/375 global 7500/7500 loss 0.0044
+[dev] precision=0.8444 recall=0.8134 micro_f1=0.8286 sent_em=0.5973 (448/750)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8736    0.7451    0.8042       102
+     Location     0.8730    0.8363    0.8543       666
+ Organization     0.7849    0.6952    0.7374       105
+     HeriName     0.8275    0.8492    0.8382       610
+       Person     0.9500    0.8879    0.9179       107
+Craftsmanship     0.8008    0.7912    0.7960       249
+         Time     0.8397    0.8594    0.8494       256
+     Material     0.8105    0.5746    0.6725       134
+
+     micro-f1     0.8444    0.8134    0.8286      2229
+
+[dev] bert_ln_concat_crf P=0.8444 R=0.8134 F1=0.8286 sent_em=0.5973 (448/750)
+[best] bert_ln_concat_crf epoch 20/20 global 7500/7500 dev_f1=0.8286 best_dev_f1=0.8322
+epoch 20 done, best dev f1=0.8322 @step 6300, elapsed 29.0 min
+[epoch] bert_ln_concat_crf epoch 20/20 done best_dev_f1=0.8322 @global 6300 elapsed 29.0 min
+训练结束：best dev f1=0.8322 @step 6300
+[test] precision=0.8058 recall=0.8007 micro_f1=0.8033 sent_em=0.5758 (433/752)
+
+               precision    recall  f1-score   support
+
+       Nation     0.8406    0.6905    0.7582        84
+     Location     0.8724    0.8574    0.8648       582
+ Organization     0.6481    0.7292    0.6863        48
+     HeriName     0.8029    0.8016    0.8023       620
+       Person     0.9041    0.7253    0.8049        91
+Craftsmanship     0.6940    0.7927    0.7400       246
+         Time     0.8128    0.8128    0.8128       219
+     Material     0.7518    0.7007    0.7254       147
+
+     micro-f1     0.8058    0.8007    0.8033      2037
+
+[test] bert_ln_concat_crf P=0.8058 R=0.8007 F1=0.8033 sent_em=0.5758 (433/752)
+[test] bert_ln_concat_crf saved metrics_test.json: P=0.8058 R=0.8007 F1=0.8033 sent_em=0.5758
+===== TEST RESULT (bert_ln_concat_crf) =====
+P=0.8058 R=0.8007 F1=0.8033 sent_em=0.5758
+*** predict-example-0 ***
+text: 景德镇手工制瓷技艺是国家级非物质文化遗产
+token_ids: [101, 3250, 2548, 7252, 2797, 2339, 1169, 4487, 2825, 5686, 3221, 1744, 2157, 5277, 7478, 4289, 6574, 3152, 1265, 6890, 772, 102, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pinyin_ids: [2, 136, 63, 373, 287, 100, 375, 51, 129, 351, 286, 109, 130, 129, 85, 331, 375, 328, 122, 351, 35, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+radical_ids: [2, 76, 64, 170, 68, 52, 22, 101, 68, 143, 76, 35, 44, 123, 178, 96, 157, 71, 25, 165, 12, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+labels: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+predict: 景德镇手工制瓷技艺是国家级非物质文化遗产 -> {"HeriName": [["景德镇手工制瓷技艺", 0]]}

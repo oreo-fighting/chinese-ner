@@ -1,0 +1,12 @@
+{
+  "split": "test",
+  "precision": 0.7865,
+  "recall": 0.8007,
+  "f1": 0.7935,
+  "tp": 2454,
+  "fp": 666,
+  "fn": 611,
+  "seed": 789,
+  "best_valid_f1": 0.8075,
+  "checkpoint": "./outputs/cluener/seed_789/best_model_state_dict.pt"
+}

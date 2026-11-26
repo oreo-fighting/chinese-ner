@@ -1,0 +1,19 @@
+{
+  "version": 4,
+  "max_seq_len": 128,
+  "pinyin_style": "normal",
+  "num_tags": 41,
+  "pinyin_vocab": 402,
+  "radical_vocab": 211,
+  "train_size": 9674,
+  "dev_size": 1074,
+  "test_size": 1343,
+  "stats": {
+    "chars": 361683,
+    "han_chars": 297059,
+    "pinyin_unk": 0,
+    "pinyin_unk_rate": 0.0,
+    "radical_unk": 0,
+    "radical_unk_rate": 0.0
+  }
+}

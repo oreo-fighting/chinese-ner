@@ -1,0 +1,54 @@
+{
+  "seed": 2026,
+  "source_count": 7426,
+  "deduped_count": 7426,
+  "ratios": {
+    "train": 0.8,
+    "dev": 0.1,
+    "test": 0.09999999999999995
+  },
+  "splits": {
+    "train": {
+      "samples": 5940,
+      "entities": {
+        "Craftsmanship": 2392,
+        "HeriName": 4952,
+        "Location": 5112,
+        "Material": 1011,
+        "Nation": 617,
+        "Organization": 630,
+        "Person": 829,
+        "Time": 2031
+      },
+      "max_text_len": 310
+    },
+    "dev": {
+      "samples": 742,
+      "entities": {
+        "Craftsmanship": 249,
+        "HeriName": 610,
+        "Location": 666,
+        "Material": 134,
+        "Nation": 102,
+        "Organization": 105,
+        "Person": 107,
+        "Time": 256
+      },
+      "max_text_len": 217
+    },
+    "test": {
+      "samples": 744,
+      "entities": {
+        "Craftsmanship": 246,
+        "HeriName": 620,
+        "Location": 582,
+        "Material": 147,
+        "Nation": 84,
+        "Organization": 48,
+        "Person": 91,
+        "Time": 219
+      },
+      "max_text_len": 223
+    }
+  }
+}

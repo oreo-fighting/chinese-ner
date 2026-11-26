@@ -1,0 +1,12 @@
+{
+  "split": "test",
+  "precision": 0.8217,
+  "recall": 0.8314,
+  "f1": 0.8265,
+  "tp": 1760,
+  "fp": 382,
+  "fn": 357,
+  "seed": 789,
+  "best_valid_f1": 0.8343,
+  "checkpoint": "./outputs/ich_ner/seed_789/best_model_state_dict.pt"
+}

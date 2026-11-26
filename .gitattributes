@@ -1,0 +1,8 @@
+# Data artefacts are archived for byte-level reproducibility.
+# Never convert their line endings, and never diff them as text.
+*.json  -text
+*.jsonl -text
+*.csv   -text
+*.txt   -text
+*.log   -text
+*.pkl   -text

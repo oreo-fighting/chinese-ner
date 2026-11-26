@@ -1,0 +1,32 @@
+{
+  "seed": 123,
+  "config": {
+    "train_data": "train_gp.jsonl",
+    "valid_data": "dev_gp.jsonl",
+    "test_data": "test_gp.jsonl",
+    "ent2id": "ent2id.json",
+    "path_to_save_model": "./outputs",
+    "hyper_parameters": {
+      "lr": 2e-05,
+      "batch_size": 16,
+      "epochs": 15,
+      "seed": 123,
+      "max_seq_len": 512,
+      "scheduler": "CAWR",
+      "T_mult": 1,
+      "rewarm_epoch_num": 2,
+      "decay_rate": 0.999,
+      "decay_steps": 200
+    },
+    "exp_name": "ich_ner",
+    "encoder": "BERT",
+    "data_home": "./datasets",
+    "bert_path": "../../model_hub/chinese-bert-wwm-ext",
+    "run_type": "train",
+    "f1_2_save": 0.0,
+    "logger": "default",
+    "run_name": "2026-11-02 15:59:17",
+    "log_interval": 10,
+    "num_workers": 6
+  }
+}

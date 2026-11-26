@@ -1,0 +1,17 @@
+# 目标环境：Python 3.8 / PyTorch 2.1.0+cu118 / CUDA 11.8
+#
+# torch 需单独安装（含 CUDA 轮子）：
+#   pip install torch==2.1.0 --index-url https://download.pytorch.org/whl/cu118
+# 然后：
+#   pip install -r requirements.txt
+#
+# 两个坑：
+#   * 包名是 pytorch-crf，import 名才是 torchcrf。PyPI 上另有一个叫 torchcrf 的项目（1.x），API 不同。
+#   * numpy 必须 <2，否则 torch 2.1 会报 "compiled using NumPy 1.x cannot be run in NumPy 2.0"。
+
+pytorch-crf==0.7.2
+transformers==4.29.2
+pypinyin==0.55.0
+numpy<2
+tqdm
+tensorboardX==2.6
